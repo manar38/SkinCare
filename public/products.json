@@ -1,0 +1,992 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Clary Hair Mask with Procapil 300ml",
+      "category": "Hair Care",
+      "price": 380,
+      "image": "/images/clary_hair_mask.png",
+      "description": "ماسك كلاري للشعر التالف والمجهد مع البروكابيل لتغذية مكثفة ولمعان فائق."
+    },
+    {
+      "id": "2",
+      "name": "Clary Hair Shampoo with Procapil 300ml",
+      "category": "Hair Care",
+      "price": 330,
+      "image": "/images/clary_shampoo.png",
+      "description": "شامبو كلاري المغذي بتركيبة البروكابيل لتقوية الشعر الجاف والتالف ومنع التساقط."
+    },
+    {
+      "id": "3",
+      "name": "Clary Hair Serum 100ml",
+      "category": "Hair Care",
+      "price": 375,
+      "image": "/images/clary_hair_serum.png",
+      "description": "سيروم كلاري المكثف لحماية الشعر من الحرارة والتقصف والهيشان."
+    },
+    {
+      "id": "4",
+      "name": "Clary Hair Conditioner 300ml",
+      "category": "Hair Care",
+      "price": 345,
+      "image": "/images/clary_conditioner.png",
+      "description": "بلسم كلاري لتنعيم الشعر وفك التشابك وترطيبه بعمق."
+    },
+    {
+      "id": "5",
+      "name": "Clary Leave In Cream with Aquaxyl 300g",
+      "category": "Hair Care",
+      "price": 340,
+      "image": "/images/clary_leave_in_cream.png",
+      "description": "كريم ليف إن كلاري بالأكواكسيل لترطيب الشعر المستمر وسهولة التصفيف."
+    },
+    {
+      "id": "6",
+      "name": "Dermedic Capilarte Serum Treatment",
+      "category": "Hair Care",
+      "price": 1850,
+      "image": "/images/dermedic_capilarte_serum.png",
+      "description": "سيروم ديرميديك كابيلارتي الطبي المركز لعلاج تساقط الشعر وتحفيز نمو بصيلات جديدة."
+    },
+    {
+      "id": "7",
+      "name": "Dermedic Capilarte Strengthening Shampoo",
+      "category": "Hair Care",
+      "price": 850,
+      "image": "/images/dermedic_capilarte_strengthening_shampoo.png",
+      "description": "شامبو ديرميديك كابيلارتي المقوي للشعر الضعيف والمعرض للتساقط."
+    },
+    {
+      "id": "8",
+      "name": "Dermedic Capilarte Anti-Dandruff Shampoo",
+      "category": "Hair Care",
+      "price": 850,
+      "image": "/images/dermedic_capilarte_anti_dandruff_shampoo.png",
+      "description": "شامبو ديرميديك كابيلارتي الطبي المضاد للقشرة المهدئ للحكة والفطريات."
+    },
+    {
+      "id": "9",
+      "name": "Eva Senses Body Lotion In The Clouds 240ml",
+      "category": "Body Care",
+      "price": 108,
+      "image": "/images/eva_senses_body_lotion.png",
+      "description": "لوشن الجسم سنسيز من إيفا إن ذا كلاودز لترطيب ونعومة فائقة ورائحة منعشة."
+    },
+    {
+      "id": "10",
+      "name": "Aloe Eva Strengthening Hair Mask with Aloe Vera",
+      "category": "Hair Care",
+      "price": 76.5,
+      "image": "/images/aloe_eva_hair_mask.png",
+      "description": "آلو إيفا حمام كريم لتقوية وتغذية الشعر بالصبار الطبيعي لتقليل تساقط الشعر."
+    },
+    {
+      "id": "11",
+      "name": "Eva Natural Glow Sensitive Areas Lightening Cream 50g",
+      "category": "Skin Care",
+      "price": 72,
+      "image": "/images/eva_natural_glow_cream.png",
+      "description": "إيفا سكين كير كريم تفتيح المناطق الحساسة بفيتامينات C و E و B3 لإشراقة وتوحيد لون البشرة."
+    },
+    {
+      "id": "12",
+      "name": "CeraVe Moisturising Cream for Dry to Very Dry Skin 340g",
+      "category": "Skin Care",
+      "price": 420,
+      "image": "/images/cerave_moisturising_cream.png",
+      "description": "كريم سيرافي المرطب الغني بـ 3 سيراميدات أساسية وحمض الهيالورونيك للبشرة الجافة وشديدة الجفاف."
+    },
+    {
+      "id": "13",
+      "name": "Eva Kids Curls Shampoo 230ml",
+      "category": "Kids",
+      "price": 108,
+      "image": "/images/eva_kids_curls_shampoo.png",
+      "description": "إيفا أدفانسد كير كلينيك كيدز كيرلز شامبو لتحديد الشعر الكيرلي والمموج."
+    },
+    {
+      "id": "14",
+      "name": "Seropipe Hair Mask 225g",
+      "category": "Hair Care",
+      "price": 350,
+      "image": "/images/seropipe_hair_mask.png",
+      "description": "حمام كريم سيروبايب لتغذية وتقوية بصيلات الشعر وتقليل التقصف والبهتان."
+    },
+    {
+      "id": "15",
+      "name": "SheGlam Glam 101 Highlighter & Blush Duo",
+      "category": "Makeup",
+      "price": 255,
+      "image": "/images/sheglam_glam101_blush.png",
+      "description": "باليت شي جلام هايلايتر وبلاشر 2 في 1 لإشراقة طبيعية ومظهر جذاب."
+    },
+    {
+      "id": "16",
+      "name": "SheGlam Highlighter Stick",
+      "category": "Makeup",
+      "price": 195,
+      "image": "/images/sheglam_highlighter_stick.png",
+      "description": "ستيك هايلايتر شي جلام لإضاءة وتحديد ملامح الوجه بلمعة تدوم طويلاً."
+    },
+    {
+      "id": "17",
+      "name": "Monaya Velvet Matte Lipstick",
+      "category": "Makeup",
+      "price": 180,
+      "image": "/images/monaya_matte_lipstick.png",
+      "description": "أحمر شفاه مونيا مات ناعم وثابت طوال اليوم مع ترطيب فائق للشفاه."
+    },
+    {
+      "id": "18",
+      "name": "Mini Travel Makeup Brush Set with Mirror",
+      "category": "Makeup",
+      "price": 299,
+      "image": "/images/makeup_brush_set.png",
+      "description": "طقم فرش مكياج للسفر مع مرآة مدمجة لتطبيق احترافي في أي مكان."
+    },
+    {
+      "id": "19",
+      "name": "Lip Care Peach with Shea Butter",
+      "category": "Makeup",
+      "price": 120,
+      "image": "/images/lip_care_peach.png",
+      "description": "مرطب شفاه بخلاصة الخوخ وزبدة الشيا لحماية وترطيب وتلوين الشفاه بلون وردي ناعم."
+    },
+    {
+      "id": "20",
+      "name": "SheGlam Strawberry Lip & Cheek Tint",
+      "category": "Makeup",
+      "price": 150,
+      "image": "/images/sheglam_strawberry_lip_tint.png",
+      "description": "تينت الفراولة للشفاه والخدود من شي جلام لتوريد طبيعي وثبات يدوم طويلاً."
+    },
+    {
+      "id": "21",
+      "name": "SheGlam Glitter Eye & Lip Dazzler Set",
+      "category": "Makeup",
+      "price": 280,
+      "image": "/images/sheglam_glitter_eye_set.png",
+      "description": "مجموعة جليتر مكياج العيون والشفاه مع فرشاة دقيقة من شي جلام."
+    },
+    {
+      "id": "22",
+      "name": "StarVille Facial Cleanser Gel with Tea Tree Oil",
+      "category": "Skin Care",
+      "price": 210,
+      "image": "/images/starville_facial_cleanser.png",
+      "description": "غسول جل ستارفيل بزيت شجرة الشاي المضاد للبكتيريا ومناسب للبشرة الدهنية والمعرضة للحبوب."
+    },
+    {
+      "id": "23",
+      "name": "Dermatologique Peptide Plumping Lip Therapy",
+      "category": "Skin Care",
+      "price": 165,
+      "image": "/images/dermatique_peptide_lip_balm.png",
+      "description": "علاج الشفاه بالببتيد لترطيب وامتلاء ونعومة الشفاه من ديرماتيك."
+    },
+    {
+      "id": "24",
+      "name": "L'Oreal Paris Lumi Glotion Moisturizer",
+      "category": "Skin Care",
+      "price": 450,
+      "image": "/images/loreal_lumi_glotion.png",
+      "description": "لوشن ترطيب وإشراقة طبيعية للوجه من لوريال باريس بمظهر مضيء وصحي."
+    },
+    {
+      "id": "25",
+      "name": "Maybelline Lash Sensational Sky High Mascara",
+      "category": "Makeup",
+      "price": 390,
+      "image": "/images/maybelline_sky_high_mascara.png",
+      "description": "ماسكارا سكاي هاي الشهيرة من ميبيلين لتكثيف وتطويل الرموش بشكل خيالي."
+    },
+    {
+      "id": "26",
+      "name": "Neutrogena Blackhead Eliminating Face Scrub",
+      "category": "Skin Care",
+      "price": 320,
+      "image": "/images/neutrogena_blackhead_scrub.png",
+      "description": "مقشر نيتروجينا لإزالة الرؤوس السوداء مع 2% حمض الساليسيليك لتنظيف عميق للمسام."
+    },
+    {
+      "id": "27",
+      "name": "Flawless Finishing Touch Facial Hair Remover",
+      "category": "Body Care",
+      "price": 250,
+      "image": "/images/flawless_facial_hair_remover.png",
+      "description": "جهاز إزالة شعر الوجه الفوري اللطيف وغير المؤلم بتصميم أنيق ومحمول."
+    },
+    {
+      "id": "28",
+      "name": "Dual-Sided Manual Facial Cleansing Brush",
+      "category": "Skin Care",
+      "price": 180,
+      "image": "/images/dual_face_brush.png",
+      "description": "فرشاة تنظيف الوجه المزدوجة بشعيرات ناعمة وسيبيكون للتقشير اللطيف والمساج."
+    },
+    {
+      "id": "29",
+      "name": "Shaan Cica Cream Double Repair Moisturizer",
+      "category": "Skin Care",
+      "price": 220,
+      "image": "/images/shaan_cica_cream.png",
+      "description": "شان سيكا كريم مرطب ومجدد للبشرة بخلاصة سنتيلا وسيراميد لتهدئة البشرة الحساسة."
+    },
+    {
+      "id": "30",
+      "name": "Appe Glyco Cream 5% for Acne Prone Skin",
+      "category": "Skin Care",
+      "price": 190,
+      "image": "/images/appe_glyco_cream.png",
+      "description": "كريم آبي جلايكو 5% مع الريتينول والنياسيناميد لعلاج الحبوب وتجديد خلايا البشرة."
+    },
+    {
+      "id": "31",
+      "name": "Twist & Go Hair Growth & Anti-Fall Spray",
+      "category": "Hair Care",
+      "price": 175,
+      "image": "/images/twist_and_go_hair_spray.png",
+      "description": "سبراي تويست أند جو لإنبات الشعر وتقوية الجذور ومنع تساقط الشعر."
+    },
+    {
+      "id": "32",
+      "name": "Emami 7 Oils in One Damage Control Hair Oil",
+      "category": "Hair Care",
+      "price": 160,
+      "image": "/images/emami_7oils_hair_oil.png",
+      "description": "زيت إيمامي 7 زيوت في زيت واحد للتحكم في تلف الشعر وتقوية الخصلات."
+    },
+    {
+      "id": "33",
+      "name": "Leaves Indian Herbs Anti Hair Loss Serum",
+      "category": "Hair Care",
+      "price": 230,
+      "image": "/images/leaves_hair_serum.png",
+      "description": "سيروم ليفز بالأعشاب الهندية لعلاج تساقط الشعر وترميم الأطراف المتقصفة."
+    },
+    {
+      "id": "34",
+      "name": "Sanosan Baby Bath & Shampoo 500ml",
+      "category": "Kids",
+      "price": 280,
+      "image": "/images/sanosan_baby_bath_shampoo.png",
+      "description": "سانوسان غسول وشامبو لطيف للأطفال ببروتين الحليب وخلاصة الزيتون لحماية بشرة الطفل."
+    },
+    {
+      "id": "35",
+      "name": "Penduline Kids Hair Cream for Curly Hair",
+      "category": "Kids",
+      "price": 165,
+      "image": "/images/penduline_kids_curly_hair_cream.png",
+      "description": "بندولين كريم شعر للأطفال بزبدة الشيا وخلاصة الموز لتصفيف وترطيب الشعر الكيرلي."
+    },
+    {
+      "id": "36",
+      "name": "Happiness Baby Dreams 4-Piece Care Set",
+      "category": "Kids",
+      "price": 450,
+      "image": "/images/happiness_baby_dreams_bundle.png",
+      "description": "مجموعة هابينس بيبي دريمز المتكاملة للعناية بشعر وبشرة الأطفال مع حقيبة هدايا."
+    },
+    {
+      "id": "37",
+      "name": "Blankie Baby Oil for Body & Hair",
+      "category": "Kids",
+      "price": 195,
+      "image": "/images/blankie_baby_oil.png",
+      "description": "زيت بلانكي للأطفال بزهور البابونج وفيتامين E لترطيب وتنعيم جسم وشعر الطفل."
+    },
+    {
+      "id": "38",
+      "name": "Leaves Indian Herbs Repairing Hair Mask",
+      "category": "Hair Care",
+      "price": 210,
+      "image": "/images/leaves_repairing_hair_mask.png",
+      "description": "ماسك ليفز بالأعشاب الهندية لترميم وتغذية الشعر وعلاج التقصف والتساقط."
+    },
+    {
+      "id": "39",
+      "name": "Leaves Extra Long & Strong Nail & Cuticle Serum",
+      "category": "Body Care",
+      "price": 140,
+      "image": "/images/leaves_nail_cuticle_serum.png",
+      "description": "سيروم ليفز لتقوية وتطويل الأظافر وترطيب الجلد المحيط بها بفرشاة عملية."
+    },
+    {
+      "id": "40",
+      "name": "Bobana Apricot Skin Whitening Scrub 300g",
+      "category": "Body Care",
+      "price": 170,
+      "image": "/images/bobana_apricot_scrub.png",
+      "description": "صنفرة بوبانا بالمشمش لتفتيح وتوحيد لون البشرة وإزالة خلايا الجلد الميتة."
+    },
+    {
+      "id": "41",
+      "name": "StarVille Whitening Sheet Face Mask",
+      "category": "Skin Care",
+      "price": 85,
+      "image": "/images/starville_whitening_face_mask.png",
+      "description": "شيت ماسك ستارفيل للتفتيح والنضارة مع ألفا أربوتين لتجديد حيوية البشرة."
+    },
+    {
+      "id": "42",
+      "name": "Bobana Vitamin C & Collagen Whitening Sheet Mask",
+      "category": "Skin Care",
+      "price": 60,
+      "image": "/images/bobana_collagen_sheet_mask.png",
+      "description": "قناع بوبانا الشيت بخلاصة الكولاجين وفيتامين سي لنضارة وتفتيح فوري للبشرة."
+    },
+    {
+      "id": "43",
+      "name": "Medicube Collagen Jelly Cream 50ml",
+      "category": "Korean",
+      "price": 850,
+      "image": "/images/medicube_collagen_jelly_cream.png",
+      "description": "كريم جيلي الكولاجين الوردي الكوري من ميديكيوب لترطيب مكثف وإعطاء نضارة زجاجية ونعومة فائقة للبشرة."
+    },
+    {
+      "id": "44",
+      "name": "Medicube Collagen Night Wrapping Mask 75ml",
+      "category": "Korean",
+      "price": 890,
+      "image": "/images/medicube_collagen_night_mask.png",
+      "description": "ماسك الكولاجين الليلي المبتكر من ميديكيوب الذي يشكل طبقة واقية لشد البشرة وحبس الرطوبة أثناء النوم."
+    },
+    {
+      "id": "45",
+      "name": "SKIN1004 Madagascar Centella Tea-Trica Relief Ampoule 100ml",
+      "category": "Korean",
+      "price": 750,
+      "image": "/images/skin1004_centella_tea_trica_ampoule.png",
+      "description": "أمبولة سنتيلا مدغشقر مع شجرة الشاي الكورية لتهدئة البشرة المتهيجة والحساسة والمعالجة لحب الشباب."
+    },
+    {
+      "id": "46",
+      "name": "SKIN1004 Madagascar Centella Hyalu-Cica Brightening Toner 210ml",
+      "category": "Korean",
+      "price": 690,
+      "image": "/images/skin1004_centella_hyalu_cica_toner.png",
+      "description": "تونر هيالو-سيكا المرطب والمفتح من سكين 1004 غني بأحماض الهيالورونيك وخلاصة سنتيلا لنضارة وتفتيح البشرة."
+    },
+    {
+      "id": "47",
+      "name": "Farmstay Collagen & Hyaluronic Acid All-In-One Ampoule 250ml",
+      "category": "Korean",
+      "price": 620,
+      "image": "/images/farmstay_collagen_hyaluronic_ampoule.png",
+      "description": "أمبول الكولاجين والهيالورونيك الكوري الشامل 3 في 1 بحجم اقتصادي كبير لشد البشرة ومقاومة التجاعيد."
+    },
+    {
+      "id": "48",
+      "name": "Farmstay Grape Stem Cell Toner 130ml",
+      "category": "Korean",
+      "price": 580,
+      "image": "/images/farmstay_grape_stem_cell_toner.png",
+      "description": "تونر خلايا العنب الجذعية الكوري من فارم ستاي لتجديد خلايا البشرة ومرونتها ومقاومة علامات التقدم بالسن."
+    },
+    {
+      "id": "49",
+      "name": "Farmstay Green Tea Seed Moisture Sun Cream SPF50+ PA+++ 70g",
+      "category": "Korean",
+      "price": 450,
+      "image": "/images/farmstay_green_tea_sun_cream.png",
+      "description": "واقي شمس كوري بخلاصة بذور الشاي الأخضر المرطب مع حماية قوية SPF50+ وملمس خفيف غير دهني."
+    },
+    {
+      "id": "50",
+      "name": "Celimax Oil Control Capsule Essence 30ml",
+      "category": "Korean",
+      "price": 720,
+      "image": "/images/celimax_oil_control_capsule_essence.png",
+      "description": "إيسنس كبسولات كوري من سيليماكس لتنظيم إفراز الدهون وتضييق المسام وترطيب البشرة بعمق بدون لمعان."
+    },
+    {
+      "id": "51",
+      "name": "Celimax Pore + Dark Spot Brightening Care Sunscreen SPF50+ 50ml",
+      "category": "Korean",
+      "price": 680,
+      "image": "/images/celimax_pore_dark_spot_sunscreen.png",
+      "description": "صن سكرين كوري مفتح للبقع الداكنة والعناية بالمسام مع نياسيناميد وحمض الترانيكساميك وحماية SPF50+."
+    },
+    {
+      "id": "52",
+      "name": "Celimax Retinal Shot Tightening Booster 20ml",
+      "category": "Korean",
+      "price": 790,
+      "image": "/images/celimax_retinal_shot_booster.png",
+      "description": "بوستر الريتينال شوت الكوري المركز لشد المسام وتجديد سطح البشرة وتحفيز إنتاج الكولاجين الطبيعي."
+    },
+    {
+      "name": "Dabur Amla Kids Nourishing Shampoo",
+      "category": "Kids",
+      "price": 135,
+      "image": "/images/dabur_amla_kids_nourishing_shampoo.png",
+      "description": "شامبو دابر أملا كيدز المغذي للأطفال بزيوت طبيعية وخالي من السلفات والبارابين لتنظيف لطيف وشعر أطول وأقوى.",
+      "id": "53"
+    },
+    {
+      "name": "Tola Baby 2-in-1 Shampoo & Body Wash",
+      "category": "Kids",
+      "price": 160,
+      "image": "/images/tola_baby_shampoo_body_wash.png",
+      "description": "تولا بيبي شامبو وغسول للجسم 2 في 1 للأطفال بتركيبة طبيعية لطيفة خالية من الدموع وغنية بالبانثينول.",
+      "id": "54"
+    },
+    {
+      "name": "Super Kids Sulfate-Free Shampoo Strawberry Milkshake 300ml",
+      "category": "Kids",
+      "price": 145,
+      "image": "/images/super_kids_sulfate_free_shampoo.png",
+      "description": "سوبر كيدز شامبو أطفال خالي من السلفات والبارابين برائحة ميلك شيك الفراولة اللذيذة ولطيف على عيون الأطفال.",
+      "id": "55"
+    },
+    {
+      "name": "Eva Clinic Bebe Shampoo with Chamomile Extract",
+      "category": "Kids",
+      "price": 110,
+      "image": "/images/eva_clinic_bebe_shampoo_chamomile.png",
+      "description": "إيفا كلينيك بيبي شامبو للأطفال بخلاصة البابونج والعسل لترطيب فروة الرأس ومنع الهيشان برائحة ناعمة.",
+      "id": "56"
+    },
+    {
+      "name": "All in Bubbles Baby Shampoo & Shower Gel 450ml",
+      "category": "Kids",
+      "price": 175,
+      "image": "/images/all_in_bubbles_baby_shampoo_showergel.png",
+      "description": "أول إن بابلز شامبو وشاور جل للأطفال بحجم كبير 450 مل بالبابونج والألوفيرا وزبدة الشيا لنعومة فائقة.",
+      "id": "57"
+    },
+    {
+      "name": "Eva Clinic Bebe Shampoo Powdery Scent 200ml",
+      "category": "Kids",
+      "price": 110,
+      "image": "/images/eva_clinic_bebe_shampoo_powdery.png",
+      "description": "إيفا كلينيك بيبي شامبو للأطفال برائحة البودرة الهادئة المنعشة لتنظيف لطيف وترطيب يدوم طويلاً.",
+      "id": "58"
+    },
+    {
+      "name": "Passion Baby 2-in-1 Shampoo & Shower Gel 275ml",
+      "category": "Kids",
+      "price": 130,
+      "image": "/images/passion_baby_shampoo_showergel.png",
+      "description": "باشون بيبي شامبو وشاور جل 2 في 1 للشعر والجسم بحليب الشوفان والأفوكادو لحماية بشرة الرضع والأطفال.",
+      "id": "59"
+    },
+    {
+      "name": "Complete Baby Grooming & Health Care Kit (Pink)",
+      "category": "Kids",
+      "price": 320,
+      "image": "/images/baby_grooming_healthcare_kit.png",
+      "description": "مجموعة العناية ونظافة الرضع والأطفال المتكاملة تشمل مقص، مبرد، فرشاة، مشط، مقياس حرارة وشفاط في حقيبة منظمة.",
+      "id": "60"
+    },
+    {
+      "name": "Maybelline Sunkisser Liquid Blush",
+      "category": "Makeup",
+      "price": 320,
+      "image": "/images/maybelline_sunkisser_liquid_blush.png",
+      "description": "بلاشر سائل صن كيسر من ميبيلين لإشراقة طبيعية مفعمة بالحيوية تدوم حتى 12 ساعة.",
+      "id": "61"
+    },
+    {
+      "name": "Maybelline Super Stay Matte Ink Liquid Lipstick",
+      "category": "Makeup",
+      "price": 360,
+      "image": "/images/maybelline_superstay_matte_ink.png",
+      "description": "أحمر شفاه سائل سوبر ستاي مات إنك من ميبيلين بثبات يدوم حتى 16 ساعة دون تلطخ.",
+      "id": "62"
+    },
+    {
+      "name": "Maybelline Super Stay Vinyl Ink Liquid Lipstick",
+      "category": "Makeup",
+      "price": 380,
+      "image": "/images/maybelline_superstay_vinyl_ink.png",
+      "description": "أحمر شفاه فينيل إنك من ميبيلين بلمعة ثابتة ولون غني مقاوم للتلطخ حتى 16 ساعة.",
+      "id": "63"
+    },
+    {
+      "name": "Maybelline Contour & Highlight Eye Pencil",
+      "category": "Makeup",
+      "price": 220,
+      "image": "/images/maybelline_contour_pencil.png",
+      "description": "قلم محدد ومصحح العيون والملامح من ميبيلين لتحديد وإضاءة دقيقة وسلسة.",
+      "id": "64"
+    },
+    {
+      "name": "Maybelline Tattoo Liner Play Liquid Eyeliner",
+      "category": "Makeup",
+      "price": 290,
+      "image": "/images/maybelline_tattoo_liner_blue.png",
+      "description": "آيلاينر سائل تاتو لاينر بلاي من ميبيلين بلون أزرق جريء ومقاوم للماء والتلطخ.",
+      "id": "65"
+    },
+    {
+      "name": "SheGlam Complexion Pro Long-Lasting Matte Foundation",
+      "category": "Makeup",
+      "price": 390,
+      "image": "/images/sheglam_complexion_pro_foundation.png",
+      "description": "كريم أساس شي جلام كومبلكشن برو مات بتغطية كاملة وخفيفة تسمح للبشرة بالتنفس.",
+      "id": "66"
+    },
+    {
+      "name": "SheGlam Full Coverage Liquid Concealer",
+      "category": "Makeup",
+      "price": 240,
+      "image": "/images/sheglam_liquid_concealer.png",
+      "description": "كونسيلر سائل عالي التغطية من شي جلام لإخفاء الهالات والعيوب بلمسة نهائية طبيعية.",
+      "id": "67"
+    },
+    {
+      "name": "Revolution Conceal & Define 2in1 Super Matte Foundation",
+      "category": "Makeup",
+      "price": 370,
+      "image": "/images/revolution_conceal_define_foundation.png",
+      "description": "كريم أساس وكونسيلر 2 في 1 سوبر مات من ريفلوشن بتغطية عالية وثبات طويل.",
+      "id": "68"
+    },
+    {
+      "name": "Revolution Pout Bomb Plumping Lip Gloss",
+      "category": "Makeup",
+      "price": 260,
+      "image": "/images/revolution_pout_bomb_gloss.png",
+      "description": "ملمع شفاه باوت بومب من ريفلوشن غني بفيتامين E لترطيب وامتلاء فوري للشفاه.",
+      "id": "69"
+    },
+    {
+      "name": "Revolution Skin Silk Radiant Satin Serum Foundation",
+      "category": "Makeup",
+      "price": 420,
+      "image": "/images/revolution_skin_silk_serum_foundation.png",
+      "description": "سيروم كريم أساس سكين سيلك من ريفلوشن بلمسة ساتانية مرطبة غنية بالهيالورونيك.",
+      "id": "70"
+    },
+    {
+      "name": "Catrice Melt & Plump Juicy Lip Plumper",
+      "category": "Makeup",
+      "price": 230,
+      "image": "/images/catrice_melt_plump_lip_plumper.png",
+      "description": "مرطب وملئ الشفاه ميلت آند بلمب من كاتريس لإطلالة لامعة وممتلئة.",
+      "id": "71"
+    },
+    {
+      "name": "Catrice True Skin Hydrating Foundation with Hyaluronic Acid",
+      "category": "Makeup",
+      "price": 350,
+      "image": "/images/catrice_true_skin_foundation.png",
+      "description": "كريم أساس ترو سكين المرطب من كاتريس بحمض الهيالورونيك لتغطية متوسطة إلى عالية.",
+      "id": "72"
+    },
+    {
+      "name": "Catrice Matte Pro Shine Velvet Lipstick",
+      "category": "Makeup",
+      "price": 210,
+      "image": "/images/catrice_matte_lipstick.png",
+      "description": "أحمر شفاه مات برو شاين من كاتريس بقوام مخملي ولون مركز يدوم طويلاً.",
+      "id": "73"
+    },
+    {
+      "name": "Eighteen Plus Light Neutral Matte Foundation",
+      "category": "Makeup",
+      "price": 280,
+      "image": "/images/eighteen_plus_matte_foundation.png",
+      "description": "كريم أساس إيتين بلس مات خفيف ومقاوم للمعان ومناسب للاستخدام اليومي.",
+      "id": "74"
+    },
+    {
+      "name": "Eighteen Plus Baked Mineral Blush (Pink Glow)",
+      "category": "Makeup",
+      "price": 220,
+      "image": "/images/eighteen_plus_baked_blush.png",
+      "description": "بلاشر معدني مخبوز من إيتين بلس بلون وردي مشرق يمنح الخدود توهجاً جذاباً.",
+      "id": "75"
+    },
+    {
+      "name": "Cybele Lip & Cheek Tint",
+      "category": "Makeup",
+      "price": 140,
+      "image": "/images/cybele_lip_cheek_tint.png",
+      "description": "تينت الشفاه والخدود من سيبيل لتوريد طبيعي وثبات فائق طوال اليوم.",
+      "id": "76"
+    },
+    {
+      "name": "Cybele Matte Liquid Lipstick",
+      "category": "Makeup",
+      "price": 165,
+      "image": "/images/cybele_matte_liquid_lipstick.png",
+      "description": "أحمر شفاه سائل مات من سيبيل بتركيبة غنية ومريحة على الشفاه دون جفاف.",
+      "id": "77"
+    },
+    {
+      "name": "Cybele Nude Nail Lacquer",
+      "category": "Makeup",
+      "price": 85,
+      "image": "/images/cybele_nude_nail_lacquer.png",
+      "description": "طلاء أظافر سيبيل نود عالي اللمعان وسريع الجفاف بفرشاة احترافية سهلة الاستخدام.",
+      "id": "78"
+    },
+    {
+      "name": "Cybele Outwear Long Lasting Foundation",
+      "category": "Makeup",
+      "price": 240,
+      "image": "/images/cybele_outwear_foundation.png",
+      "description": "كريم أساس آوت وير من سيبيل بتغطية ناعمة تدوم طوال اليوم للبشرة الموحدة.",
+      "id": "79"
+    },
+    {
+      "name": "Classic Compact Powder Blush with Mirror",
+      "category": "Makeup",
+      "price": 190,
+      "image": "/images/classic_powder_blush_mirror.png",
+      "description": "أحمر خدود بودرة مدمج كلاسيكي مع مرآة داخلية لمظهر متألق في أي وقت.",
+      "id": "80"
+    },
+    {
+      "name": "GLOW'D Got Me Blushed Liquid Blush Serum",
+      "category": "Makeup",
+      "price": 280,
+      "image": "/images/glowd_liquid_blush_serum.png",
+      "description": "سيروم بلاشر سائل جلو د بتركيبة سهلة الدمج تمنح الخدود توهجاً نضراً ومشرقاً.",
+      "id": "81"
+    },
+    {
+      "name": "Feather A-Dew Tinted Moisturizer Blush",
+      "category": "Makeup",
+      "price": 260,
+      "image": "/images/feather_adew_tinted_blush.png",
+      "description": "بلاشر ومرطب خفيف فريزر إيه-ديو لترطيب الخدود وإعطاء لون ناعم مفعم بالنضارة.",
+      "id": "82"
+    },
+    {
+      "name": "Golden Rose Color Corrector Crayon",
+      "category": "Makeup",
+      "price": 175,
+      "image": "/images/golden_rose_color_corrector_crayon.png",
+      "description": "قلم مصحح عيوب البشرة والهالات السوداء من جولدن روز لتغطية دقيقة وسلسة.",
+      "id": "83"
+    },
+    {
+      "name": "Golden Rose Creamy Blush Stick",
+      "category": "Makeup",
+      "price": 210,
+      "image": "/images/golden_rose_creamy_blush_stick.png",
+      "description": "ستيك بلاشر كريمي من جولدن روز بقوام مخملي سهل الدمج بلون جذاب.",
+      "id": "84"
+    },
+    {
+      "name": "Golden Rose Dream Eyebrow Pencil with Brush",
+      "category": "Makeup",
+      "price": 130,
+      "image": "/images/golden_rose_eyebrow_pencil.png",
+      "description": "قلم حواجب دريم من جولدن روز مع فرشاة مدمجة لرسم وتحديد طبيعي للحواجب.",
+      "id": "85"
+    },
+    {
+      "name": "Golden Rose Soft & Silky Powder Blush",
+      "category": "Makeup",
+      "price": 220,
+      "image": "/images/golden_rose_soft_silky_blush.png",
+      "description": "بلاشر بودرة ناعم وحريري من جولدن روز لإشراقة مخملية ثابتة طوال اليوم.",
+      "id": "86"
+    },
+    {
+      "name": "Golden Rose Mineral Compact Pressed Powder",
+      "category": "Makeup",
+      "price": 250,
+      "image": "/images/golden_rose_mineral_compact_powder.png",
+      "description": "بودرة مضغوطة معدنية من جولدن روز لتثبيت المكياج والتحكم باللمعان.",
+      "id": "87"
+    },
+    {
+      "name": "Golden Rose Total Cover 2in1 Foundation & Concealer SPF15",
+      "category": "Makeup",
+      "price": 310,
+      "image": "/images/golden_rose_total_cover_foundation.png",
+      "description": "كريم أساس وكونسيلر توتال كفر 2 في 1 مع واقي شمس SPF15 من جولدن روز.",
+      "id": "88"
+    },
+    {
+      "name": "Golden Rose Velvet Matte Lipstick",
+      "category": "Makeup",
+      "price": 195,
+      "image": "/images/golden_rose_velvet_matte_lipstick.png",
+      "description": "أحمر شفاه فيلفيت مات الشهير من جولدن روز بتركيبة غنية بفيتامين E.",
+      "id": "89"
+    },
+    {
+      "name": "LUNA Pro-Touch Mattifying Primer Makeup Base",
+      "category": "Makeup",
+      "price": 185,
+      "image": "/images/luna_protouch_mattifying_primer.png",
+      "description": "برايمر لونا برو-تاتش المات لتنعيم المسام والتحكم بالدهون قبل المكياج.",
+      "id": "90"
+    },
+    {
+      "name": "LUNA Solar Gel Long Lasting Nail Polish",
+      "category": "Makeup",
+      "price": 95,
+      "image": "/images/luna_solar_gel_nail_polish.png",
+      "description": "طلاء أظافر سولار جل من لونا بلون عنابي غني وثبات فائق بدون أشعة UV.",
+      "id": "91"
+    },
+    {
+      "name": "LUNA Compact Pressed Face Powder with Mirror",
+      "category": "Makeup",
+      "price": 210,
+      "image": "/images/luna_compact_face_powder.png",
+      "description": "بودرة وجه مضغوطة من لونا بتصميم فرعوني مميز مع مرآة وإسفنجة لتغطية ناعمة.",
+      "id": "92"
+    },
+    {
+      "name": "Pastel Long-Wear Lime Light Nail Polish",
+      "category": "Makeup",
+      "price": 90,
+      "image": "/images/pastel_lime_light_nail_polish.png",
+      "description": "طلاء أظافر باستيل بألوان عصرية مشرقة ولمعان قوي يدوم طويلاً.",
+      "id": "93"
+    },
+    {
+      "name": "MO Barcelona Blush Perfect Look",
+      "category": "Makeup",
+      "price": 180,
+      "image": "/images/mo_barcelona_blush_perfect_look.png",
+      "description": "أحمر خدود إم أو برشلونة بيرفكت لوك بقوام بودري ناعم ولون وردي طبيعي.",
+      "id": "94"
+    },
+    {
+      "name": "MO Barcelona Classic Velvet Red Lipstick",
+      "category": "Makeup",
+      "price": 195,
+      "image": "/images/mo_barcelona_classic_red_lipstick.png",
+      "description": "أحمر شفاه كلاسيكي أحمر من إم أو برشلونة بلون كثيف وثبات راقي.",
+      "id": "95"
+    },
+    {
+      "name": "MO Barcelona Liquid Illuminator Face Glow",
+      "category": "Makeup",
+      "price": 260,
+      "image": "/images/mo_barcelona_liquid_illuminator.png",
+      "description": "هايلايتر سائل إلومينيتور من إم أو برشلونة لإضاءة ساحرة وتوهج مشرق للوجه.",
+      "id": "96"
+    },
+    {
+      "name": "Bobana Coconut Oil Ultimate Hydration 4-Piece Hair Routine",
+      "category": "Bundles",
+      "price": 480,
+      "oldPrice": 620,
+      "badge": "Save 22%",
+      "image": "/images/bobana_coconut_hydration_bundle.png",
+      "description": "مجموعة بوبانا المتكاملة لترطيب الشعر الجاف بزيت جوز الهند: شامبو 400 مل + بلسم 400 مل + حمام كريم 500 جم + ليف إن كريم 200 مل لنعومة ولمعان فائقين.",
+      "id": "97"
+    },
+    {
+      "name": "SOME BY MI Retinol Intense Anti-Aging Trial Kit (Serum + Cream)",
+      "category": "Bundles",
+      "price": 650,
+      "oldPrice": 850,
+      "badge": "Best Seller",
+      "image": "/images/somebymi_retinol_intense_trial_kit.png",
+      "description": "مجموعة سوم باي مي الكورية بالريتينول المركز: سيروم الريتينول المكثف + كريم العين ومحاربة التجاعيد وشد البشرة وإعادة المرونة والنضارة.",
+      "id": "98"
+    },
+    {
+      "name": "Kolagra Vitamin C Bikini & Sensitive Areas Whitening 3-Piece Set",
+      "category": "Bundles",
+      "price": 420,
+      "oldPrice": 560,
+      "badge": "Save 25%",
+      "image": "/images/kolagra_bikini_whitening_3piece_bundle.png",
+      "description": "مجموعة كولاجرا المتكاملة بفيتامين C لتفتيح وتوحيد لون المناطق الحساسة: غسول مبيض 200 مل + كريم تفتيح 50 مل + رول أون ديودورانت مبيض 60 مل.",
+      "id": "99"
+    },
+    {
+      "name": "Whipped Body Butter Miniature 4-Piece Luxury Gift Box Set",
+      "category": "Bundles",
+      "price": 350,
+      "oldPrice": 480,
+      "badge": "Gift Box",
+      "image": "/images/whipped_body_butter_4piece_gift_set.png",
+      "description": "بوكس هدايا فاخر يحتوي على 4 عبوات ميني من زبدة الجسم المخفوقة بروائح طبيعية ساحرة لترطيب عميق ونعومة تدوم طوال اليوم.",
+      "id": "100"
+    },
+    {
+      "name": "Adams For Men Confidently Groomed 3-Piece Luxury Gift Box",
+      "category": "Bundles",
+      "price": 490,
+      "oldPrice": 650,
+      "badge": "Men Care",
+      "image": "/images/adams_for_men_grooming_gift_box.png",
+      "description": "صندوق هدايا رجالي فاخر وأنيق من أدامز: شاور جل للجسم والشعر + صابونة فاخرة معطرة + منشفة قطنية مطرزة عالية الجودة.",
+      "id": "101"
+    },
+    {
+      "name": "Source Beauty 3-Piece Fragrance Body Mist Discovery Set",
+      "category": "Bundles",
+      "price": 380,
+      "oldPrice": 500,
+      "badge": "Top Pick",
+      "image": "/images/source_beauty_body_mist_discovery_set.png",
+      "description": "مجموعة معطرات الجسم ديسكفري من سورس بيوتي 3 قطع: عطر Cloud 9 المنعش + Moon Vanilla الدافئ + White Musk الجذاب في بوكس مميز.",
+      "id": "102"
+    },
+    {
+      "name": "Bubbizz Hair Essentials 3-Piece Complete Care Bundle",
+      "category": "Bundles",
+      "price": 390,
+      "oldPrice": 520,
+      "badge": "Save 25%",
+      "image": "/images/bubbizz_hair_essentials_bundle.png",
+      "description": "مجموعة بوبيز الأساسية للعناية بالشعر الكيرلي والمموج: شامبو مغذي + بلسم مرطب + كريم ليف إن في بوكس هدايا جذاب وملون.",
+      "id": "103"
+    },
+    {
+      "name": "Braes Men Complete 5-Piece Hair & Grooming Routine Set with Bag",
+      "category": "Bundles",
+      "price": 680,
+      "oldPrice": 920,
+      "badge": "Complete Set",
+      "image": "/images/braes_men_complete_hair_grooming_set.png",
+      "description": "مجموعة بريس الرجالية المتكاملة للعناية بالشعر واللحية: شامبو مقوي + بلسم مرطب + كريم تصفيف + فرشاة خشبية طبيعية + حقيبة جلدية للسفر.",
+      "id": "104"
+    },
+    {
+      "name": "Infinity Biovita Vegan Gummies + Omega RX Hair, Skin & Nails Duo",
+      "category": "Bundles",
+      "price": 520,
+      "oldPrice": 680,
+      "badge": "Health & Glow",
+      "image": "/images/infinity_biovita_omega_beauty_duo.png",
+      "description": "ثنائي الجمال والصحة من إنفينيتي: فيتامينات بيوفيتا جاميز نباتية لتطويل الشعر والأظافر 60 قطعة + كبسولات أوميجا RX بزيت السمك النقي لنضارة البشرة.",
+      "id": "105"
+    },
+    {
+      "name": "Bobana Argan Oil Damage Treatment 4-Piece Complete Hair Routine",
+      "category": "Bundles",
+      "price": 490,
+      "oldPrice": 650,
+      "badge": "Save 24%",
+      "image": "/images/bobana_argan_oil_treatment_bundle.png",
+      "description": "روتين بوبانا العلاجي المتكامل لترميم الشعر التالف بزيت الأرجان: شامبو معالج + بلسم مغذي + ماسك ترميم مركز + سيروم ليف إن لحماية أطراف الشعر.",
+      "id": "106"
+    },
+    {
+      "id": "107",
+      "name": "Ardell Aqua Lashes 341 (Water-Activated)",
+      "price": 280,
+      "description": "رموش صناعية مائية سهلة الاستخدام بتقنية التنشيط بالماء بدون الحاجة لأي صمغ لاصق. خفيفة وتمنح مظهراً طبيعياً وجذاباً.",
+      "category": "Makeup",
+      "image": "/images/ardell_aqua_lashes_341.png"
+    },
+    {
+      "id": "108",
+      "name": "Ardell Light As Air 522 Lashes + DUO Glue",
+      "price": 320,
+      "description": "رموش صناعية فائقة الخفة بوزن أقل 50% مع كثافة كاملة تدوم طوال اليوم. تأتي مع هدية لاصق DUO الأصلي.",
+      "category": "Makeup",
+      "image": "/images/ardell_light_as_air_lashes_522.png"
+    },
+    {
+      "id": "109",
+      "name": "Ardell TextureYES 585 Natural Lashes",
+      "price": 290,
+      "description": "رموش طبيعية 100% متدرجة الكثافة تمنح العيون جاذبية ساحرة وتأثيراً ثلاثي الأبعاد متقناً لجميع المناسبات.",
+      "category": "Makeup",
+      "image": "/images/ardell_textureyes_lashes_585.png"
+    },
+    {
+      "id": "110",
+      "name": "Capixy Anti-Dandruff Scalp Serum Spray 120ml",
+      "price": 340,
+      "description": "بخاخ سيروم كابيكسي لعلاج قشرة الرأس واستعادة توازن فروة الرأس بخل التفاح وزيت النيم وحمض الساليسيليك.",
+      "category": "Hair Care",
+      "image": "/images/capixy_antidandruff_serum_spray.png"
+    },
+    {
+      "id": "111",
+      "name": "Capixy Hair Fertilizer Intense Dry Foam 120ml",
+      "price": 410,
+      "description": "فوم كابيكسي المكثف لتغذية وإنبات الشعر بمركب R'CP الثوري (Redensyl, Procapil, Capixyl) لعلاج التساقط الشديد.",
+      "category": "Hair Care",
+      "image": "/images/capixy_hair_fertilizer_dry_foam.png"
+    },
+    {
+      "id": "112",
+      "name": "Capixy Hair Fertilizer Repair Serum 120ml",
+      "price": 360,
+      "description": "سيروم كابيكسي المقوي للشعر لعلاج التقصف وتنعيم الأطراف التالفة مع الحرير المتحلل والكابيكسيل.",
+      "category": "Hair Care",
+      "image": "/images/capixy_hair_fertilizer_serum.png"
+    },
+    {
+      "id": "113",
+      "name": "Capixy Hair Fertilizer Nourishing Mask 250g",
+      "price": 380,
+      "description": "ماسك كابيكسي المغذي بعمق لإعادة بناء ألياف الشعر التالف وترطيبه وتقليل الهيشان والتساقط.",
+      "category": "Hair Care",
+      "image": "/images/capixy_ultimate_nourishing_hair_mask.png"
+    },
+    {
+      "id": "114",
+      "name": "Capixy Hair Fertilizer Tonic Spray 250ml",
+      "price": 350,
+      "description": "تونيك كابيكسي اليومي المقوي لبصيلات الشعر بمستخلص الكابيكسيل والأرجينين لمنع التساقط وزيادة الكثافة.",
+      "category": "Hair Care",
+      "image": "/images/capixy_hair_fertilizer_tonic_spray.png"
+    },
+    {
+      "id": "115",
+      "name": "Capixy Hair Fertilizer Anti-Hair Loss Shampoo 250ml",
+      "price": 290,
+      "description": "شامبو كابيكسي الطبي الخالي من السلفات والبارابين، غني بالبيوتين والصبار لتنظيف الفروة وتقوية الشعر من الجذور.",
+      "category": "Hair Care",
+      "image": "/images/capixy_hair_fertilizer_shampoo.png"
+    },
+    {
+      "id": "116",
+      "name": "Capixy Hair Fertilizer Styling Cream 200ml",
+      "price": 270,
+      "description": "كريم كابيكسي التصفيفي المقاوم للتساقط بزيت الأرجان وخلاصة البلميط المنشاري لترطيب الشعر وتسهيل تصفيفه.",
+      "category": "Hair Care",
+      "image": "/images/capixy_hair_fertilizer_cream.png"
+    },
+    {
+      "id": "117",
+      "name": "Capixy Anti-Hair Loss Scalp Vials (Ampoules)",
+      "price": 490,
+      "description": "أمبولات كابيكسي المركزة لعلاج تساقط الشعر وتنشيط الدورة الدموية في فروة الرأس وتحفيز الإنبات.",
+      "category": "Hair Care",
+      "image": "/images/capixy_anti_hair_loss_vials.png"
+    },
+    {
+      "id": "118",
+      "name": "Evelin Groovy Growth Scalp Serum 100ml",
+      "price": 330,
+      "description": "سيروم إيفيلين جروفي جروث لتكثيف الفروة وإنبات الفراغات بتركيبة الزيوت الطبيعية المحفزة للنمو.",
+      "category": "Hair Care",
+      "image": "/images/evelin_groovy_growth_scalp_serum.png"
+    },
+    {
+      "id": "119",
+      "name": "Evelin Groovy Growth Hair Mask 300ml",
+      "price": 310,
+      "description": "ماسك إيفيلين جروفي جروث المعزز لنمو وترطيب الشعر الجاف والمجهد وتنعيم ملمسه.",
+      "category": "Hair Care",
+      "image": "/images/evelin_groovy_growth_hair_mask.png"
+    },
+    {
+      "id": "120",
+      "name": "Evelin Groovy Growth Conditioner 300ml",
+      "price": 260,
+      "description": "بلسم إيفيلين جروفي جروث الغني بالكافيين وإكليل الجبل والكركم لفك التشابك وتقوية خصلات الشعر.",
+      "category": "Hair Care",
+      "image": "/images/evelin_groovy_growth_hair_conditioner.png"
+    },
+    {
+      "id": "121",
+      "name": "Evelin Groovy Growth Revitalizing Shampoo 300ml",
+      "price": 260,
+      "description": "شامبو إيفيلين جروفي جروث المنشط لنمو الشعر بتركيبة الشاي الأخضر وإكليل الجبل لتنظيف لطيف وحيوية مستمرة.",
+      "category": "Hair Care",
+      "image": "/images/evelin_groovy_growth_hair_shampoo.png"
+    }
+  ]
+}
