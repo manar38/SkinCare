@@ -1,7 +1,10 @@
 import React, { useEffect } from "react";
 import { BrowserRouter as Router, Routes, Route, useLocation } from "react-router-dom";
+import { AuthProvider } from "./viewmodels/AuthContext";
 import { ProductProvider } from "./viewmodels/ProductContext";
 import { CartProvider } from "./viewmodels/CartContext";
+import { WishlistProvider } from "./viewmodels/WishlistContext";
+import { QuickViewProvider } from "./viewmodels/QuickViewContext";
 
 function ScrollToTop() {
   const { pathname, search } = useLocation();
@@ -19,8 +22,8 @@ import ProductList from "./views/ProductList";
 import ProductDetail from "./views/ProductDetail";
 import Cart from "./views/Cart";
 import Checkout from "./views/Checkout";
+import Wishlist from "./views/Wishlist";
 import Bundles from "./views/Bundles";
-import Offers from "./views/Offers";
 import About from "./views/About";
 import Contact from "./views/Contact";
 
@@ -32,39 +35,45 @@ import EditProduct from "./views/admin/EditProduct";
 
 function App() {
   return (
-    <ProductProvider>
-      <CartProvider>
-        <Router>
-          <ScrollToTop />
-          <div className="flex flex-col" style={{ minHeight: "100vh" }}>
-            <Navbar />
-            <main style={{ flex: 1 }}>
-              <Routes>
-                {/* Storefront Routes */}
-                <Route path="/" element={<Home />} />
-                <Route path="/products" element={<ProductList />} />
-                <Route path="/product/:id" element={<ProductDetail />} />
-                <Route path="/cart" element={<Cart />} />
-                <Route path="/checkout" element={<Checkout />} />
-                <Route path="/bundles" element={<Bundles />} />
-                <Route path="/routines" element={<Bundles />} />
-                <Route path="/offers" element={<Offers />} />
-                <Route path="/about" element={<About />} />
-                <Route path="/contact" element={<Contact />} />
+    <AuthProvider>
+      <ProductProvider>
+        <CartProvider>
+          <WishlistProvider>
+            <QuickViewProvider>
+            <Router>
+              <ScrollToTop />
+              <div className="flex flex-col" style={{ minHeight: "100vh" }}>
+                <Navbar />
+                <main style={{ flex: 1 }}>
+                  <Routes>
+                    {/* Storefront Routes */}
+                    <Route path="/" element={<Home />} />
+                    <Route path="/products" element={<ProductList />} />
+                    <Route path="/product/:id" element={<ProductDetail />} />
+                    <Route path="/cart" element={<Cart />} />
+                    <Route path="/checkout" element={<Checkout />} />
+                    <Route path="/wishlist" element={<Wishlist />} />
+                    <Route path="/bundles" element={<Bundles />} />
+                    <Route path="/routines" element={<Bundles />} />
+                    <Route path="/about" element={<About />} />
+                    <Route path="/contact" element={<Contact />} />
 
-                {/* Admin Routes */}
-                <Route path="/admin" element={<AdminLayout />}>
-                  <Route index element={<ProductManager />} />
-                  <Route path="add" element={<AddProduct />} />
-                  <Route path="edit/:id" element={<EditProduct />} />
-                </Route>
-              </Routes>
-            </main>
-            <Footer />
-          </div>
-        </Router>
+                    {/* Admin Routes */}
+                    <Route path="/admin" element={<AdminLayout />}>
+                      <Route index element={<ProductManager />} />
+                      <Route path="add" element={<AddProduct />} />
+                      <Route path="edit/:id" element={<EditProduct />} />
+                    </Route>
+                  </Routes>
+                </main>
+                <Footer />
+              </div>
+            </Router>
+          </QuickViewProvider>
+        </WishlistProvider>
       </CartProvider>
     </ProductProvider>
+  </AuthProvider>
   );
 }
 

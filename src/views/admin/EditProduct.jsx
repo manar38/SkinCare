@@ -1,53 +1,121 @@
 import React, { useState, useContext, useEffect } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { ProductContext } from "../../viewmodels/ProductContext";
-import { CheckCircle } from "lucide-react";
+import { uploadProductImage, standardizeProductImage } from "../../services/storageService";
+import { CheckCircle, AlertCircle, ImageIcon } from "lucide-react";
+
+const CATEGORIES = [
+  { value: "Skin Care", label: "Skin Care (العناية بالبشرة)" },
+  { value: "Hair Care", label: "Hair Care (العناية بالشعر)" },
+  { value: "Body Care", label: "Body Care (العناية بالجسم)" },
+  { value: "Korean",    label: "Korean K-Beauty (كوري)" },
+  { value: "Makeup",    label: "Makeup (مكياج)" },
+  { value: "Kids",      label: "Kids (الأطفال)" },
+  { value: "Bundles",   label: "Bundles (باقات وعروض)" },
+];
 
 const EditProduct = () => {
   const { id } = useParams();
   const { getProductById, updateProduct } = useContext(ProductContext);
   const navigate = useNavigate();
-  const [success, setSuccess] = useState(false);
 
   const [formData, setFormData] = useState({
     name: "",
     price: "",
-    description: "",
-    image: "",
+    oldPrice: "",
     category: "Skin Care",
+    image: "",
+    description: "",
+    isNewArrival: true,
+    stock: 50,
   });
+
+  const [imageFile, setImageFile] = useState(null);
+  const [imagePreview, setImagePreview] = useState("");
+  const [uploadProgress, setUploadProgress] = useState(0);
+  const [isUploading, setIsUploading] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [error, setError] = useState(null);
+  const [success, setSuccess] = useState(false);
 
   useEffect(() => {
     const product = getProductById(id);
     if (product) {
       setFormData({
-        name: product.name,
-        price: product.price,
-        description: product.description,
-        image: product.image,
-        category: product.category,
+        name: product.name || "",
+        price: product.price || "",
+        oldPrice: product.oldPrice || "",
+        category: product.category || "Skin Care",
+        image: product.image || "",
+        description: product.description || "",
+        isNewArrival: product.isNewArrival !== undefined ? product.isNewArrival : true,
+        stock: product.stock !== undefined ? product.stock : 50,
       });
+      setImagePreview(product.image || "");
     }
   }, [id, getProductById]);
 
   const handleChange = (e) => {
-    const { name, value } = e.target;
+    const { name, value, type, checked } = e.target;
     setFormData((prev) => ({
       ...prev,
-      [name]: value,
+      [name]: type === "checkbox" ? checked : value,
     }));
   };
 
-  const handleSubmit = (e) => {
+  const handleFileChange = async (e) => {
+    const file = e.target.files[0];
+    if (file) {
+      setImageFile(file);
+      try {
+        const standardized = await standardizeProductImage(file);
+        setImagePreview(URL.createObjectURL(standardized));
+      } catch (_) {
+        setImagePreview(URL.createObjectURL(file));
+      }
+    }
+  };
+
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    updateProduct(id, {
-      ...formData,
-      price: parseFloat(formData.price),
-    });
-    setSuccess(true);
-    setTimeout(() => {
-      navigate("/admin");
-    }, 1500);
+    setError(null);
+    setIsSubmitting(true);
+
+    try {
+      let finalImageUrl = formData.image;
+
+      if (imageFile) {
+        setIsUploading(true);
+        try {
+          finalImageUrl = await uploadProductImage(imageFile, (progress) => {
+            setUploadProgress(progress);
+          });
+        } catch (uploadErr) {
+          console.warn("Storage upload failed, keeping current image:", uploadErr);
+          finalImageUrl = formData.image;
+        } finally {
+          setIsUploading(false);
+        }
+      }
+
+      await updateProduct(id, {
+        ...formData,
+        image: finalImageUrl,
+        price: parseFloat(formData.price),
+        oldPrice: formData.oldPrice ? parseFloat(formData.oldPrice) : null,
+        stock: parseInt(formData.stock, 10) || 50,
+      });
+
+      setSuccess(true);
+      setTimeout(() => {
+        navigate("/admin");
+      }, 1500);
+    } catch (err) {
+      console.error("Error updating product:", err);
+      setError(err.message || "Failed to update product");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   if (success) {
@@ -64,7 +132,7 @@ const EditProduct = () => {
         >
           <CheckCircle size={48} color="var(--primary-dark)" />
         </div>
-        <h2>Product Updated Successfully!</h2>
+        <h2>Product Updated Successfully in Firebase!</h2>
         <p style={{ color: "var(--text-body)" }}>
           Redirecting to product list...
         </p>
@@ -73,12 +141,20 @@ const EditProduct = () => {
   }
 
   return (
-    <div className="card">
-      <h1 style={{ marginBottom: "1.5rem", fontSize: "1.5rem" }}>
-        Edit Product
+    <div className="card" style={{ maxWidth: "800px", margin: "0 auto" }}>
+      <h1 style={{ marginBottom: "1.5rem", fontSize: "1.5rem", borderBottom: "1px solid var(--border)", paddingBottom: "0.75rem" }}>
+        Edit Product (تعديل المنتج)
       </h1>
 
+      {error && (
+        <div style={{ backgroundColor: "var(--burgundy-50)", color: "var(--burgundy-900)", border: "1px solid var(--burgundy-200)", padding: "1rem", borderRadius: "8px", marginBottom: "1.5rem", display: "flex", alignItems: "center", gap: "0.5rem" }}>
+          <AlertCircle size={20} color="var(--burgundy-700)" />
+          <span>{error}</span>
+        </div>
+      )}
+
       <form onSubmit={handleSubmit} className="flex flex-col gap-4">
+        {/* Basic Info */}
         <div className="grid md:grid-cols-2 gap-4">
           <div className="input-group">
             <label>Product Name</label>
@@ -91,8 +167,29 @@ const EditProduct = () => {
               required
             />
           </div>
+
           <div className="input-group">
-            <label>Price (ج.م)</label>
+            <label>Category (التصنيف)</label>
+            <select
+              name="category"
+              value={formData.category}
+              onChange={handleChange}
+              className="input-field"
+              required
+            >
+              {CATEGORIES.map((c) => (
+                <option key={c.value} value={c.value}>
+                  {c.label}
+                </option>
+              ))}
+            </select>
+          </div>
+        </div>
+
+        {/* Pricing & Stock */}
+        <div className="grid md:grid-cols-3 gap-4">
+          <div className="input-group">
+            <label>Selling Price (ج.م) *</label>
             <input
               type="number"
               name="price"
@@ -104,42 +201,118 @@ const EditProduct = () => {
               required
             />
           </div>
-        </div>
 
-        <div className="grid md:grid-cols-2 gap-4">
           <div className="input-group">
-            <label>Category</label>
-            <select
-              name="category"
-              value={formData.category}
-              onChange={handleChange}
-              className="input-field"
-              required
-            >
-              <option value="Skin Care">Skin Care</option>
-              <option value="Hair Care">Hair Care</option>
-              <option value="Body Care">Body Care</option>
-              <option value="Korean">Korean</option>
-              <option value="Makeup">Makeup</option>
-              <option value="Kids">Kids</option>
-            </select>
-          </div>
-          <div className="input-group">
-            <label>Image URL</label>
+            <label>Old Price (سعر قبل الخصم - اختياري)</label>
             <input
-              type="url"
-              name="image"
-              value={formData.image}
+              type="number"
+              name="oldPrice"
+              value={formData.oldPrice}
               onChange={handleChange}
               className="input-field"
-              placeholder="https://..."
-              required
+              step="0.01"
+              min="0"
+            />
+          </div>
+
+          <div className="input-group">
+            <label>Stock (الكمية في المخزن)</label>
+            <input
+              type="number"
+              name="stock"
+              value={formData.stock}
+              onChange={handleChange}
+              className="input-field"
+              min="0"
             />
           </div>
         </div>
 
+        {/* Cloudinary Image Upload */}
+        <div className="card" style={{ backgroundColor: "var(--beige-100)", border: "1px dashed var(--border)", padding: "1.5rem" }}>
+          <h3 style={{ fontSize: "1rem", marginBottom: "0.75rem", display: "flex", alignItems: "center", gap: "0.5rem" }}>
+            <ImageIcon size={18} />
+            <span>Update Product Image (Cloudinary — مجاني 25GB)</span>
+          </h3>
+
+          <div className="grid md:grid-cols-2 gap-4 items-center">
+            <div>
+              <label style={{ display: "block", marginBottom: "0.5rem", fontSize: "0.875rem", color: "var(--text-body)" }}>
+                Upload new image (Cloudinary):
+              </label>
+              <input
+                type="file"
+                accept="image/*"
+                onChange={handleFileChange}
+                className="input-field"
+                style={{ padding: "0.5rem" }}
+              />
+            </div>
+
+            <div>
+              <label style={{ display: "block", marginBottom: "0.5rem", fontSize: "0.875rem", color: "var(--text-body)" }}>
+                Or Direct Image URL:
+              </label>
+              <input
+                type="url"
+                name="image"
+                value={formData.image}
+                onChange={(e) => {
+                  handleChange(e);
+                  if (e.target.value) setImagePreview(e.target.value);
+                }}
+                className="input-field"
+              />
+            </div>
+          </div>
+
+          {/* Preview */}
+          {imagePreview && (
+            <div style={{ marginTop: "1rem", display: "flex", alignItems: "center", gap: "1rem" }}>
+              <img
+                src={imagePreview}
+                alt="Preview"
+                style={{ width: "80px", height: "80px", objectFit: "cover", borderRadius: "8px", border: "1px solid var(--border)" }}
+              />
+              <div style={{ flex: 1 }}>
+                <span style={{ fontSize: "0.875rem", fontWeight: "500", display: "block" }}>
+                  {imageFile ? imageFile.name : "Current Image"}
+                </span>
+                {isUploading && (
+                  <div style={{ width: "100%", backgroundColor: "var(--beige-200)", borderRadius: "4px", height: "8px", marginTop: "0.5rem", overflow: "hidden" }}>
+                    <div
+                      style={{
+                        width: `${uploadProgress}%`,
+                        backgroundColor: "var(--primary-dark)",
+                        height: "100%",
+                        transition: "width 0.2s ease",
+                      }}
+                    />
+                  </div>
+                )}
+              </div>
+            </div>
+          )}
+        </div>
+
+        {/* New Arrival & Badges */}
+        <div style={{ display: "flex", alignItems: "center", gap: "0.75rem", padding: "0.5rem 0" }}>
+          <input
+            type="checkbox"
+            id="isNewArrival"
+            name="isNewArrival"
+            checked={formData.isNewArrival}
+            onChange={handleChange}
+            style={{ width: "18px", height: "18px", accentColor: "var(--primary-dark)" }}
+          />
+          <label htmlFor="isNewArrival" style={{ fontWeight: "500", cursor: "pointer" }}>
+            Mark as New Arrival (الظهور في قسم أحدث المنتجات)
+          </label>
+        </div>
+
+        {/* Description */}
         <div className="input-group">
-          <label>Description</label>
+          <label>Description (وصف المنتج)</label>
           <textarea
             name="description"
             value={formData.description}
@@ -151,16 +324,22 @@ const EditProduct = () => {
           ></textarea>
         </div>
 
+        {/* Actions */}
         <div className="flex justify-end gap-4 mt-4">
           <button
             type="button"
             onClick={() => navigate("/admin")}
             className="btn btn-outline"
+            disabled={isSubmitting}
           >
             Cancel
           </button>
-          <button type="submit" className="btn btn-primary">
-            Save Changes
+          <button
+            type="submit"
+            className="btn btn-primary"
+            disabled={isSubmitting}
+          >
+            {isSubmitting ? "Saving to Firebase..." : "Save Changes"}
           </button>
         </div>
       </form>

@@ -3,8 +3,48 @@ import { CartModel } from "../models/CartModel";
 
 export const CartContext = createContext();
 
+export const AVAILABLE_COUPONS = [
+  {
+    code: "KGLOW15",
+    type: "percent",
+    value: 15,
+    label: "خصم 15% على جميع المنتجات",
+  },
+  {
+    code: "BEAUTY20",
+    type: "percent",
+    value: 20,
+    label: "خصم 20% لفترة محدودة",
+  },
+  {
+    code: "GLOW10",
+    type: "percent",
+    value: 10,
+    label: "خصم 10% على العناية بالبشرة",
+  },
+  {
+    code: "SAVE50",
+    type: "fixed",
+    value: 50,
+    label: "خصم 50 ج.م على إجمالي الطلب",
+  },
+  {
+    code: "MILE10",
+    type: "percent",
+    value: 10,
+    label: "خصم 10% كود ترحيبي مايل كوزمو",
+  },
+  {
+    code: "FIRSTBUY",
+    type: "percent",
+    value: 15,
+    label: "خصم 15% للطلب الأول",
+  },
+];
+
 export const CartProvider = ({ children }) => {
   const [cart, setCart] = useState([]);
+  const [appliedCoupon, setAppliedCoupon] = useState(null);
 
   useEffect(() => {
     setCart(CartModel.getCart());
@@ -54,6 +94,7 @@ export const CartProvider = ({ children }) => {
 
   const clearCart = () => {
     setCart([]);
+    setAppliedCoupon(null);
   };
 
   const cartTotal = cart.reduce(
@@ -61,6 +102,46 @@ export const CartProvider = ({ children }) => {
     0,
   );
   const cartItemCount = cart.reduce((count, item) => count + item.quantity, 0);
+
+  // Discount calculation
+  let discountAmount = 0;
+  if (appliedCoupon && cartTotal > 0) {
+    if (appliedCoupon.type === "percent") {
+      discountAmount = Math.round((cartTotal * appliedCoupon.value) / 100);
+    } else if (appliedCoupon.type === "fixed") {
+      discountAmount = Math.min(cartTotal, appliedCoupon.value);
+    }
+  }
+
+  const finalTotal = Math.max(0, cartTotal - discountAmount);
+
+  const applyCoupon = (rawCode) => {
+    if (!rawCode || !rawCode.trim()) {
+      return { success: false, message: "يرجى إدخال كود الخصم أولاً" };
+    }
+    const cleanCode = rawCode.trim().toUpperCase();
+    const found = AVAILABLE_COUPONS.find(
+      (c) => c.code.toUpperCase() === cleanCode,
+    );
+
+    if (found) {
+      setAppliedCoupon(found);
+      return {
+        success: true,
+        coupon: found,
+        message: `تم تطبيق كود الخصم "${found.code}" بنجاح!`,
+      };
+    } else {
+      return {
+        success: false,
+        message: "كود الخصم غير صحيح أو منتهي الصلاحية",
+      };
+    }
+  };
+
+  const removeCoupon = () => {
+    setAppliedCoupon(null);
+  };
 
   return (
     <CartContext.Provider
@@ -72,6 +153,12 @@ export const CartProvider = ({ children }) => {
         clearCart,
         cartTotal,
         cartItemCount,
+        appliedCoupon,
+        applyCoupon,
+        removeCoupon,
+        discountAmount,
+        finalTotal,
+        availableCoupons: AVAILABLE_COUPONS,
       }}
     >
       {children}

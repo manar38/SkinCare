@@ -1,11 +1,20 @@
 import React, { useContext } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { CartContext } from "../viewmodels/CartContext";
-import { Trash2, ArrowRight, ShoppingBag } from "lucide-react";
+import { getResponsiveImageProps } from "../services/storageService";
+import { Trash2, ArrowRight, ShoppingBag, Tag } from "lucide-react";
+import SEO from "./components/SEO";
 
 const Cart = () => {
-  const { cart, updateQuantity, removeFromCart, cartTotal } =
-    useContext(CartContext);
+  const {
+    cart,
+    updateQuantity,
+    removeFromCart,
+    cartTotal,
+    appliedCoupon,
+    discountAmount,
+    finalTotal,
+  } = useContext(CartContext);
   const navigate = useNavigate();
 
   if (cart.length === 0) {
@@ -14,6 +23,7 @@ const Cart = () => {
         className="container"
         style={{ padding: "5rem 1.5rem", textAlign: "center" }}
       >
+        <SEO title="Shopping Bag" noindex={true} />
         <div
           style={{
             display: "inline-block",
@@ -41,7 +51,8 @@ const Cart = () => {
       className="container animate-fade-in"
       style={{ padding: "3rem 1.5rem" }}
     >
-      <h1 style={{ marginBottom: "2rem" }}>Shopping Cart</h1>
+      <SEO title="Shopping Bag" noindex={true} />
+      <h1 style={{ marginBottom: "2rem" }}>Shopping Cart (سلة المشتريات)</h1>
 
       <div className="grid md:grid-cols-3 gap-8">
         <div style={{ gridColumn: "span 2" }} className="flex flex-col gap-4">
@@ -53,13 +64,18 @@ const Cart = () => {
             >
               <div className="flex items-center gap-4">
                 <img
-                  src={item.product.image}
+                  {...getResponsiveImageProps(item.product.image, "thumb")}
                   alt={item.product.name}
+                  loading="lazy"
+                  decoding="async"
                   style={{
                     width: "80px",
                     height: "80px",
-                    objectFit: "cover",
+                    objectFit: "contain",
+                    backgroundColor: "var(--beige-50)",
+                    padding: "4px",
                     borderRadius: "var(--radius-md)",
+                    border: "1px solid var(--border-light)",
                   }}
                 />
                 <div>
@@ -120,7 +136,7 @@ const Cart = () => {
                 <button
                   onClick={() => removeFromCart(item.product.id)}
                   className="btn-icon"
-                  style={{ backgroundColor: "var(--danger)", color: "white" }}
+                  style={{ backgroundColor: "var(--burgundy-700)", color: "var(--beige-50)" }}
                 >
                   <Trash2 size={16} />
                 </button>
@@ -134,20 +150,51 @@ const Cart = () => {
             <h3 style={{ marginBottom: "1.5rem" }}>Order Summary</h3>
             <div
               className="flex justify-between"
-              style={{ marginBottom: "1rem", color: "var(--text-body)" }}
+              style={{ marginBottom: "0.85rem", color: "var(--text-body)" }}
             >
-              <span>Subtotal</span>
+              <span>Subtotal (المجموع الفرعي)</span>
               <span>{cartTotal} ج.م</span>
             </div>
+
+            {appliedCoupon && discountAmount > 0 && (
+              <div
+                className="flex justify-between animate-fade-in"
+                style={{ marginBottom: "0.85rem", color: "var(--burgundy-700)", fontWeight: 600 }}
+              >
+                <span className="flex items-center gap-1">
+                  <Tag size={14} /> كود الخصم ({appliedCoupon.code})
+                </span>
+                <span>-{discountAmount} ج.م</span>
+              </div>
+            )}
+
             <div
               className="flex justify-between"
-              style={{ marginBottom: "1rem", color: "var(--text-body)" }}
+              style={{ marginBottom: "0.85rem", color: "var(--text-body)" }}
             >
-              <span>Shipping</span>
+              <span>Shipping (الشحن)</span>
               <span style={{ color: "var(--primary-dark)", fontWeight: "600" }}>
-                Free
+                Free / مجاناً
               </span>
             </div>
+
+            <div
+              style={{
+                backgroundColor: "var(--primary-light)",
+                borderRadius: "var(--radius-sm)",
+                padding: "0.6rem 0.8rem",
+                fontSize: "0.8rem",
+                color: "var(--text-dark)",
+                marginBottom: "1rem",
+                display: "flex",
+                alignItems: "center",
+                gap: "0.4rem",
+              }}
+            >
+              <Tag size={14} color="var(--primary-dark)" />
+              <span>يمكنكِ إضافة أو تعديل <strong>كود الخصم</strong> في صفحة الدفع!</span>
+            </div>
+
             <div
               style={{
                 borderTop: "1px solid var(--primary-base)",
@@ -155,20 +202,35 @@ const Cart = () => {
               }}
             ></div>
             <div
-              className="flex justify-between"
+              className="flex justify-between items-baseline"
               style={{
-                marginBottom: "2rem",
-                fontSize: "1.25rem",
+                marginBottom: "1.5rem",
+                fontSize: "1.3rem",
                 fontWeight: "700",
               }}
             >
-              <span>Total</span>
-              <span>{cartTotal} ج.م</span>
+              <span>Total (الإجمالي)</span>
+              <div style={{ textAlign: "right" }}>
+                {discountAmount > 0 && (
+                  <span
+                    style={{
+                      textDecoration: "line-through",
+                      color: "var(--beige-600)",
+                      fontSize: "0.95rem",
+                      marginLeft: "0.5rem",
+                      fontWeight: "normal",
+                    }}
+                  >
+                    {cartTotal} ج.م
+                  </span>
+                )}
+                <span>{finalTotal} ج.م</span>
+              </div>
             </div>
             <button
               onClick={() => navigate("/checkout")}
               className="btn btn-primary"
-              style={{ width: "100%", padding: "1rem" }}
+              style={{ width: "100%", padding: "1rem", fontSize: "1.05rem" }}
             >
               Proceed to Checkout <ArrowRight size={18} />
             </button>

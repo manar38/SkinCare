@@ -1,4 +1,14 @@
-# Logs
+# Environment & Secrets
+.env
+.env*.local
+
+# Local Working & Scratch Directories
+scratch/
+photos/
+public/photos/
+public/images/drive_products/
+public/products_enhanced.json
+
 logs
 *.log
 npm-debug.log*

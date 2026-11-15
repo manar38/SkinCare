@@ -1,20 +1,96 @@
 import React, { useContext, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { CartContext } from "../viewmodels/CartContext";
-import { CheckCircle, CreditCard, Banknote } from "lucide-react";
+import { getResponsiveImageProps } from "../services/storageService";
+import SEO from "./components/SEO";
+import {
+  CheckCircle,
+  Banknote,
+  Tag,
+  Percent,
+  Sparkles,
+  X,
+  AlertCircle,
+  Check,
+  Truck,
+  MapPin,
+  Phone,
+  User,
+} from "lucide-react";
 
 const Checkout = () => {
-  const { cartTotal, clearCart, cart } = useContext(CartContext);
+  const {
+    cartTotal,
+    clearCart,
+    cart,
+    appliedCoupon,
+    applyCoupon,
+    removeCoupon,
+    discountAmount,
+    finalTotal,
+    availableCoupons,
+  } = useContext(CartContext);
+
   const navigate = useNavigate();
   const [isSuccess, setIsSuccess] = useState(false);
-  const [paymentMethod, setPaymentMethod] = useState("cod");
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [couponInput, setCouponInput] = useState("");
+  const [couponFeedback, setCouponFeedback] = useState(null);
+  const [orderSummarySnapshot, setOrderSummarySnapshot] = useState(null);
+
+  const handleApplyCoupon = (overrideCode = null) => {
+    const code = (overrideCode || couponInput).trim();
+    if (!code) {
+      setCouponFeedback({
+        isError: true,
+        text: "يرجى كتابة كود الخصم أولاً",
+      });
+      return;
+    }
+
+    const res = applyCoupon(code);
+    if (res.success) {
+      setCouponFeedback({
+        isError: false,
+        text: res.message,
+      });
+      setCouponInput("");
+    } else {
+      setCouponFeedback({
+        isError: true,
+        text: res.message,
+      });
+    }
+  };
+
+  const handleQuickApply = (code) => {
+    setCouponInput(code);
+    handleApplyCoupon(code);
+  };
+
+  const handleRemoveCoupon = () => {
+    removeCoupon();
+    setCouponFeedback(null);
+  };
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    setIsSubmitting(true);
+
+    // Snapshot order details before clearing cart
+    setOrderSummarySnapshot({
+      itemCount: cart.reduce((c, i) => c + i.quantity, 0),
+      subtotal: cartTotal,
+      discount: discountAmount,
+      total: finalTotal,
+      coupon: appliedCoupon ? appliedCoupon.code : null,
+    });
+
     setTimeout(() => {
       clearCart();
+      setIsSubmitting(false);
       setIsSuccess(true);
-    }, 1500);
+    }, 1400);
   };
 
   if (cart.length === 0 && !isSuccess) {
@@ -22,66 +98,189 @@ const Checkout = () => {
     return null;
   }
 
+  // ========== Success Screen ==========
   if (isSuccess) {
     return (
       <div
         className="container animate-fade-in"
         style={{ padding: "5rem 1.5rem", textAlign: "center" }}
       >
+        <SEO title="تم تأكيد الطلب" noindex={true} />
+
         <div
           style={{
-            display: "inline-block",
-            padding: "2rem",
+            display: "inline-flex",
+            alignItems: "center",
+            justifyContent: "center",
+            width: "110px",
+            height: "110px",
             backgroundColor: "var(--primary-light)",
             borderRadius: "50%",
-            marginBottom: "2rem",
+            marginBottom: "1.75rem",
+            boxShadow: "var(--shadow-md)",
           }}
         >
-          <CheckCircle size={64} color="var(--primary-dark)" />
+          <CheckCircle size={56} color="var(--primary-dark)" />
         </div>
-        <h1 style={{ marginBottom: "1rem" }}>Order Placed Successfully!</h1>
+
+        <h1 style={{ marginBottom: "0.75rem", fontSize: "2.1rem" }}>
+          تم تأكيد طلبك بنجاح!
+        </h1>
         <p
           style={{
             color: "var(--text-body)",
             marginBottom: "2rem",
             fontSize: "1.1rem",
+            maxWidth: "520px",
+            marginInline: "auto",
+            lineHeight: 1.7,
           }}
         >
-          Thank you for your order! We will contact you shortly to confirm
-          delivery details.
+          شكراً لتسوقك من Mile Cosmo.
+          <br />
+          استلمنا طلبك وهنتواصل معاكي قريب لتأكيد موعد التوصيل.
         </p>
-        <button onClick={() => navigate("/")} className="btn btn-primary">
-          Return to Home
+
+        {orderSummarySnapshot && (
+          <div
+            className="card"
+            style={{
+              maxWidth: "440px",
+              margin: "0 auto 2.5rem auto",
+              backgroundColor: "var(--primary-light)",
+              border: "1px solid var(--primary-base)",
+              textAlign: "left",
+              padding: "1.5rem 1.75rem",
+            }}
+          >
+            <h3
+              style={{
+                fontSize: "1.1rem",
+                marginBottom: "1.15rem",
+                color: "var(--text-dark)",
+                textAlign: "center",
+              }}
+            >
+              ملخص الطلب
+            </h3>
+
+            <div
+              className="flex justify-between"
+              style={{ marginBottom: "0.55rem", color: "var(--text-body)" }}
+            >
+              <span>عدد المنتجات</span>
+              <strong>{orderSummarySnapshot.itemCount}</strong>
+            </div>
+
+            {orderSummarySnapshot.coupon && (
+              <div
+                className="flex justify-between"
+                style={{
+                  marginBottom: "0.55rem",
+                  color: "var(--burgundy-700)",
+                  fontWeight: 600,
+                }}
+              >
+                <span>كود الخصم ({orderSummarySnapshot.coupon})</span>
+                <span>-{orderSummarySnapshot.discount} ج.م</span>
+              </div>
+            )}
+
+            <div
+              className="flex justify-between"
+              style={{ marginBottom: "0.55rem", color: "var(--text-body)" }}
+            >
+              <span>الشحن</span>
+              <span style={{ color: "var(--primary-dark)", fontWeight: 600 }}>
+                مجاناً
+              </span>
+            </div>
+
+            <div
+              className="flex justify-between items-center"
+              style={{
+                borderTop: "1px solid rgba(0,0,0,0.1)",
+                paddingTop: "0.85rem",
+                marginTop: "0.6rem",
+                fontSize: "1.25rem",
+                fontWeight: 700,
+              }}
+            >
+              <span>الإجمالي</span>
+              <span style={{ color: "var(--text-dark)" }}>
+                {orderSummarySnapshot.total} ج.م
+              </span>
+            </div>
+          </div>
+        )}
+
+        <button
+          onClick={() => navigate("/")}
+          className="btn btn-primary"
+          style={{ padding: "0.9rem 2.75rem", fontSize: "1.05rem" }}
+        >
+          العودة للرئيسية
         </button>
       </div>
     );
   }
 
+  // ========== Checkout Form ==========
   return (
     <div
       className="container animate-fade-in"
-      style={{ padding: "3rem 1.5rem" }}
+      style={{ padding: "3rem 1.5rem 6rem" }}
     >
-      <h1 style={{ marginBottom: "2rem" }}>Checkout</h1>
+      <SEO title="إتمام الشراء" noindex={true} />
+
+      <h1 style={{ marginBottom: "2rem", fontSize: "2rem" }}>
+        إتمام الشراء
+      </h1>
 
       <div className="grid md:grid-cols-2 gap-8">
+        {/* ========== Left: Shipping Form ========== */}
         <div className="card">
-          <h2 style={{ marginBottom: "1.5rem", fontSize: "1.5rem" }}>
-            Shipping & Payment
+          <h2
+            style={{
+              marginBottom: "1.5rem",
+              fontSize: "1.4rem",
+              display: "flex",
+              alignItems: "center",
+              gap: "0.5rem",
+            }}
+          >
+            <MapPin size={22} color="var(--primary-dark)" />
+            بيانات التوصيل
           </h2>
+
           <form onSubmit={handleSubmit}>
             <div className="grid grid-cols-2 gap-4">
               <div className="input-group">
-                <label>First Name</label>
-                <input type="text" className="input-field" required />
+                <label>الاسم الأول</label>
+                <input
+                  type="text"
+                  className="input-field"
+                  placeholder="مثال: سارة"
+                  required
+                />
               </div>
               <div className="input-group">
-                <label>Last Name</label>
-                <input type="text" className="input-field" required />
+                <label>اسم العائلة</label>
+                <input
+                  type="text"
+                  className="input-field"
+                  placeholder="مثال: أحمد"
+                  required
+                />
               </div>
             </div>
+
             <div className="input-group">
-              <label>Phone Number</label>
+              <label>
+                <span className="flex items-center gap-1.5">
+                  <Phone size={15} /> رقم الهاتف
+                </span>
+              </label>
               <input
                 type="tel"
                 className="input-field"
@@ -89,241 +288,524 @@ const Checkout = () => {
                 required
               />
             </div>
+
             <div className="input-group">
-              <label>Address</label>
+              <label>عنوان التوصيل بالتفصيل</label>
               <input
                 type="text"
                 className="input-field"
-                placeholder="العنوان بالتفصيل"
+                placeholder="الشارع، رقم العمارة، الدور، رقم الشقة"
                 required
               />
             </div>
+
             <div className="grid grid-cols-2 gap-4">
               <div className="input-group">
-                <label>City</label>
+                <label>المدينة / الحي</label>
                 <input
                   type="text"
                   className="input-field"
-                  placeholder="المدينة"
+                  placeholder="مثال: المعادي، الشيخ زايد"
                   required
                 />
               </div>
               <div className="input-group">
-                <label>Governorate</label>
-                <select className="input-field" required>
-                  <option value="">اختاري المحافظة</option>
-                  <option value="cairo">Cairo - القاهرة</option>
-                  <option value="giza">Giza - الجيزة</option>
-                  <option value="alex">Alexandria - الإسكندرية</option>
-                  <option value="mansoura">Mansoura - المنصورة</option>
-                  <option value="tanta">Tanta - طنطا</option>
-                  <option value="aswan">Aswan - أسوان</option>
-                  <option value="luxor">Luxor - الأقصر</option>
-                  <option value="other">Other - أخرى</option>
+                <label>المحافظة</label>
+                <select className="input-field" required defaultValue="">
+                  <option value="" disabled>
+                    اختاري المحافظة
+                  </option>
+                  <option value="cairo">القاهرة</option>
+                  <option value="giza">الجيزة</option>
+                  <option value="alex">الإسكندرية</option>
+                  <option value="mansoura">الدقهلية (المنصورة)</option>
+                  <option value="gharbia">الغربية (طنطا)</option>
+                  <option value="sharkia">الشرقية</option>
+                  <option value="qalyubia">القليوبية</option>
+                  <option value="aswan">أسوان</option>
+                  <option value="luxor">الأقصر</option>
+                  <option value="other">محافظة أخرى</option>
                 </select>
               </div>
             </div>
 
-            <div
-              style={{
-                borderTop: "1px solid var(--primary-base)",
-                margin: "2rem 0 1rem",
-              }}
-            ></div>
-            <h3 style={{ marginBottom: "1rem", fontSize: "1.25rem" }}>
-              Payment Method
-            </h3>
-
-            <div
-              className="flex flex-col gap-4"
-              style={{ marginBottom: "1.5rem" }}
-            >
-              <label
-                className="flex items-center gap-3"
-                style={{
-                  padding: "1rem",
-                  border: `2px solid ${paymentMethod === "cod" ? "var(--primary-dark)" : "var(--primary-light)"}`,
-                  borderRadius: "var(--radius-md)",
-                  cursor: "pointer",
-                  backgroundColor:
-                    paymentMethod === "cod"
-                      ? "var(--primary-light)"
-                      : "transparent",
-                  transition: "all 0.2s",
-                }}
-              >
-                <input
-                  type="radio"
-                  name="paymentMethod"
-                  value="cod"
-                  checked={paymentMethod === "cod"}
-                  onChange={() => setPaymentMethod("cod")}
-                />
-                <Banknote size={22} color="var(--primary-dark)" />
-                <div>
-                  <div style={{ fontWeight: "600" }}>Cash on Delivery</div>
-                  <div
-                    style={{ fontSize: "0.85rem", color: "var(--text-body)" }}
-                  >
-                    الدفع عند الاستلام
-                  </div>
-                </div>
-              </label>
-
-              <label
-                className="flex items-center gap-3"
-                style={{
-                  padding: "1rem",
-                  border: `2px solid ${paymentMethod === "card" ? "var(--primary-dark)" : "var(--primary-light)"}`,
-                  borderRadius: "var(--radius-md)",
-                  cursor: "pointer",
-                  backgroundColor:
-                    paymentMethod === "card"
-                      ? "var(--primary-light)"
-                      : "transparent",
-                  transition: "all 0.2s",
-                }}
-              >
-                <input
-                  type="radio"
-                  name="paymentMethod"
-                  value="card"
-                  checked={paymentMethod === "card"}
-                  onChange={() => setPaymentMethod("card")}
-                />
-                <CreditCard size={22} color="var(--primary-dark)" />
-                <div>
-                  <div style={{ fontWeight: "600" }}>Credit / Debit Card</div>
-                  <div
-                    style={{ fontSize: "0.85rem", color: "var(--text-body)" }}
-                  >
-                    بطاقة ائتمان أو خصم
-                  </div>
-                </div>
-              </label>
+            <div className="input-group">
+              <label>ملاحظات إضافية (اختياري)</label>
+              <textarea
+                className="input-field"
+                rows={2}
+                placeholder="مثال: الاتصال قبل الوصول، أو أي تفاصيل إضافية للتوصيل"
+                style={{ resize: "vertical" }}
+              />
             </div>
 
-            {paymentMethod === "card" && (
-              <>
-                <div className="input-group">
-                  <label>Card Number</label>
-                  <input
-                    type="text"
-                    className="input-field"
-                    placeholder="0000 0000 0000 0000"
-                    required
-                  />
-                </div>
-                <div className="grid grid-cols-2 gap-4">
-                  <div className="input-group">
-                    <label>Expiry (MM/YY)</label>
-                    <input
-                      type="text"
-                      className="input-field"
-                      placeholder="MM/YY"
-                      required
-                    />
+            {/* Payment Method - COD Only */}
+            <div
+              style={{
+                borderTop: "1px solid var(--border-light)",
+                margin: "1.75rem 0 1.25rem",
+                paddingTop: "1.5rem",
+              }}
+            >
+              <h3
+                style={{
+                  marginBottom: "1rem",
+                  fontSize: "1.2rem",
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "0.5rem",
+                }}
+              >
+                <Banknote size={20} color="var(--primary-dark)" />
+                طريقة الدفع
+              </h3>
+
+              <div
+                style={{
+                  padding: "1.1rem 1.25rem",
+                  border: "2px solid var(--primary-dark)",
+                  borderRadius: "var(--radius-md)",
+                  backgroundColor: "var(--primary-light)",
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "0.85rem",
+                }}
+              >
+                <Banknote size={24} color="var(--primary-dark)" />
+                <div>
+                  <div style={{ fontWeight: 600, fontSize: "1rem" }}>
+                    الدفع عند الاستلام
                   </div>
-                  <div className="input-group">
-                    <label>CVC</label>
-                    <input
-                      type="text"
-                      className="input-field"
-                      placeholder="123"
-                      required
-                    />
+                  <div
+                    style={{
+                      fontSize: "0.85rem",
+                      color: "var(--text-body)",
+                      marginTop: "0.15rem",
+                    }}
+                  >
+                    ادفعِ نقداً لما يوصلكِ الطلب
                   </div>
                 </div>
-              </>
-            )}
+              </div>
+
+              <p
+                style={{
+                  fontSize: "0.8rem",
+                  color: "var(--text-body)",
+                  marginTop: "0.75rem",
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "0.35rem",
+                }}
+              >
+                <Truck size={14} />
+                الشحن مجاني لجميع المحافظات
+              </p>
+            </div>
 
             <button
               type="submit"
               className="btn btn-primary"
+              disabled={isSubmitting}
               style={{
                 width: "100%",
-                padding: "1rem",
-                marginTop: "1rem",
+                padding: "1.05rem",
+                marginTop: "0.5rem",
                 fontSize: "1.1rem",
+                fontWeight: 600,
               }}
             >
-              {paymentMethod === "card"
-                ? `Pay ${cartTotal} ج.م`
-                : `Place Order (${cartTotal} ج.م)`}
+              {isSubmitting
+                ? "جاري تأكيد الطلب..."
+                : `تأكيد الطلب • ${finalTotal} ج.م`}
             </button>
           </form>
         </div>
 
+        {/* ========== Right: Order Summary ========== */}
         <div>
           <div
             className="card"
-            style={{ backgroundColor: "var(--primary-light)", border: "none" }}
+            style={{
+              backgroundColor: "var(--primary-light)",
+              border: "none",
+              position: "sticky",
+              top: "1.5rem",
+            }}
           >
-            <h3 style={{ marginBottom: "1.5rem" }}>Order Summary</h3>
+            <h3 style={{ marginBottom: "1.35rem", fontSize: "1.3rem" }}>
+              ملخص الطلب
+            </h3>
+
+            {/* Items */}
             <div
-              className="flex flex-col gap-4"
-              style={{ marginBottom: "2rem" }}
+              className="flex flex-col gap-3"
+              style={{
+                marginBottom: "1.35rem",
+                maxHeight: "280px",
+                overflowY: "auto",
+                paddingRight: "0.25rem",
+              }}
             >
               {cart.map((item) => (
                 <div
                   key={item.product.id}
                   className="flex justify-between items-center"
+                  style={{
+                    backgroundColor: "rgba(255,255,255,0.75)",
+                    padding: "0.65rem 0.8rem",
+                    borderRadius: "var(--radius-md)",
+                  }}
                 >
                   <div className="flex items-center gap-3">
                     <img
-                      src={item.product.image}
+                      {...getResponsiveImageProps(item.product.image, "thumb")}
                       alt={item.product.name}
+                      loading="lazy"
+                      decoding="async"
                       style={{
-                        width: "50px",
-                        height: "50px",
-                        objectFit: "cover",
+                        width: "48px",
+                        height: "48px",
+                        objectFit: "contain",
+                        backgroundColor: "var(--beige-50)",
+                        padding: "3px",
                         borderRadius: "var(--radius-md)",
+                        border: "1px solid var(--border-light)",
                       }}
                     />
                     <div>
-                      <p style={{ fontWeight: "500", fontSize: "0.9rem" }}>
+                      <p
+                        style={{
+                          fontWeight: 600,
+                          fontSize: "0.9rem",
+                          color: "var(--text-dark)",
+                          lineHeight: 1.3,
+                        }}
+                      >
                         {item.product.name}
                       </p>
                       <p
                         style={{
                           color: "var(--text-body)",
                           fontSize: "0.8rem",
+                          marginTop: "2px",
                         }}
                       >
-                        Qty: {item.quantity}
+                        {item.quantity} × {item.product.price} ج.م
                       </p>
                     </div>
                   </div>
-                  <p style={{ fontWeight: "600" }}>
+                  <p style={{ fontWeight: 700, whiteSpace: "nowrap" }}>
                     {item.product.price * item.quantity} ج.م
                   </p>
                 </div>
               ))}
             </div>
+
+            {/* Promo Code */}
             <div
               style={{
-                borderTop: "1px solid rgba(0,0,0,0.1)",
-                margin: "1rem 0",
+                backgroundColor: "var(--white)",
+                borderRadius: "var(--radius-md)",
+                padding: "1.2rem",
+                marginBottom: "1.35rem",
+                border: "1px solid var(--border-light)",
+              }}
+            >
+              <div
+                className="flex items-center justify-between"
+                style={{ marginBottom: "0.75rem" }}
+              >
+                <div
+                  className="flex items-center gap-2"
+                  style={{
+                    fontWeight: 600,
+                    color: "var(--text-dark)",
+                    fontSize: "0.95rem",
+                  }}
+                >
+                  <Tag size={17} color="var(--primary-dark)" />
+                  <span>كود الخصم</span>
+                </div>
+                {appliedCoupon && (
+                  <span
+                    style={{
+                      backgroundColor: "var(--beige-200)",
+                      color: "var(--burgundy-800)",
+                      padding: "0.2rem 0.55rem",
+                      borderRadius: "var(--radius-sm)",
+                      fontSize: "0.72rem",
+                      fontWeight: 600,
+                    }}
+                  >
+                    مفعّل ✓
+                  </span>
+                )}
+              </div>
+
+              {!appliedCoupon ? (
+                <>
+                  <div className="flex gap-2">
+                    <input
+                      type="text"
+                      value={couponInput}
+                      onChange={(e) => {
+                        setCouponInput(e.target.value);
+                        setCouponFeedback(null);
+                      }}
+                      onKeyDown={(e) => {
+                        if (e.key === "Enter") {
+                          e.preventDefault();
+                          handleApplyCoupon();
+                        }
+                      }}
+                      placeholder="أدخلي كود الخصم"
+                      className="input-field"
+                      style={{
+                        flex: 1,
+                        textTransform: "uppercase",
+                        letterSpacing: "0.04em",
+                        fontWeight: 600,
+                        fontSize: "0.9rem",
+                        padding: "0.55rem 0.8rem",
+                      }}
+                    />
+                    <button
+                      type="button"
+                      onClick={() => handleApplyCoupon()}
+                      className="btn btn-primary"
+                      style={{
+                        padding: "0 1.15rem",
+                        fontSize: "0.9rem",
+                        whiteSpace: "nowrap",
+                      }}
+                    >
+                      تطبيق
+                    </button>
+                  </div>
+
+                  {couponFeedback && (
+                    <div
+                      style={{
+                        marginTop: "0.55rem",
+                        fontSize: "0.85rem",
+                        color: couponFeedback.isError
+                          ? "var(--danger)"
+                          : "var(--burgundy-800)",
+                        display: "flex",
+                        alignItems: "center",
+                        gap: "0.35rem",
+                        fontWeight: 500,
+                      }}
+                    >
+                      {couponFeedback.isError ? (
+                        <AlertCircle size={14} />
+                      ) : (
+                        <Check size={14} />
+                      )}
+                      <span>{couponFeedback.text}</span>
+                    </div>
+                  )}
+
+                  {availableCoupons?.length > 0 && (
+                    <div style={{ marginTop: "0.85rem" }}>
+                      <span
+                        style={{
+                          fontSize: "0.75rem",
+                          color: "var(--text-body)",
+                          display: "block",
+                          marginBottom: "0.4rem",
+                        }}
+                      >
+                        أكواد متاحة:
+                      </span>
+                      <div className="flex flex-wrap gap-2">
+                        {availableCoupons.slice(0, 3).map((coupon) => (
+                          <button
+                            key={coupon.code}
+                            type="button"
+                            onClick={() => handleQuickApply(coupon.code)}
+                            style={{
+                              background: "var(--primary-light)",
+                              border: "1px dashed var(--primary-dark)",
+                              color: "var(--text-dark)",
+                              padding: "0.25rem 0.55rem",
+                              borderRadius: "var(--radius-sm)",
+                              fontSize: "0.75rem",
+                              fontWeight: 600,
+                              cursor: "pointer",
+                              display: "inline-flex",
+                              alignItems: "center",
+                              gap: "0.25rem",
+                            }}
+                          >
+                            <Sparkles size={11} />
+                            {coupon.code}
+                            <span style={{ fontSize: "0.7rem", opacity: 0.85 }}>
+                              (
+                              {coupon.type === "percent"
+                                ? `-${coupon.value}%`
+                                : `-${coupon.value}ج`}
+                              )
+                            </span>
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                </>
+              ) : (
+                <div
+                  style={{
+                    display: "flex",
+                    justifyContent: "space-between",
+                    alignItems: "center",
+                    padding: "0.7rem 0.9rem",
+                    backgroundColor: "var(--beige-100)",
+                    border: "1px solid var(--primary-dark)",
+                    borderRadius: "var(--radius-md)",
+                  }}
+                >
+                  <div className="flex items-center gap-3">
+                    <div
+                      style={{
+                        width: "32px",
+                        height: "32px",
+                        borderRadius: "50%",
+                        backgroundColor: "var(--primary-dark)",
+                        color: "var(--beige-50)",
+                        display: "flex",
+                        alignItems: "center",
+                        justifyContent: "center",
+                      }}
+                    >
+                      <Percent size={15} />
+                    </div>
+                    <div>
+                      <div
+                        style={{
+                          fontWeight: 700,
+                          fontSize: "0.95rem",
+                          letterSpacing: "0.03em",
+                        }}
+                      >
+                        {appliedCoupon.code}
+                      </div>
+                      <div
+                        style={{
+                          fontSize: "0.78rem",
+                          color: "var(--text-body)",
+                        }}
+                      >
+                        {appliedCoupon.label}
+                      </div>
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={handleRemoveCoupon}
+                    style={{
+                      width: "30px",
+                      height: "30px",
+                      backgroundColor: "transparent",
+                      color: "var(--danger)",
+                      border: "1px solid var(--burgundy-200)",
+                      borderRadius: "50%",
+                      cursor: "pointer",
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                    }}
+                    title="إزالة كود الخصم"
+                  >
+                    <X size={15} />
+                  </button>
+                </div>
+              )}
+            </div>
+
+            {/* Totals */}
+            <div
+              style={{
+                borderTop: "1px solid rgba(0,0,0,0.08)",
                 paddingTop: "1rem",
               }}
             >
               <div
                 className="flex justify-between"
-                style={{ marginBottom: "0.5rem", color: "var(--text-body)" }}
+                style={{
+                  marginBottom: "0.55rem",
+                  color: "var(--text-body)",
+                  fontSize: "0.95rem",
+                }}
               >
-                <span>Shipping</span>
-                <span
-                  style={{ color: "var(--primary-dark)", fontWeight: "600" }}
-                >
-                  Free
-                </span>
+                <span>المجموع الفرعي</span>
+                <span>{cartTotal} ج.م</span>
               </div>
+
+              {appliedCoupon && discountAmount > 0 && (
+                <div
+                  className="flex justify-between"
+                  style={{
+                    marginBottom: "0.55rem",
+                    color: "var(--burgundy-700)",
+                    fontWeight: 600,
+                    fontSize: "0.95rem",
+                  }}
+                >
+                  <span className="flex items-center gap-1">
+                    <Tag size={14} /> خصم ({appliedCoupon.code})
+                  </span>
+                  <span>-{discountAmount} ج.م</span>
+                </div>
+              )}
+
               <div
                 className="flex justify-between"
-                style={{ fontSize: "1.25rem", fontWeight: "700" }}
+                style={{
+                  marginBottom: "0.85rem",
+                  color: "var(--text-body)",
+                  fontSize: "0.95rem",
+                }}
               >
-                <span>Total</span>
-                <span>{cartTotal} ج.م</span>
+                <span>الشحن</span>
+                <span
+                  style={{ color: "var(--primary-dark)", fontWeight: 600 }}
+                >
+                  مجاناً
+                </span>
+              </div>
+
+              <div
+                style={{
+                  borderTop: "1px dashed rgba(0,0,0,0.12)",
+                  margin: "0.75rem 0",
+                }}
+              />
+
+              <div
+                className="flex justify-between items-baseline"
+                style={{ fontSize: "1.3rem", fontWeight: 700 }}
+              >
+                <span>الإجمالي</span>
+                <div style={{ textAlign: "right" }}>
+                  {discountAmount > 0 && (
+                    <span
+                      style={{
+                        textDecoration: "line-through",
+                        color: "var(--beige-600)",
+                        fontSize: "0.95rem",
+                        marginLeft: "0.45rem",
+                        fontWeight: 400,
+                      }}
+                    >
+                      {cartTotal} ج.م
+                    </span>
+                  )}
+                  <span style={{ color: "var(--primary-dark)" }}>
+                    {finalTotal} ج.م
+                  </span>
+                </div>
               </div>
             </div>
           </div>
