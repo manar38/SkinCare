@@ -11,14 +11,28 @@ const Bundles = () => {
   const { isWishlisted, toggleWishlist } = useContext(WishlistContext);
   const [addedId, setAddedId] = useState(null);
 
-  const bundleProducts = products.filter(
-    (p) =>
-      p.category?.toLowerCase() === "bundles" ||
-      p.category?.toLowerCase() === "bundles & offers" ||
-      p.category?.toLowerCase() === "routines" ||
-      /bunde?l|offer/i.test(p.name) ||
-      p.isOffer
-  );
+  const bundleProducts = products.filter((p) => {
+    const cat = (p.category || "").toLowerCase();
+    const name = (p.name || "").toLowerCase();
+    const nameAr = (p.nameAr || "").toLowerCase();
+
+    // 1. Must be categorized as Bundles / Routines
+    const isBundleCategory =
+      cat === "bundles" ||
+      cat === "bundles & offers" ||
+      cat === "routines";
+
+    // 2. Or explicitly named bundle, offer, routine, kit, set, collection
+    // (excluding single products from brands like Aloekita)
+    const hasBundleKeyword =
+      /\b(bundle|offer|routine|kit)\b/i.test(name) &&
+      !/aloekita/i.test(name);
+
+    const hasArabicBundleKeyword =
+      /\b(باقة|مجموعة|عرض|بوكس|بكج|روتين)\b/i.test(nameAr);
+
+    return isBundleCategory || hasBundleKeyword || hasArabicBundleKeyword;
+  });
 
   const handleAddToCart = (e, bundle) => {
     e.preventDefault();

@@ -1,5 +1,7 @@
 import React, { useContext, useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { collection, addDoc } from "firebase/firestore";
+import { db } from "../config/firebase";
 import { CartContext } from "../viewmodels/CartContext";
 import { getResponsiveImageProps } from "../services/storageService";
 import SEO from "./components/SEO";
@@ -73,9 +75,47 @@ const Checkout = () => {
     setCouponFeedback(null);
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     setIsSubmitting(true);
+
+    const formEl = e.target;
+    const fd = new FormData(formEl);
+    const firstName = (fd.get("firstName") || "").toString().trim();
+    const lastName = (fd.get("lastName") || "").toString().trim();
+    const newOrder = {
+      id: "ORD-" + Date.now().toString().slice(-6),
+      customerName: `${firstName} ${lastName}`.trim(),
+      phone: (fd.get("phone") || "").toString().trim(),
+      address: (fd.get("address") || "").toString().trim(),
+      city: (fd.get("city") || "").toString().trim(),
+      governorate: (fd.get("governorate") || "").toString().trim(),
+      notes: (fd.get("notes") || "").toString().trim(),
+      items: cart.map((i) => ({
+        id: i.product.id,
+        name: i.product.name,
+        price: i.product.price,
+        quantity: i.quantity,
+        variant: i.variant || null,
+        image: i.product.image || "",
+      })),
+      subtotal: cartTotal,
+      discount: discountAmount,
+      total: finalTotal,
+      coupon: appliedCoupon ? appliedCoupon.code : null,
+      status: "جديد",
+      createdAt: new Date().toISOString(),
+    };
+
+    try {
+      const existingRaw = localStorage.getItem("milecosmo_orders");
+      const existingOrders = existingRaw ? JSON.parse(existingRaw) : [];
+      localStorage.setItem("milecosmo_orders", JSON.stringify([newOrder, ...existingOrders]));
+    } catch {}
+
+    try {
+      await addDoc(collection(db, "orders"), newOrder);
+    } catch {}
 
     // Snapshot order details before clearing cart
     setOrderSummarySnapshot({
@@ -90,7 +130,7 @@ const Checkout = () => {
       clearCart();
       setIsSubmitting(false);
       setIsSuccess(true);
-    }, 1400);
+    }, 800);
   };
 
   if (cart.length === 0 && !isSuccess) {
@@ -259,6 +299,7 @@ const Checkout = () => {
                 <label>الاسم الأول</label>
                 <input
                   type="text"
+                  name="firstName"
                   className="input-field"
                   placeholder="مثال: سارة"
                   required
@@ -268,6 +309,7 @@ const Checkout = () => {
                 <label>اسم العائلة</label>
                 <input
                   type="text"
+                  name="lastName"
                   className="input-field"
                   placeholder="مثال: أحمد"
                   required
@@ -283,6 +325,7 @@ const Checkout = () => {
               </label>
               <input
                 type="tel"
+                name="phone"
                 className="input-field"
                 placeholder="01xxxxxxxxx"
                 required
@@ -293,6 +336,7 @@ const Checkout = () => {
               <label>عنوان التوصيل بالتفصيل</label>
               <input
                 type="text"
+                name="address"
                 className="input-field"
                 placeholder="الشارع، رقم العمارة، الدور، رقم الشقة"
                 required
@@ -304,6 +348,7 @@ const Checkout = () => {
                 <label>المدينة / الحي</label>
                 <input
                   type="text"
+                  name="city"
                   className="input-field"
                   placeholder="مثال: المعادي، الشيخ زايد"
                   required
@@ -311,7 +356,7 @@ const Checkout = () => {
               </div>
               <div className="input-group">
                 <label>المحافظة</label>
-                <select className="input-field" required defaultValue="">
+                <select name="governorate" className="input-field" required defaultValue="">
                   <option value="" disabled>
                     اختاري المحافظة
                   </option>
@@ -332,6 +377,7 @@ const Checkout = () => {
             <div className="input-group">
               <label>ملاحظات إضافية (اختياري)</label>
               <textarea
+                name="notes"
                 className="input-field"
                 rows={2}
                 placeholder="مثال: الاتصال قبل الوصول، أو أي تفاصيل إضافية للتوصيل"
@@ -449,7 +495,7 @@ const Checkout = () => {
             >
               {cart.map((item) => (
                 <div
-                  key={item.product.id}
+                  key={`${item.product.id}::${item.variant || "default"}`}
                   className="flex justify-between items-center"
                   style={{
                     backgroundColor: "rgba(255,255,255,0.75)",
@@ -467,7 +513,7 @@ const Checkout = () => {
                         width: "48px",
                         height: "48px",
                         objectFit: "contain",
-                        backgroundColor: "var(--beige-50)",
+                        backgroundColor: "#FFFFFF",
                         padding: "3px",
                         borderRadius: "var(--radius-md)",
                         border: "1px solid var(--border-light)",
@@ -484,6 +530,18 @@ const Checkout = () => {
                       >
                         {item.product.name}
                       </p>
+                      {item.variant && (
+                        <p
+                          style={{
+                            color: "var(--burgundy-700)",
+                            fontSize: "0.78rem",
+                            fontWeight: 600,
+                            marginTop: "2px",
+                          }}
+                        >
+                          {item.variant}
+                        </p>
+                      )}
                       <p
                         style={{
                           color: "var(--text-body)",

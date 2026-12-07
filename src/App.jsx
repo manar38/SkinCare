@@ -32,6 +32,7 @@ import AdminLayout from "./views/admin/AdminLayout";
 import ProductManager from "./views/admin/ProductManager";
 import AddProduct from "./views/admin/AddProduct";
 import EditProduct from "./views/admin/EditProduct";
+import OrderManager from "./views/admin/OrderManager";
 
 function App() {
   return (
@@ -39,41 +40,42 @@ function App() {
       <ProductProvider>
         <CartProvider>
           <WishlistProvider>
-            <QuickViewProvider>
             <Router>
-              <ScrollToTop />
-              <div className="flex flex-col" style={{ minHeight: "100vh" }}>
-                <Navbar />
-                <main style={{ flex: 1 }}>
-                  <Routes>
-                    {/* Storefront Routes */}
-                    <Route path="/" element={<Home />} />
-                    <Route path="/products" element={<ProductList />} />
-                    <Route path="/product/:id" element={<ProductDetail />} />
-                    <Route path="/cart" element={<Cart />} />
-                    <Route path="/checkout" element={<Checkout />} />
-                    <Route path="/wishlist" element={<Wishlist />} />
-                    <Route path="/bundles" element={<Bundles />} />
-                    <Route path="/routines" element={<Bundles />} />
-                    <Route path="/about" element={<About />} />
-                    <Route path="/contact" element={<Contact />} />
+              <QuickViewProvider>
+                <ScrollToTop />
+                <div className="flex flex-col" style={{ minHeight: "100vh" }}>
+                  <Navbar />
+                  <main style={{ flex: 1 }}>
+                    <Routes>
+                      {/* Storefront Routes */}
+                      <Route path="/" element={<Home />} />
+                      <Route path="/products" element={<ProductList />} />
+                      <Route path="/product/:id" element={<ProductDetail />} />
+                      <Route path="/cart" element={<Cart />} />
+                      <Route path="/checkout" element={<Checkout />} />
+                      <Route path="/wishlist" element={<Wishlist />} />
+                      <Route path="/bundles" element={<Bundles />} />
+                      <Route path="/routines" element={<Bundles />} />
+                      <Route path="/about" element={<About />} />
+                      <Route path="/contact" element={<Contact />} />
 
-                    {/* Admin Routes */}
-                    <Route path="/admin" element={<AdminLayout />}>
-                      <Route index element={<ProductManager />} />
-                      <Route path="add" element={<AddProduct />} />
-                      <Route path="edit/:id" element={<EditProduct />} />
-                    </Route>
-                  </Routes>
-                </main>
-                <Footer />
-              </div>
+                      {/* Admin Routes */}
+                      <Route path="/admin" element={<AdminLayout />}>
+                        <Route index element={<ProductManager />} />
+                        <Route path="add" element={<AddProduct />} />
+                        <Route path="edit/:id" element={<EditProduct />} />
+                        <Route path="orders" element={<OrderManager />} />
+                      </Route>
+                    </Routes>
+                  </main>
+                  <Footer />
+                </div>
+              </QuickViewProvider>
             </Router>
-          </QuickViewProvider>
-        </WishlistProvider>
-      </CartProvider>
-    </ProductProvider>
-  </AuthProvider>
+          </WishlistProvider>
+        </CartProvider>
+      </ProductProvider>
+    </AuthProvider>
   );
 }
 

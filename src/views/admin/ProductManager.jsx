@@ -162,7 +162,7 @@ const ProductManager = () => {
                         width: "48px",
                         height: "48px",
                         objectFit: "contain",
-                        backgroundColor: "var(--beige-50)",
+                        backgroundColor: "#FFFFFF",
                         padding: "3px",
                         borderRadius: "6px",
                         border: "1px solid var(--border-light)",

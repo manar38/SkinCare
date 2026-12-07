@@ -12,6 +12,7 @@ import {
   LogOut,
   Image as ImageIcon,
   Shield,
+  ShoppingBag,
 } from "lucide-react";
 import { ProductModel } from "../../models/ProductModel";
 import SEO from "../components/SEO";
@@ -325,6 +326,54 @@ const AdminLayout = () => {
             >
               <PlusCircle size={18} />
               إضافة منتج
+            </Link>
+
+            <Link
+              to="/admin/orders"
+              className="flex items-center justify-between"
+              style={{
+                padding: "0.7rem 1rem",
+                borderRadius: "var(--radius-md)",
+                backgroundColor:
+                  location.pathname === "/admin/orders"
+                    ? "var(--primary-light)"
+                    : "transparent",
+                color:
+                  location.pathname === "/admin/orders"
+                    ? "var(--primary-dark)"
+                    : "var(--text-dark)",
+                fontWeight: location.pathname === "/admin/orders" ? 600 : 400,
+                transition: "var(--transition)",
+                fontSize: "0.95rem",
+              }}
+            >
+              <span className="flex items-center gap-3">
+                <ShoppingBag size={18} />
+                الطلبات الواردة
+              </span>
+              {(() => {
+                try {
+                  const raw = localStorage.getItem("milecosmo_orders");
+                  const list = raw ? JSON.parse(raw) : [];
+                  const count = list.filter((o) => o.status === "جديد").length;
+                  return count > 0 ? (
+                    <span
+                      style={{
+                        backgroundColor: "var(--burgundy-700)",
+                        color: "#fff",
+                        fontSize: "0.72rem",
+                        fontWeight: 700,
+                        padding: "0.1rem 0.5rem",
+                        borderRadius: "999px",
+                      }}
+                    >
+                      {count}
+                    </span>
+                  ) : null;
+                } catch {
+                  return null;
+                }
+              })()}
             </Link>
 
             {/* Database Tools */}

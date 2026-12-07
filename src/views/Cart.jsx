@@ -58,7 +58,7 @@ const Cart = () => {
         <div style={{ gridColumn: "span 2" }} className="flex flex-col gap-4">
           {cart.map((item) => (
             <div
-              key={item.product.id}
+              key={`${item.product.id}::${item.variant || "default"}`}
               className="card flex items-center justify-between"
               style={{ padding: "1rem" }}
             >
@@ -72,7 +72,7 @@ const Cart = () => {
                     width: "80px",
                     height: "80px",
                     objectFit: "contain",
-                    backgroundColor: "var(--beige-50)",
+                    backgroundColor: "#FFFFFF",
                     padding: "4px",
                     borderRadius: "var(--radius-md)",
                     border: "1px solid var(--border-light)",
@@ -82,6 +82,22 @@ const Cart = () => {
                   <h3 style={{ fontSize: "1.1rem", marginBottom: "0.25rem" }}>
                     {item.product.name}
                   </h3>
+                  {item.variant && (
+                    <span
+                      style={{
+                        display: "inline-block",
+                        fontSize: "0.8rem",
+                        fontWeight: 600,
+                        color: "var(--burgundy-700)",
+                        backgroundColor: "rgba(128, 0, 32, 0.08)",
+                        padding: "0.15rem 0.55rem",
+                        borderRadius: "var(--radius-md)",
+                        marginBottom: "0.25rem",
+                      }}
+                    >
+                      {item.variant}
+                    </span>
+                  )}
                   <p
                     style={{ color: "var(--primary-dark)", fontWeight: "600" }}
                   >
@@ -101,7 +117,7 @@ const Cart = () => {
                 >
                   <button
                     onClick={() =>
-                      updateQuantity(item.product.id, item.quantity - 1)
+                      updateQuantity(item.product.id, item.quantity - 1, item.variant)
                     }
                     style={{
                       padding: "0.5rem 0.75rem",
@@ -119,7 +135,7 @@ const Cart = () => {
                   </span>
                   <button
                     onClick={() =>
-                      updateQuantity(item.product.id, item.quantity + 1)
+                      updateQuantity(item.product.id, item.quantity + 1, item.variant)
                     }
                     style={{
                       padding: "0.5rem 0.75rem",
@@ -134,7 +150,7 @@ const Cart = () => {
                   </button>
                 </div>
                 <button
-                  onClick={() => removeFromCart(item.product.id)}
+                  onClick={() => removeFromCart(item.product.id, item.variant)}
                   className="btn-icon"
                   style={{ backgroundColor: "var(--burgundy-700)", color: "var(--beige-50)" }}
                 >

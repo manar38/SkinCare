@@ -114,27 +114,8 @@ export class ProductModel {
         const firestoreMap = new Map(
           snapshot.docs.map((d) => [String(d.id), { id: d.id, ...d.data() }])
         );
-        return jsonProducts.map((jp) => {
-          const fDoc = firestoreMap.get(String(jp.id));
-          if (!fDoc) return jp;
-          const bestImages =
-            Array.isArray(fDoc.images) && fDoc.images.length > 1
-              ? fDoc.images
-              : Array.isArray(jp.images) && jp.images.length > 1
-              ? jp.images
-              : fDoc.images || jp.images || [];
-          return this.normalizeProductImages({ ...jp, ...fDoc, images: bestImages }, jsonProducts);
-        });
-      }
-    } catch (e) {
-      console.warn("Retrying Firestore fetch without orderBy:", e.message);
-      try {
-        const snapshot = await getDocs(collection(db, PRODUCTS_COLLECTION));
-        if (!snapshot.empty) {
-          const firestoreMap = new Map(
-            snapshot.docs.map((d) => [String(d.id), { id: d.id, ...d.data() }])
-          );
-          return jsonProducts.map((jp) => {
+        return this.applyLocalOverrides(
+          jsonProducts.map((jp) => {
             const fDoc = firestoreMap.get(String(jp.id));
             if (!fDoc) return jp;
             const bestImages =
@@ -144,7 +125,30 @@ export class ProductModel {
                 ? jp.images
                 : fDoc.images || jp.images || [];
             return this.normalizeProductImages({ ...jp, ...fDoc, images: bestImages }, jsonProducts);
-          });
+          })
+        );
+      }
+    } catch (e) {
+      console.warn("Retrying Firestore fetch without orderBy:", e.message);
+      try {
+        const snapshot = await getDocs(collection(db, PRODUCTS_COLLECTION));
+        if (!snapshot.empty) {
+          const firestoreMap = new Map(
+            snapshot.docs.map((d) => [String(d.id), { id: d.id, ...d.data() }])
+          );
+          return this.applyLocalOverrides(
+            jsonProducts.map((jp) => {
+              const fDoc = firestoreMap.get(String(jp.id));
+              if (!fDoc) return jp;
+              const bestImages =
+                Array.isArray(fDoc.images) && fDoc.images.length > 1
+                  ? fDoc.images
+                  : Array.isArray(jp.images) && jp.images.length > 1
+                  ? jp.images
+                  : fDoc.images || jp.images || [];
+              return this.normalizeProductImages({ ...jp, ...fDoc, images: bestImages }, jsonProducts);
+            })
+          );
         }
       } catch (err2) {
         console.warn("Firestore completely unreachable:", err2);
@@ -152,7 +156,7 @@ export class ProductModel {
     }
 
     // Fallback to static JSON only if Firestore is empty or unreachable
-    return jsonProducts;
+    return this.applyLocalOverrides(jsonProducts);
   }
 
   /**
@@ -254,17 +258,51 @@ export class ProductModel {
     return { id: canonicalId, ...payload };
   }
 
+  static getLocalOverrides() {
+    try {
+      const raw = localStorage.getItem("milecosmo_product_overrides");
+      return raw ? JSON.parse(raw) : {};
+    } catch {
+      return {};
+    }
+  }
+
+  static saveLocalOverride(id, data) {
+    try {
+      const overrides = this.getLocalOverrides();
+      overrides[String(id)] = { ...(overrides[String(id)] || {}), ...data };
+      localStorage.setItem("milecosmo_product_overrides", JSON.stringify(overrides));
+    } catch (e) {
+      console.warn("Could not save local product override:", e);
+    }
+  }
+
+  static applyLocalOverrides(products) {
+    const overrides = this.getLocalOverrides();
+    if (!overrides || Object.keys(overrides).length === 0) return products;
+    return products.map((p) => {
+      const ov = overrides[String(p.id)];
+      return ov ? { ...p, ...ov } : p;
+    });
+  }
+
   /**
-   * Update an existing product in Firestore.
+   * Update an existing product in Firestore (with local override persistence).
    */
   static async updateProduct(id, updatedData) {
+    const cleanData = {};
+    for (const [k, v] of Object.entries(updatedData)) {
+      if (v !== undefined) cleanData[k] = v;
+    }
+
     const payload = {
-      ...updatedData,
-      updatedAt: serverTimestamp(),
+      ...cleanData,
+      updatedAt: new Date().toISOString(),
     };
     if (updatedData.price !== undefined) payload.price = Number(updatedData.price);
     if (updatedData.oldPrice !== undefined) {
       payload.oldPrice = updatedData.oldPrice ? Number(updatedData.oldPrice) : null;
+      payload.originalPrice = payload.oldPrice;
       payload.isOffer = Boolean(payload.oldPrice && payload.oldPrice > payload.price);
     }
     if (updatedData.image && (!payload.images || payload.images.length === 0)) {
@@ -274,8 +312,16 @@ export class ProductModel {
       payload.imageStandardized = true;
     }
 
-    const docRef = doc(db, PRODUCTS_COLLECTION, String(id));
-    await updateDoc(docRef, payload);
+    // Always persist locally so edits immediately reflect in UI and across reloads
+    this.saveLocalOverride(id, payload);
+
+    try {
+      const docRef = doc(db, PRODUCTS_COLLECTION, String(id));
+      await setDoc(docRef, { ...payload, updatedAt: serverTimestamp() }, { merge: true });
+    } catch (err) {
+      console.warn("Firestore updateProduct warning (saved locally):", err.message);
+    }
+
     return { id, ...payload };
   }
 

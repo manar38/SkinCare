@@ -8,6 +8,10 @@ const CATEGORIES = [
   { value: "Skin Care", label: "Skin Care (العناية بالبشرة)" },
   { value: "Hair Care", label: "Hair Care (العناية بالشعر)" },
   { value: "Body Care", label: "Body Care (العناية بالجسم)" },
+  { value: "Sun Care",  label: "Sun Care (الحماية من الشمس)" },
+  { value: "Fragrances", label: "Fragrances (العطور ورذاذ الجسم)" },
+  { value: "Baby & Kids", label: "Baby & Kids (الأطفال والرضع)" },
+  { value: "Men's Care", label: "Men's Care (العناية بالرجل)" },
   { value: "Korean",    label: "Korean K-Beauty (كوري)" },
   { value: "Makeup",    label: "Makeup (مكياج)" },
   { value: "Kids",      label: "Kids (الأطفال)" },
@@ -28,6 +32,7 @@ const EditProduct = () => {
     description: "",
     isNewArrival: true,
     stock: 50,
+    variantsText: "",
   });
 
   const [imageFile, setImageFile] = useState(null);
@@ -44,12 +49,13 @@ const EditProduct = () => {
       setFormData({
         name: product.name || "",
         price: product.price || "",
-        oldPrice: product.oldPrice || "",
+        oldPrice: product.oldPrice || product.originalPrice || "",
         category: product.category || "Skin Care",
         image: product.image || "",
         description: product.description || "",
         isNewArrival: product.isNewArrival !== undefined ? product.isNewArrival : true,
         stock: product.stock !== undefined ? product.stock : 50,
+        variantsText: Array.isArray(product.variants) ? product.variants.join(", ") : "",
       });
       setImagePreview(product.image || "");
     }
@@ -98,12 +104,18 @@ const EditProduct = () => {
         }
       }
 
+      const parsedVariants = formData.variantsText
+        ? formData.variantsText.split(",").map((s) => s.trim()).filter(Boolean)
+        : [];
+
+      const { variantsText, ...restForm } = formData;
       await updateProduct(id, {
-        ...formData,
+        ...restForm,
         image: finalImageUrl,
         price: parseFloat(formData.price),
         oldPrice: formData.oldPrice ? parseFloat(formData.oldPrice) : null,
         stock: parseInt(formData.stock, 10) || 50,
+        variants: parsedVariants,
       });
 
       setSuccess(true);
@@ -254,7 +266,7 @@ const EditProduct = () => {
                 Or Direct Image URL:
               </label>
               <input
-                type="url"
+                type="text"
                 name="image"
                 value={formData.image}
                 onChange={(e) => {
@@ -322,6 +334,19 @@ const EditProduct = () => {
             required
             style={{ resize: "vertical" }}
           ></textarea>
+        </div>
+
+        {/* Variants / Scents */}
+        <div className="input-group">
+          <label>Scents / Variants (الروائح أو الأنواع - افصل بينها بفاصلة ، اتركه فارغًا إذا لم يوجد)</label>
+          <input
+            type="text"
+            name="variantsText"
+            value={formData.variantsText}
+            onChange={handleChange}
+            className="input-field"
+            placeholder="مثال: Ice Chill, Black Night, Dark Temptation"
+          />
         </div>
 
         {/* Actions */}

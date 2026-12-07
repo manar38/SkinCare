@@ -209,6 +209,7 @@ const ProductDetail = () => {
   const { addToCart } = useContext(CartContext);
   const { isWishlisted, toggleWishlist } = useContext(WishlistContext);
   const [product, setProduct] = useState(null);
+  const [selectedVariant, setSelectedVariant] = useState(null);
   const [added, setAdded] = useState(false);
 
   // Review interaction state
@@ -223,6 +224,11 @@ const ProductDetail = () => {
     const found = getProductById(id);
     if (found) {
       setProduct(found);
+      if (Array.isArray(found.variants) && found.variants.length > 0) {
+        setSelectedVariant(found.variants[0]);
+      } else {
+        setSelectedVariant(null);
+      }
       // Pick category-specific reviews for this product
       const catReviews = reviewDatabase[found.category] || generalReviews;
       setProductReviews(catReviews);
@@ -248,7 +254,7 @@ const ProductDetail = () => {
   }
 
   const handleAddToCart = () => {
-    addToCart(product, 1);
+    addToCart(product, 1, selectedVariant);
     setAdded(true);
     setTimeout(() => setAdded(false), 2000);
   };
@@ -540,6 +546,69 @@ const ProductDetail = () => {
               ومضمون
             </div>
           </div>
+
+          {Array.isArray(product.variants) && product.variants.length > 0 && (
+            <div style={{ marginBottom: "1.5rem" }}>
+              <p
+                style={{
+                  fontSize: "0.95rem",
+                  fontWeight: 600,
+                  color: "var(--text-dark)",
+                  marginBottom: "0.6rem",
+                }}
+              >
+                {product.variantLabel || "اختر الرائحة / النوع"}:
+                {selectedVariant && (
+                  <span
+                    style={{
+                      marginInlineStart: "0.5rem",
+                      color: "var(--burgundy-700)",
+                      fontWeight: 700,
+                    }}
+                  >
+                    {selectedVariant}
+                  </span>
+                )}
+              </p>
+              <div
+                style={{
+                  display: "flex",
+                  flexWrap: "wrap",
+                  gap: "0.5rem",
+                }}
+              >
+                {product.variants.map((variant) => {
+                  const isSelected = selectedVariant === variant;
+                  return (
+                    <button
+                      key={variant}
+                      type="button"
+                      onClick={() => setSelectedVariant(variant)}
+                      style={{
+                        padding: "0.45rem 0.9rem",
+                        fontSize: "0.85rem",
+                        fontWeight: isSelected ? 700 : 500,
+                        borderRadius: "var(--radius-md)",
+                        border: isSelected
+                          ? "2px solid var(--burgundy-700)"
+                          : "1px solid var(--border-light)",
+                        backgroundColor: isSelected
+                          ? "rgba(128, 0, 32, 0.08)"
+                          : "var(--bg-color)",
+                        color: isSelected
+                          ? "var(--burgundy-700)"
+                          : "var(--text-dark)",
+                        cursor: "pointer",
+                        transition: "all 0.15s ease",
+                      }}
+                    >
+                      {variant}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
 
           <div className="flex gap-3 items-center">
             <button

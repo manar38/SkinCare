@@ -54,36 +54,49 @@ export const CartProvider = ({ children }) => {
     CartModel.saveCart(cart);
   }, [cart]);
 
-  const addToCart = (product, quantity = 1) => {
+  const addToCart = (product, quantity = 1, variant = null) => {
     setCart((prevCart) => {
+      const normVariant = variant || null;
       const existingItemIndex = prevCart.findIndex(
-        (item) => item.product.id === product.id,
+        (item) =>
+          item.product.id === product.id &&
+          (item.variant || null) === normVariant,
       );
       if (existingItemIndex >= 0) {
         const newCart = [...prevCart];
         newCart[existingItemIndex].quantity += quantity;
         return newCart;
       } else {
-        return [...prevCart, { product, quantity }];
+        return [...prevCart, { product, quantity, variant: normVariant }];
       }
     });
   };
 
-  const removeFromCart = (productId) => {
+  const removeFromCart = (productId, variant = null) => {
+    const normVariant = variant || null;
     setCart((prevCart) =>
-      prevCart.filter((item) => item.product.id !== productId),
+      prevCart.filter(
+        (item) =>
+          !(
+            item.product.id === productId &&
+            (item.variant || null) === normVariant
+          ),
+      ),
     );
   };
 
-  const updateQuantity = (productId, quantity) => {
+  const updateQuantity = (productId, quantity, variant = null) => {
     if (quantity <= 0) {
-      removeFromCart(productId);
+      removeFromCart(productId, variant);
       return;
     }
+    const normVariant = variant || null;
     setCart((prevCart) => {
       const newCart = [...prevCart];
       const itemIndex = newCart.findIndex(
-        (item) => item.product.id === productId,
+        (item) =>
+          item.product.id === productId &&
+          (item.variant || null) === normVariant,
       );
       if (itemIndex >= 0) {
         newCart[itemIndex].quantity = quantity;

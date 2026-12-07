@@ -41,21 +41,71 @@ const ProductList = () => {
     return () => document.removeEventListener("mousedown", handleClickOutside);
   }, []);
 
-  // Default page size (70 items) + option to view 35, 140, or all
-  const [itemsPerPage, setItemsPerPage] = useState(70);
-  const [currentPage, setCurrentPage] = useState(1);
+  // Default page size (72 items) + option to view 36, 144, or all
+  const [itemsPerPage, setItemsPerPage] = useState(72);
   const gridTopRef = useRef(null);
 
-  useEffect(() => {
-    setSelectedCategory(searchParams.get("cat") || "All");
-    setSelectedCompany(searchParams.get("comp") || "All");
-    setSearch(searchParams.get("search") || "");
-    setCurrentPage(1);
-  }, [searchParams, itemsPerPage]);
+  // Read currentPage from URL so back-navigation restores the correct page
+  const pageParam = parseInt(searchParams.get("page") || "1", 10);
+  const currentPage = isNaN(pageParam) || pageParam < 1 ? 1 : pageParam;
+
+  const setCurrentPage = (newPage) => {
+    const updated = new URLSearchParams(searchParams);
+    if (newPage <= 1) {
+      updated.delete("page");
+    } else {
+      updated.set("page", String(newPage));
+    }
+    setSearchParams(updated);
+  };
+
+  const isInitialMount = useRef(true);
+  const prevFiltersRef = useRef({
+    cat: searchParams.get("cat") || "All",
+    comp: searchParams.get("comp") || "All",
+    search: searchParams.get("search") || "",
+    sortBy,
+    itemsPerPage,
+  });
 
   useEffect(() => {
-    setCurrentPage(1);
-  }, [sortBy, selectedCompany]);
+    const newCat = searchParams.get("cat") || "All";
+    const newComp = searchParams.get("comp") || "All";
+    const newSearch = searchParams.get("search") || "";
+
+    setSelectedCategory(newCat);
+    setSelectedCompany(newComp);
+    setSearch(newSearch);
+
+    if (isInitialMount.current) {
+      isInitialMount.current = false;
+      return;
+    }
+
+    const prev = prevFiltersRef.current;
+    if (
+      prev.cat !== newCat ||
+      prev.comp !== newComp ||
+      prev.search !== newSearch ||
+      prev.itemsPerPage !== itemsPerPage ||
+      prev.sortBy !== sortBy
+    ) {
+      prevFiltersRef.current = {
+        cat: newCat,
+        comp: newComp,
+        search: newSearch,
+        sortBy,
+        itemsPerPage,
+      };
+      setCurrentPage(1);
+    }
+  }, [
+    searchParams.get("cat"),
+    searchParams.get("comp"),
+    searchParams.get("search"),
+    itemsPerPage,
+    sortBy,
+  ]);
 
   /* ── Companies List for Filter ─────────────────────── */
   const availableCompanies = React.useMemo(() => {
@@ -128,7 +178,7 @@ const ProductList = () => {
         normalizedProdCat === "bundles" ||
         normalizedProdCat === "bundlesoffers" ||
         normalizedProdCat === "offers" ||
-        /bunde?l|offer/i.test(p.name);
+        (/\b(bundle|offer)\b/i.test(p.name) && !/aloekita/i.test(p.name));
 
       if (isSelectedBundles && isProdBundles) {
         matchCat = true;
@@ -166,9 +216,12 @@ const ProductList = () => {
   const handlePageChange = (newPage) => {
     if (newPage < 1 || newPage > totalPages) return;
     setCurrentPage(newPage);
-    if (gridTopRef.current) {
-      gridTopRef.current.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
+    // Scroll to top of grid after short delay (let URL update first)
+    setTimeout(() => {
+      if (gridTopRef.current) {
+        gridTopRef.current.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }, 50);
   };
 
   const getPageNumbers = () => {
@@ -498,9 +551,9 @@ const ProductList = () => {
                 className="sort-select"
                 aria-label="Products per page"
               >
-                <option value={70}>Show: 70 items (Default)</option>
-                <option value={35}>Show: 35 items</option>
-                <option value={140}>Show: 140 items</option>
+                <option value={72}>Show: 72 items (Default)</option>
+                <option value={36}>Show: 36 items</option>
+                <option value={144}>Show: 144 items</option>
                 <option value="all">View All ({sorted.length})</option>
               </select>
             </div>

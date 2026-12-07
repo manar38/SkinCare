@@ -232,7 +232,11 @@ export const getCloudinaryUrl = (url, { width = 720, height = width } = {}) => {
   // Strip any existing transformation segment if already present
   const [prefix, rest] = url.split("/upload/");
   const cleanRest = rest.replace(/^[a-z]_[^/]+\//i, "");
-  const transforms = `c_pad,w_${width},h_${height},b_rgb:ffffff,f_auto,q_auto:best`;
+
+  // Auto-trim excess white background for mile_photos and canvas images so small products expand to fill the frame
+  const isMilePhoto = cleanRest.includes("mile_photos");
+  const trimEffect = isMilePhoto ? "e_trim:12," : "";
+  const transforms = `${trimEffect}c_pad,w_${width},h_${height},b_rgb:ffffff,f_auto,q_auto:best`;
   return `${prefix}/upload/${transforms}/${cleanRest}`;
 };
 
