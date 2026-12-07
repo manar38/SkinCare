@@ -1435,37 +1435,6 @@
       ]
     },
     {
-      "id": "mc-prod-0048",
-      "name": "Bella Hair Serum With Argan",
-      "nameAr": "بيلا - Hair Serum With Argan",
-      "brand": "Bella",
-      "brandAr": "بيلا",
-      "company": "Bella",
-      "category": "Hair Care",
-      "categoryAr": "العناية بالشعر",
-      "subcategory": "Beauty Care Treatment",
-      "subcategoryAr": "علاج العناية المتكاملة",
-      "price": 261,
-      "originalPrice": 300,
-      "discount": 15,
-      "rating": 4.9,
-      "reviewsCount": 59,
-      "keyIngredients": [
-        "Pure Argan Oil"
-      ],
-      "description": "Bella With Argan from Bella is an advanced dermatological formula designed for daily hair care. Powered by high-performance ingredients including Pure Argan Oil, it deeply hydrates, repairs, and protects while imparting an immediate radiant glow.\n\nKey Benefits:\n- 24-hour continuous moisture retention and barrier repair\n- Light, ultra-fast absorbing texture with zero sticky or oily residue\n- Protects against environmental stress, oxidation, and moisture loss\n- Suitable for sensitive skin and daily routine\n\nDirections for Use:\nApply a generous amount evenly onto clean, dry skin or hair. Gently massage in upward circular motions until fully absorbed. For best results, use consistently morning and evening.",
-      "descriptionAr": "يتميز Bella With Argan من Bella بتركيبة متطورة وفعالة لـالعناية بالشعر. مدعم بنخبة من أفضل المكونات النشطة والمغذية مثل زيت الأرجان الطبيعي، ليعمل على الترطيب العميق وتجديد الخلايا وتقوية الحاجز الواقي الطبيعي لمنحك مظهراً صحياً ومشرقاً طوال اليوم.\n\nأهم الفوائد والمميزات:\n- ترطيب مكثف ومستمر يدوم حتى 24 ساعة مع ترميم الحاجز الواقي\n- قوام خفيف فائق الامتصاص لا يترك أي أثر دهني أو لمعان غير مرغوب فيه\n- حماية فائقة من الجفاف والعوامل البيئية الضارة\n- آمن ومناسب للاستخدام اليومي للبشرة الحساسة ومختلف الاحتياجات\n\nطريقة الاستخدام:\nتوضع كمية مناسبة على بشرة أو شعر نظيف وجاف، ثم يدلك بلطف بحركات دائرية خفيفة حتى يمتصه الجلد تماماً. يُنصح باستخدامه بانتظام صباحاً ومساءً للحصول على أفضل النتائج الملموسة.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958865/mile-cosmo/products/bella-with-argan-48/angle_1.webp",
-      "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958865/mile-cosmo/products/bella-with-argan-48/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958864/mile-cosmo/products/bella-with-argan-48/angle_2.webp"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "bella-with-argan-48",
-      "createdAt": "2026-11-29T14:24:18.361Z"
-    },
-    {
       "id": "mc-prod-0049",
       "name": "Blankie Roll On Deodorant Kids",
       "nameAr": "بلانكي - Roll On Deodorant Kids",
@@ -7255,7 +7224,9 @@
       "descriptionAr": "يتميز Bella Htair Serum Bella من Bella بتركيبة متطورة وفعالة لـالعناية بالبشرة. مدعم بنخبة من أفضل المكونات النشطة والمغذية مثل Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E، ليعمل على الترطيب العميق وتجديد الخلايا وتقوية الحاجز الواقي الطبيعي لمنحك مظهراً صحياً ومشرقاً طوال اليوم.\n\nأهم الفوائد والمميزات:\n- ترطيب مكثف ومستمر يدوم حتى 24 ساعة مع ترميم الحاجز الواقي\n- قوام خفيف فائق الامتصاص لا يترك أي أثر دهني أو لمعان غير مرغوب فيه\n- حماية فائقة من الجفاف والعوامل البيئية الضارة\n- آمن ومناسب للاستخدام اليومي للبشرة الحساسة ومختلف الاحتياجات\n\nطريقة الاستخدام:\nتوضع كمية مناسبة على بشرة أو شعر نظيف وجاف، ثم يدلك بلطف بحركات دائرية خفيفة حتى يمتصه الجلد تماماً. يُنصح باستخدامه بانتظام صباحاً ومساءً للحصول على أفضل النتائج الملموسة.",
       "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959016/mile-cosmo/products/bella-htair-serum-bella-254/angle_1.webp",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959016/mile-cosmo/products/bella-htair-serum-bella-254/angle_1.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959016/mile-cosmo/products/bella-htair-serum-bella-254/angle_1.webp",
+        "/images/no_bg/Bella Hair Serum/angle_1.webp",
+        "/images/no_bg/Bella Hair Serum/angle_2.webp"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -12999,38 +12970,6 @@
       "imageStandardized": true,
       "inStock": true,
       "slug": "specialist-care-formula-no-476-451",
-      "createdAt": "2026-11-29T14:24:18.366Z"
-    },
-    {
-      "id": "mc-prod-0452",
-      "name": "Bella Hair Serum Pink",
-      "nameAr": "بيلا - Hair Serum Pink",
-      "brand": "Bella",
-      "brandAr": "بيلا",
-      "company": "Bella",
-      "category": "Skin Care",
-      "categoryAr": "العناية بالبشرة",
-      "subcategory": "Beauty Care Treatment",
-      "subcategoryAr": "علاج العناية المتكاملة",
-      "price": 297,
-      "originalPrice": 342,
-      "discount": 15,
-      "rating": 4.9,
-      "reviewsCount": 37,
-      "keyIngredients": [
-        "Natural Botanical Extracts",
-        "Pro-Vitamin B5 (Panthenol)",
-        "Vitamin E"
-      ],
-      "description": "Specialist Care Formula No. 499 from Mile Cosmo is an advanced dermatological formula designed for daily skin care. Powered by high-performance ingredients including Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E, it deeply hydrates, repairs, and protects while imparting an immediate radiant glow.\n\nKey Benefits:\n- 24-hour continuous moisture retention and barrier repair\n- Light, ultra-fast absorbing texture with zero sticky or oily residue\n- Protects against environmental stress, oxidation, and moisture loss\n- Suitable for sensitive skin and daily routine\n\nDirections for Use:\nApply a generous amount evenly onto clean, dry skin or hair. Gently massage in upward circular motions until fully absorbed. For best results, use consistently morning and evening.",
-      "descriptionAr": "يتميز Specialist Care Formula No. 499 من Mile Cosmo بتركيبة متطورة وفعالة لـالعناية بالبشرة. مدعم بنخبة من أفضل المكونات النشطة والمغذية مثل Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E، ليعمل على الترطيب العميق وتجديد الخلايا وتقوية الحاجز الواقي الطبيعي لمنحك مظهراً صحياً ومشرقاً طوال اليوم.\n\nأهم الفوائد والمميزات:\n- ترطيب مكثف ومستمر يدوم حتى 24 ساعة مع ترميم الحاجز الواقي\n- قوام خفيف فائق الامتصاص لا يترك أي أثر دهني أو لمعان غير مرغوب فيه\n- حماية فائقة من الجفاف والعوامل البيئية الضارة\n- آمن ومناسب للاستخدام اليومي للبشرة الحساسة ومختلف الاحتياجات\n\nطريقة الاستخدام:\nتوضع كمية مناسبة على بشرة أو شعر نظيف وجاف، ثم يدلك بلطف بحركات دائرية خفيفة حتى يمتصه الجلد تماماً. يُنصح باستخدامه بانتظام صباحاً ومساءً للحصول على أفضل النتائج الملموسة.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959190/mile-cosmo/products/specialist-care-formula-no-499-452/angle_1.webp",
-      "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959190/mile-cosmo/products/specialist-care-formula-no-499-452/angle_1.webp"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "specialist-care-formula-no-499-452",
       "createdAt": "2026-11-29T14:24:18.366Z"
     },
     {
@@ -23287,38 +23226,6 @@
       "inStock": true,
       "slug": "starville-whitening-care-soap-776",
       "createdAt": "2026-12-07T18:12:14.471Z"
-    },
-    {
-      "id": "mc-prod-0777",
-      "name": "moist-1 baby nappy cream",
-      "nameAr": "مويست-1 - Cream Box",
-      "brand": "Moist-1",
-      "brandAr": "مويست-1",
-      "company": "Macro Group",
-      "category": "Skin Care",
-      "categoryAr": "العناية بالبشرة",
-      "subcategory": "Beauty Care Treatment",
-      "subcategoryAr": "علاج العناية المتكاملة",
-      "price": 232,
-      "originalPrice": 267,
-      "discount": 15,
-      "rating": 4.8,
-      "reviewsCount": 107,
-      "keyIngredients": [
-        "Natural Botanical Extracts",
-        "Pro-Vitamin B5 (Panthenol)",
-        "Vitamin E"
-      ],
-      "description": "Moist.1 from Mile Cosmo is an advanced dermatological formula designed for daily skin care. Powered by high-performance ingredients including Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E, it deeply hydrates, repairs, and protects while imparting an immediate radiant glow.\n\nKey Benefits:\n- 24-hour continuous moisture retention and barrier repair\n- Light, ultra-fast absorbing texture with zero sticky or oily residue\n- Protects against environmental stress, oxidation, and moisture loss\n- Suitable for sensitive skin and daily routine\n\nDirections for Use:\nApply a generous amount evenly onto clean, dry skin or hair. Gently massage in upward circular motions until fully absorbed. For best results, use consistently morning and evening.",
-      "descriptionAr": "يتميز Moist.1 من Mile Cosmo بتركيبة متطورة وفعالة لـالعناية بالبشرة. مدعم بنخبة من أفضل المكونات النشطة والمغذية مثل Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E، ليعمل على الترطيب العميق وتجديد الخلايا وتقوية الحاجز الواقي الطبيعي لمنحك مظهراً صحياً ومشرقاً طوال اليوم.\n\nأهم الفوائد والمميزات:\n- ترطيب مكثف ومستمر يدوم حتى 24 ساعة مع ترميم الحاجز الواقي\n- قوام خفيف فائق الامتصاص لا يترك أي أثر دهني أو لمعان غير مرغوب فيه\n- حماية فائقة من الجفاف والعوامل البيئية الضارة\n- آمن ومناسب للاستخدام اليومي للبشرة الحساسة ومختلف الاحتياجات\n\nطريقة الاستخدام:\nتوضع كمية مناسبة على بشرة أو شعر نظيف وجاف، ثم يدلك بلطف بحركات دائرية خفيفة حتى يمتصه الجلد تماماً. يُنصح باستخدامه بانتظام صباحاً ومساءً للحصول على أفضل النتائج الملموسة.",
-      "image": "/images/no_bg/moist-1 baby nappy cream/MOSTI_MOIST.1_1.png",
-      "images": [
-        "/images/no_bg/moist-1 baby nappy cream/MOSTI_MOIST.1_1.png"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "moist-1-367",
-      "createdAt": "2026-11-29T14:24:18.366Z"
     }
   ]
 }
