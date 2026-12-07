@@ -12697,44 +12697,6 @@
       ]
     },
     {
-      "id": "mc-prod-0443",
-      "name": "Shaan Body Milk",
-      "nameAr": "شان - Body Milk",
-      "brand": "Shaan",
-      "brandAr": "شان",
-      "company": "Parkville",
-      "category": "Skin Care",
-      "categoryAr": "العناية بالبشرة",
-      "subcategory": "Beauty Care Treatment",
-      "subcategoryAr": "علاج العناية المتكاملة",
-      "price": 374,
-      "originalPrice": 430,
-      "discount": 15,
-      "rating": 4.8,
-      "reviewsCount": 69,
-      "keyIngredients": [
-        "Natural Botanical Extracts",
-        "Pro-Vitamin B5 (Panthenol)",
-        "Vitamin E"
-      ],
-      "description": "Specialist Care Formula No. 315 from Mile Cosmo is an advanced dermatological formula designed for daily skin care. Powered by high-performance ingredients including Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E, it deeply hydrates, repairs, and protects while imparting an immediate radiant glow.\n\nKey Benefits:\n- 24-hour continuous moisture retention and barrier repair\n- Light, ultra-fast absorbing texture with zero sticky or oily residue\n- Protects against environmental stress, oxidation, and moisture loss\n- Suitable for sensitive skin and daily routine\n\nDirections for Use:\nApply a generous amount evenly onto clean, dry skin or hair. Gently massage in upward circular motions until fully absorbed. For best results, use consistently morning and evening.",
-      "descriptionAr": "يتميز Specialist Care Formula No. 315 من Mile Cosmo بتركيبة متطورة وفعالة لـالعناية بالبشرة. مدعم بنخبة من أفضل المكونات النشطة والمغذية مثل Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E، ليعمل على الترطيب العميق وتجديد الخلايا وتقوية الحاجز الواقي الطبيعي لمنحك مظهراً صحياً ومشرقاً طوال اليوم.\n\nأهم الفوائد والمميزات:\n- ترطيب مكثف ومستمر يدوم حتى 24 ساعة مع ترميم الحاجز الواقي\n- قوام خفيف فائق الامتصاص لا يترك أي أثر دهني أو لمعان غير مرغوب فيه\n- حماية فائقة من الجفاف والعوامل البيئية الضارة\n- آمن ومناسب للاستخدام اليومي للبشرة الحساسة ومختلف الاحتياجات\n\nطريقة الاستخدام:\nتوضع كمية مناسبة على بشرة أو شعر نظيف وجاف، ثم يدلك بلطف بحركات دائرية خفيفة حتى يمتصه الجلد تماماً. يُنصح باستخدامه بانتظام صباحاً ومساءً للحصول على أفضل النتائج الملموسة.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959187/mile-cosmo/products/specialist-care-formula-no-315-443/angle_1.webp",
-      "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959187/mile-cosmo/products/specialist-care-formula-no-315-443/angle_1.webp"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "specialist-care-formula-no-315-443",
-      "createdAt": "2026-11-29T14:24:18.366Z",
-      "variantLabel": "اختر الرائحة / النوع",
-      "variants": [
-        "Original",
-        "Vanilla Coconut",
-        "Tulip Rose"
-      ]
-    },
-    {
       "id": "mc-prod-0444",
       "name": "Drakon Cream",
       "nameAr": "دراكون - Cream",
@@ -12973,38 +12935,6 @@
       "createdAt": "2026-11-29T14:24:18.366Z"
     },
     {
-      "id": "mc-prod-0453",
-      "name": "Bella Hair Serum Gold",
-      "nameAr": "بيلا - Hair Serum Gold",
-      "brand": "Bella",
-      "brandAr": "بيلا",
-      "company": "Bella",
-      "category": "Skin Care",
-      "categoryAr": "العناية بالبشرة",
-      "subcategory": "Beauty Care Treatment",
-      "subcategoryAr": "علاج العناية المتكاملة",
-      "price": 314,
-      "originalPrice": 361,
-      "discount": 15,
-      "rating": 4.6,
-      "reviewsCount": 44,
-      "keyIngredients": [
-        "Natural Botanical Extracts",
-        "Pro-Vitamin B5 (Panthenol)",
-        "Vitamin E"
-      ],
-      "description": "Specialist Care Formula No. 501 from Mile Cosmo is an advanced dermatological formula designed for daily skin care. Powered by high-performance ingredients including Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E, it deeply hydrates, repairs, and protects while imparting an immediate radiant glow.\n\nKey Benefits:\n- 24-hour continuous moisture retention and barrier repair\n- Light, ultra-fast absorbing texture with zero sticky or oily residue\n- Protects against environmental stress, oxidation, and moisture loss\n- Suitable for sensitive skin and daily routine\n\nDirections for Use:\nApply a generous amount evenly onto clean, dry skin or hair. Gently massage in upward circular motions until fully absorbed. For best results, use consistently morning and evening.",
-      "descriptionAr": "يتميز Specialist Care Formula No. 501 من Mile Cosmo بتركيبة متطورة وفعالة لـالعناية بالبشرة. مدعم بنخبة من أفضل المكونات النشطة والمغذية مثل Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E، ليعمل على الترطيب العميق وتجديد الخلايا وتقوية الحاجز الواقي الطبيعي لمنحك مظهراً صحياً ومشرقاً طوال اليوم.\n\nأهم الفوائد والمميزات:\n- ترطيب مكثف ومستمر يدوم حتى 24 ساعة مع ترميم الحاجز الواقي\n- قوام خفيف فائق الامتصاص لا يترك أي أثر دهني أو لمعان غير مرغوب فيه\n- حماية فائقة من الجفاف والعوامل البيئية الضارة\n- آمن ومناسب للاستخدام اليومي للبشرة الحساسة ومختلف الاحتياجات\n\nطريقة الاستخدام:\nتوضع كمية مناسبة على بشرة أو شعر نظيف وجاف، ثم يدلك بلطف بحركات دائرية خفيفة حتى يمتصه الجلد تماماً. يُنصح باستخدامه بانتظام صباحاً ومساءً للحصول على أفضل النتائج الملموسة.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959190/mile-cosmo/products/specialist-care-formula-no-501-453/angle_1.webp",
-      "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959190/mile-cosmo/products/specialist-care-formula-no-501-453/angle_1.webp"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "specialist-care-formula-no-501-453",
-      "createdAt": "2026-11-29T14:24:18.366Z"
-    },
-    {
       "id": "mc-prod-0454",
       "name": "StarVille Soothing Gel",
       "nameAr": "ستارفيل - Soothing Gel",
@@ -13066,70 +12996,6 @@
       "imageStandardized": true,
       "inStock": true,
       "slug": "specialist-care-formula-no-511-455",
-      "createdAt": "2026-11-29T14:24:18.367Z"
-    },
-    {
-      "id": "mc-prod-0456",
-      "name": "Eva Skin Clinic Box",
-      "nameAr": "إيفا سكين كلينيك - Box",
-      "brand": "Eva Skin Clinic",
-      "brandAr": "إيفا سكين كلينيك",
-      "company": "Eva Cosmetics",
-      "category": "Skin Care",
-      "categoryAr": "العناية بالبشرة",
-      "subcategory": "Beauty Care Treatment",
-      "subcategoryAr": "علاج العناية المتكاملة",
-      "price": 365,
-      "originalPrice": 420,
-      "discount": 15,
-      "rating": 4.9,
-      "reviewsCount": 65,
-      "keyIngredients": [
-        "Natural Botanical Extracts",
-        "Pro-Vitamin B5 (Panthenol)",
-        "Vitamin E"
-      ],
-      "description": "Specialist Care Formula No. 516 from Mile Cosmo is an advanced dermatological formula designed for daily skin care. Powered by high-performance ingredients including Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E, it deeply hydrates, repairs, and protects while imparting an immediate radiant glow.\n\nKey Benefits:\n- 24-hour continuous moisture retention and barrier repair\n- Light, ultra-fast absorbing texture with zero sticky or oily residue\n- Protects against environmental stress, oxidation, and moisture loss\n- Suitable for sensitive skin and daily routine\n\nDirections for Use:\nApply a generous amount evenly onto clean, dry skin or hair. Gently massage in upward circular motions until fully absorbed. For best results, use consistently morning and evening.",
-      "descriptionAr": "يتميز Specialist Care Formula No. 516 من Mile Cosmo بتركيبة متطورة وفعالة لـالعناية بالبشرة. مدعم بنخبة من أفضل المكونات النشطة والمغذية مثل Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E، ليعمل على الترطيب العميق وتجديد الخلايا وتقوية الحاجز الواقي الطبيعي لمنحك مظهراً صحياً ومشرقاً طوال اليوم.\n\nأهم الفوائد والمميزات:\n- ترطيب مكثف ومستمر يدوم حتى 24 ساعة مع ترميم الحاجز الواقي\n- قوام خفيف فائق الامتصاص لا يترك أي أثر دهني أو لمعان غير مرغوب فيه\n- حماية فائقة من الجفاف والعوامل البيئية الضارة\n- آمن ومناسب للاستخدام اليومي للبشرة الحساسة ومختلف الاحتياجات\n\nطريقة الاستخدام:\nتوضع كمية مناسبة على بشرة أو شعر نظيف وجاف، ثم يدلك بلطف بحركات دائرية خفيفة حتى يمتصه الجلد تماماً. يُنصح باستخدامه بانتظام صباحاً ومساءً للحصول على أفضل النتائج الملموسة.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959193/mile-cosmo/products/specialist-care-formula-no-516-456/angle_1.webp",
-      "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959193/mile-cosmo/products/specialist-care-formula-no-516-456/angle_1.webp"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "specialist-care-formula-no-516-456",
-      "createdAt": "2026-11-29T14:24:18.367Z"
-    },
-    {
-      "id": "mc-prod-0457",
-      "name": "Eva Skin Clinic Face Serum",
-      "nameAr": "إيفا سكين كلينيك - Face Serum",
-      "brand": "Eva Skin Clinic",
-      "brandAr": "إيفا سكين كلينيك",
-      "company": "Eva Cosmetics",
-      "category": "Skin Care",
-      "categoryAr": "العناية بالبشرة",
-      "subcategory": "Beauty Care Treatment",
-      "subcategoryAr": "علاج العناية المتكاملة",
-      "price": 382,
-      "originalPrice": 439,
-      "discount": 15,
-      "rating": 4.6,
-      "reviewsCount": 72,
-      "keyIngredients": [
-        "Natural Botanical Extracts",
-        "Pro-Vitamin B5 (Panthenol)",
-        "Vitamin E"
-      ],
-      "description": "Specialist Care Formula No. 520 from Mile Cosmo is an advanced dermatological formula designed for daily skin care. Powered by high-performance ingredients including Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E, it deeply hydrates, repairs, and protects while imparting an immediate radiant glow.\n\nKey Benefits:\n- 24-hour continuous moisture retention and barrier repair\n- Light, ultra-fast absorbing texture with zero sticky or oily residue\n- Protects against environmental stress, oxidation, and moisture loss\n- Suitable for sensitive skin and daily routine\n\nDirections for Use:\nApply a generous amount evenly onto clean, dry skin or hair. Gently massage in upward circular motions until fully absorbed. For best results, use consistently morning and evening.",
-      "descriptionAr": "يتميز Specialist Care Formula No. 520 من Mile Cosmo بتركيبة متطورة وفعالة لـالعناية بالبشرة. مدعم بنخبة من أفضل المكونات النشطة والمغذية مثل Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E، ليعمل على الترطيب العميق وتجديد الخلايا وتقوية الحاجز الواقي الطبيعي لمنحك مظهراً صحياً ومشرقاً طوال اليوم.\n\nأهم الفوائد والمميزات:\n- ترطيب مكثف ومستمر يدوم حتى 24 ساعة مع ترميم الحاجز الواقي\n- قوام خفيف فائق الامتصاص لا يترك أي أثر دهني أو لمعان غير مرغوب فيه\n- حماية فائقة من الجفاف والعوامل البيئية الضارة\n- آمن ومناسب للاستخدام اليومي للبشرة الحساسة ومختلف الاحتياجات\n\nطريقة الاستخدام:\nتوضع كمية مناسبة على بشرة أو شعر نظيف وجاف، ثم يدلك بلطف بحركات دائرية خفيفة حتى يمتصه الجلد تماماً. يُنصح باستخدامه بانتظام صباحاً ومساءً للحصول على أفضل النتائج الملموسة.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959193/mile-cosmo/products/specialist-care-formula-no-520-457/angle_1.webp",
-      "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959193/mile-cosmo/products/specialist-care-formula-no-520-457/angle_1.webp"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "specialist-care-formula-no-520-457",
       "createdAt": "2026-11-29T14:24:18.367Z"
     },
     {
@@ -13557,38 +13423,6 @@
       "createdAt": "2026-11-29T14:24:18.367Z"
     },
     {
-      "id": "mc-prod-0471",
-      "name": "Dermactive Acti-Repair soothing cleanser gel",
-      "nameAr": "ديرماكتيف - Acti-Repair Cream",
-      "brand": "Dermactive",
-      "brandAr": "ديرماكتيف",
-      "company": "Dermactive",
-      "category": "Skin Care",
-      "categoryAr": "العناية بالبشرة",
-      "subcategory": "Beauty Care Treatment",
-      "subcategoryAr": "علاج العناية المتكاملة",
-      "price": 390,
-      "originalPrice": 448,
-      "discount": 15,
-      "rating": 4.8,
-      "reviewsCount": 75,
-      "keyIngredients": [
-        "Natural Botanical Extracts",
-        "Pro-Vitamin B5 (Panthenol)",
-        "Vitamin E"
-      ],
-      "description": "Dermactive Repair Dermactive from Dermactive is an advanced dermatological formula designed for daily skin care. Powered by high-performance ingredients including Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E, it deeply hydrates, repairs, and protects while imparting an immediate radiant glow.\n\nKey Benefits:\n- 24-hour continuous moisture retention and barrier repair\n- Light, ultra-fast absorbing texture with zero sticky or oily residue\n- Protects against environmental stress, oxidation, and moisture loss\n- Suitable for sensitive skin and daily routine\n\nDirections for Use:\nApply a generous amount evenly onto clean, dry skin or hair. Gently massage in upward circular motions until fully absorbed. For best results, use consistently morning and evening.",
-      "descriptionAr": "يتميز Dermactive Repair Dermactive من Dermactive بتركيبة متطورة وفعالة لـالعناية بالبشرة. مدعم بنخبة من أفضل المكونات النشطة والمغذية مثل Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E، ليعمل على الترطيب العميق وتجديد الخلايا وتقوية الحاجز الواقي الطبيعي لمنحك مظهراً صحياً ومشرقاً طوال اليوم.\n\nأهم الفوائد والمميزات:\n- ترطيب مكثف ومستمر يدوم حتى 24 ساعة مع ترميم الحاجز الواقي\n- قوام خفيف فائق الامتصاص لا يترك أي أثر دهني أو لمعان غير مرغوب فيه\n- حماية فائقة من الجفاف والعوامل البيئية الضارة\n- آمن ومناسب للاستخدام اليومي للبشرة الحساسة ومختلف الاحتياجات\n\nطريقة الاستخدام:\nتوضع كمية مناسبة على بشرة أو شعر نظيف وجاف، ثم يدلك بلطف بحركات دائرية خفيفة حتى يمتصه الجلد تماماً. يُنصح باستخدامه بانتظام صباحاً ومساءً للحصول على أفضل النتائج الملموسة.",
-      "image": "/images/no_bg/Dermactive Acti-Repair soothing cleanser gel/REPAIR_dermactive_3.png",
-      "images": [
-        "/images/no_bg/Dermactive Acti-Repair soothing cleanser gel/REPAIR_dermactive_3.png"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "dermactive-repair-dermactive-471",
-      "createdAt": "2026-11-29T14:24:18.367Z"
-    },
-    {
       "id": "mc-prod-0472",
       "name": "OGX Argan Oil Of Morocco",
       "nameAr": "أو جي إكس - Argan Oil Of Morocco",
@@ -13993,10 +13827,10 @@
       ],
       "description": "Ropica Boost from Mile Cosmo is an advanced dermatological formula designed for daily skin care. Powered by high-performance ingredients including Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E, it deeply hydrates, repairs, and protects while imparting an immediate radiant glow.\n\nKey Benefits:\n- 24-hour continuous moisture retention and barrier repair\n- Light, ultra-fast absorbing texture with zero sticky or oily residue\n- Protects against environmental stress, oxidation, and moisture loss\n- Suitable for sensitive skin and daily routine\n\nDirections for Use:\nApply a generous amount evenly onto clean, dry skin or hair. Gently massage in upward circular motions until fully absorbed. For best results, use consistently morning and evening.",
       "descriptionAr": "يتميز Ropica Boost من Mile Cosmo بتركيبة متطورة وفعالة لـالعناية بالبشرة. مدعم بنخبة من أفضل المكونات النشطة والمغذية مثل Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E، ليعمل على الترطيب العميق وتجديد الخلايا وتقوية الحاجز الواقي الطبيعي لمنحك مظهراً صحياً ومشرقاً طوال اليوم.\n\nأهم الفوائد والمميزات:\n- ترطيب مكثف ومستمر يدوم حتى 24 ساعة مع ترميم الحاجز الواقي\n- قوام خفيف فائق الامتصاص لا يترك أي أثر دهني أو لمعان غير مرغوب فيه\n- حماية فائقة من الجفاف والعوامل البيئية الضارة\n- آمن ومناسب للاستخدام اليومي للبشرة الحساسة ومختلف الاحتياجات\n\nطريقة الاستخدام:\nتوضع كمية مناسبة على بشرة أو شعر نظيف وجاف، ثم يدلك بلطف بحركات دائرية خفيفة حتى يمتصه الجلد تماماً. يُنصح باستخدامه بانتظام صباحاً ومساءً للحصول على أفضل النتائج الملموسة.",
-      "image": "/images/no_bg/bobana tropical fruits body lotion/angle_1.webp",
+      "image": "/images/no_bg/bobana tropical fruits body lotion/ROPICA_Boost_1.png",
       "images": [
-        "/images/no_bg/bobana tropical fruits body lotion/angle_1.webp",
-        "/images/no_bg/bobana tropical fruits body lotion/angle_2.webp"
+        "/images/no_bg/bobana tropical fruits body lotion/ROPICA_Boost_1.png",
+        "/images/no_bg/bobana tropical fruits body lotion/ROPICA_Boost_2.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -17224,38 +17058,6 @@
       "imageStandardized": true,
       "inStock": true,
       "slug": "vitamins-facial-cream-587",
-      "createdAt": "2026-11-29T14:24:18.369Z"
-    },
-    {
-      "id": "mc-prod-0588",
-      "name": "Dove Beauty Cream Bar",
-      "nameAr": "دوف - Beauty Cream Bar",
-      "brand": "Dove",
-      "brandAr": "دوف",
-      "company": "Unilever",
-      "category": "Body Care",
-      "categoryAr": "العناية بالجسم",
-      "subcategory": "Beauty Care Treatment",
-      "subcategoryAr": "علاج العناية المتكاملة",
-      "price": 315,
-      "originalPrice": 362,
-      "discount": 15,
-      "rating": 4.9,
-      "reviewsCount": 39,
-      "keyIngredients": [
-        "Natural Botanical Extracts",
-        "Pro-Vitamin B5 (Panthenol)",
-        "Vitamin E"
-      ],
-      "description": "Dove Vpeta Dove Barismadewith from Dove is an advanced dermatological formula designed for daily body care. Powered by high-performance ingredients including Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E, it deeply hydrates, repairs, and protects while imparting an immediate radiant glow.\n\nKey Benefits:\n- 24-hour continuous moisture retention and barrier repair\n- Light, ultra-fast absorbing texture with zero sticky or oily residue\n- Protects against environmental stress, oxidation, and moisture loss\n- Suitable for sensitive skin and daily routine\n\nDirections for Use:\nApply a generous amount evenly onto clean, dry skin or hair. Gently massage in upward circular motions until fully absorbed. For best results, use consistently morning and evening.",
-      "descriptionAr": "يتميز Dove Vpeta Dove Barismadewith من Dove بتركيبة متطورة وفعالة لـالعناية بالجسم. مدعم بنخبة من أفضل المكونات النشطة والمغذية مثل Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E، ليعمل على الترطيب العميق وتجديد الخلايا وتقوية الحاجز الواقي الطبيعي لمنحك مظهراً صحياً ومشرقاً طوال اليوم.\n\nأهم الفوائد والمميزات:\n- ترطيب مكثف ومستمر يدوم حتى 24 ساعة مع ترميم الحاجز الواقي\n- قوام خفيف فائق الامتصاص لا يترك أي أثر دهني أو لمعان غير مرغوب فيه\n- حماية فائقة من الجفاف والعوامل البيئية الضارة\n- آمن ومناسب للاستخدام اليومي للبشرة الحساسة ومختلف الاحتياجات\n\nطريقة الاستخدام:\nتوضع كمية مناسبة على بشرة أو شعر نظيف وجاف، ثم يدلك بلطف بحركات دائرية خفيفة حتى يمتصه الجلد تماماً. يُنصح باستخدامه بانتظام صباحاً ومساءً للحصول على أفضل النتائج الملموسة.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959259/mile-cosmo/products/dove-vpeta-dove-barismadewith-588/angle_1.webp",
-      "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959259/mile-cosmo/products/dove-vpeta-dove-barismadewith-588/angle_1.webp"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "dove-vpeta-dove-barismadewith-588",
       "createdAt": "2026-11-29T14:24:18.369Z"
     },
     {
