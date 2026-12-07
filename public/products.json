@@ -4697,36 +4697,6 @@
       "createdAt": "2026-11-29T14:24:18.363Z"
     },
     {
-      "id": "mc-prod-0161",
-      "name": "Dr. Rashel Hyaluronic Acid Essence Gel Cream",
-      "nameAr": "د. راشيل - Hyaluronic Acid Essence Gel Cream",
-      "brand": "Dr. Rashel",
-      "brandAr": "د. راشيل",
-      "company": "Dr. Rashel",
-      "category": "Skin Care",
-      "categoryAr": "العناية بالبشرة",
-      "subcategory": "Beauty Care Treatment",
-      "subcategoryAr": "علاج العناية المتكاملة",
-      "price": 410,
-      "originalPrice": 471,
-      "discount": 15,
-      "rating": 4.6,
-      "reviewsCount": 90,
-      "keyIngredients": [
-        "Hyaluronic Acid"
-      ],
-      "description": "Dr. Rashel Dr·rashel Hyaluronicacid from Dr. Rashel is an advanced dermatological formula designed for daily skin care. Powered by high-performance ingredients including Hyaluronic Acid, it deeply hydrates, repairs, and protects while imparting an immediate radiant glow.\n\nKey Benefits:\n- 24-hour continuous moisture retention and barrier repair\n- Light, ultra-fast absorbing texture with zero sticky or oily residue\n- Protects against environmental stress, oxidation, and moisture loss\n- Suitable for sensitive skin and daily routine\n\nDirections for Use:\nApply a generous amount evenly onto clean, dry skin or hair. Gently massage in upward circular motions until fully absorbed. For best results, use consistently morning and evening.",
-      "descriptionAr": "يتميز Dr. Rashel Dr·rashel Hyaluronicacid من Dr. Rashel بتركيبة متطورة وفعالة لـالعناية بالبشرة. مدعم بنخبة من أفضل المكونات النشطة والمغذية مثل حمض الهيالورونيك النقي، ليعمل على الترطيب العميق وتجديد الخلايا وتقوية الحاجز الواقي الطبيعي لمنحك مظهراً صحياً ومشرقاً طوال اليوم.\n\nأهم الفوائد والمميزات:\n- ترطيب مكثف ومستمر يدوم حتى 24 ساعة مع ترميم الحاجز الواقي\n- قوام خفيف فائق الامتصاص لا يترك أي أثر دهني أو لمعان غير مرغوب فيه\n- حماية فائقة من الجفاف والعوامل البيئية الضارة\n- آمن ومناسب للاستخدام اليومي للبشرة الحساسة ومختلف الاحتياجات\n\nطريقة الاستخدام:\nتوضع كمية مناسبة على بشرة أو شعر نظيف وجاف، ثم يدلك بلطف بحركات دائرية خفيفة حتى يمتصه الجلد تماماً. يُنصح باستخدامه بانتظام صباحاً ومساءً للحصول على أفضل النتائج الملموسة.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958954/mile-cosmo/products/dr-rashel-dr-rashel-hyaluronicacid-161/angle_1.webp",
-      "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958954/mile-cosmo/products/dr-rashel-dr-rashel-hyaluronicacid-161/angle_1.webp"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "dr-rashel-dr-rashel-hyaluronicacid-161",
-      "createdAt": "2026-11-29T14:24:18.363Z"
-    },
-    {
       "id": "mc-prod-0162",
       "name": "Dr. Rashel White Skin Fade Spots Night Cream",
       "nameAr": "د. راشيل - White Skin Fade Spots Night Cream",
@@ -7913,7 +7883,8 @@
       "descriptionAr": "يتميز Itemnodrl-1450 Madeinpr.c من Mile Cosmo بتركيبة متطورة وفعالة لـالعناية بالبشرة. مدعم بنخبة من أفضل المكونات النشطة والمغذية مثل Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E، ليعمل على الترطيب العميق وتجديد الخلايا وتقوية الحاجز الواقي الطبيعي لمنحك مظهراً صحياً ومشرقاً طوال اليوم.\n\nأهم الفوائد والمميزات:\n- ترطيب مكثف ومستمر يدوم حتى 24 ساعة مع ترميم الحاجز الواقي\n- قوام خفيف فائق الامتصاص لا يترك أي أثر دهني أو لمعان غير مرغوب فيه\n- حماية فائقة من الجفاف والعوامل البيئية الضارة\n- آمن ومناسب للاستخدام اليومي للبشرة الحساسة ومختلف الاحتياجات\n\nطريقة الاستخدام:\nتوضع كمية مناسبة على بشرة أو شعر نظيف وجاف، ثم يدلك بلطف بحركات دائرية خفيفة حتى يمتصه الجلد تماماً. يُنصح باستخدامه بانتظام صباحاً ومساءً للحصول على أفضل النتائج الملموسة.",
       "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959038/mile-cosmo/products/itemnodrl-1450-madeinpr-c-279/angle_1.webp",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959038/mile-cosmo/products/itemnodrl-1450-madeinpr-c-279/angle_1.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959038/mile-cosmo/products/itemnodrl-1450-madeinpr-c-279/angle_1.webp",
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958954/mile-cosmo/products/dr-rashel-dr-rashel-hyaluronicacid-161/angle_1.webp"
       ],
       "imageStandardized": true,
       "inStock": true,
