@@ -10,7 +10,7 @@ const ProductCard = ({
   isAdded = false,
   onAddToCart,
   onToggleWishlist,
-  showRating = true,
+  showRating = false,
   showDescription = false,
   actionLabel = null,
 }) => {
