@@ -202,6 +202,71 @@ const generalReviews = [
   },
 ];
 
+const femaleNamesPool = [
+  "سارة ممدوح", "مريم الشريف", "دينا عادل", "نورهان حسن", "ياسمين خالد",
+  "فريدة أحمد", "ندى مصطفى", "روان طارق", "ملك حسام", "هند علاء",
+  "ليلى سامي", "آية جمال", "شروق أشرف", "تسنيم وليد", "حبيبة محمد",
+  "Mariam K.", "Salma N.", "Farida A.", "Nour M.", "Yara S.",
+];
+
+const maleNamesPool = [
+  "أحمد محمود", "كريم عادل", "عمر خالد", "يوسف حسن", "طارق سامي",
+  "محمد أشرف", "مصطفى كامل", "حسام نبيل", "شريف مصطفى", "تامر علاء",
+  "Sherif M.", "Hossam N.", "Tamer A.", "Mostafa K.", "Omar H.",
+];
+
+const menReviewsPool = [
+  { rating: 5, date: "منذ 3 أيام", text: "منتج ممتاز جداً وعملي في الاستخدام اليومي، ريحته حلوة ومفعوله بيدوم طول اليوم.", helpful: 16 },
+  { rating: 5, date: "منذ أسبوع", text: "جودته عالية جداً ومبيسببش أي تحسس أو التهاب، فرق معايا من أول أسبوع.", helpful: 11 },
+  { rating: 4, date: "منذ أسبوعين", text: "ممتاز وأصلي 100%، التغليف محكم والتوصيل كان سريع جداً.", helpful: 8 },
+  { rating: 5, date: "منذ 5 أيام", text: "خفيف وسريع الامتصاص ومناسب جداً للاستخدام اليومي، أنصح بيه بقوة.", helpful: 14 },
+  { rating: 5, date: "منذ 10 أيام", text: "أحسن منتج جربته في الفئة دي، النتيجة واضحة وممتازة.", helpful: 9 },
+];
+
+const kidsMomReviewsPool = [
+  { rating: 5, date: "منذ يومين", text: "ممتاز جداً مع بنتي وبشرتها الحساسة، لطيف ومبيسببش أي التهاب أو احمرار.", helpful: 22 },
+  { rating: 5, date: "منذ 5 أيام", text: "بستخدمه لابني يومياً ونتيجته هايلة جداً، آمن ولطيف وريحته هادية ومريحة.", helpful: 17 },
+  { rating: 5, date: "منذ أسبوع", text: "جربته لبنتي وفرق جداً في الترطيب والنعومة، أنصح بيه كل أم بتدور على منتج آمن.", helpful: 14 },
+  { rating: 4, date: "منذ أسبوعين", text: "حلو جداً ومناسب لابني، ملمسه خفيف ومش بيلزق خالص.", helpful: 10 },
+  { rating: 5, date: "منذ 6 أيام", text: "أكتر منتج ارتحت عليه مع بنتي، لطيف جداً على البشرة ومكوناته آمنة.", helpful: 19 },
+];
+
+function hashProductId(idStr) {
+  let hash = 0;
+  const str = String(idStr || "0");
+  for (let i = 0; i < str.length; i++) {
+    hash = (hash * 31 + str.charCodeAt(i)) >>> 0;
+  }
+  return hash;
+}
+
+function getReviewsForProduct(product) {
+  const haystack = `${product.name || ""} ${product.category || ""} ${product.subcategory || ""}`;
+  const seed = hashProductId(product.id);
+
+  if (/\b(men|man|beard)\b|رجالي/i.test(haystack)) {
+    return [0, 1, 2].map((offset) => {
+      const rev = menReviewsPool[(seed + offset) % menReviewsPool.length];
+      const author = maleNamesPool[(seed + offset * 3) % maleNamesPool.length];
+      return { ...rev, author, verified: true };
+    });
+  }
+
+  if (/\b(kids?|baby|diapp?er|nappy)\b|أطفال|طفل/i.test(haystack)) {
+    return [0, 1, 2].map((offset) => {
+      const rev = kidsMomReviewsPool[(seed + offset) % kidsMomReviewsPool.length];
+      const author = femaleNamesPool[(seed + offset * 3) % femaleNamesPool.length];
+      return { ...rev, author, verified: true };
+    });
+  }
+
+  const baseReviews = reviewDatabase[product.category] || generalReviews;
+  return baseReviews.map((rev, idx) => ({
+    ...rev,
+    author: femaleNamesPool[(seed + idx * 5) % femaleNamesPool.length],
+  }));
+}
+
 const ProductDetail = () => {
   const { id } = useParams();
   const navigate = useNavigate();
@@ -229,9 +294,8 @@ const ProductDetail = () => {
       } else {
         setSelectedVariant(null);
       }
-      // Pick category-specific reviews for this product
-      const catReviews = reviewDatabase[found.category] || generalReviews;
-      setProductReviews(catReviews);
+      // Pick product-specific reviews (men / kids-baby-diaper / varied names)
+      setProductReviews(getReviewsForProduct(found));
     }
   }, [id, getProductById]);
 
