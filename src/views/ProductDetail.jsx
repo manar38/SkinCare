@@ -455,7 +455,7 @@ const ProductDetail = () => {
       </button>
 
       {/* Main Product Presentation */}
-      <div className="grid md:grid-cols-2 gap-8" style={{ overflow: "hidden" }}>
+      <div className="grid md:grid-cols-2 gap-8" style={{ alignItems: "start" }}>
         <div className="product-detail-image-box" style={{ position: "relative" }}>
           {/* Floating Wishlist Heart */}
           <button
@@ -499,7 +499,7 @@ const ProductDetail = () => {
 
         <div
           className="flex flex-col justify-center"
-          style={{ padding: "1rem 0" }}
+          style={{ padding: "1rem 0", position: "sticky", top: "96px", alignSelf: "start" }}
         >
           <div
             style={{
