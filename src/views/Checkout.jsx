@@ -77,20 +77,41 @@ const Checkout = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    setIsSubmitting(true);
-
     const formEl = e.target;
     const fd = new FormData(formEl);
-    const firstName = (fd.get("firstName") || "").toString().trim();
-    const lastName = (fd.get("lastName") || "").toString().trim();
+
+    // Honeypot anti-spam check
+    if ((fd.get("website") || "").toString().trim() !== "") {
+      return;
+    }
+
+    // Rate-limit: 30s cooldown between orders
+    try {
+      const lastOrderTs = Number(localStorage.getItem("milecosmo_last_order_ts") || 0);
+      if (Date.now() - lastOrderTs < 30000) {
+        alert("يرجى الانتظار 30 ثانية قبل إرسال طلب جديد.");
+        return;
+      }
+    } catch {}
+
+    const phoneVal = (fd.get("phone") || "").toString().trim();
+    if (!/^01[0125][0-9]{8}$/.test(phoneVal)) {
+      alert("يرجى إدخال رقم هاتف مصري صحيح مكون من 11 رقم (يبدأ بـ 010 أو 011 أو 012 أو 015).");
+      return;
+    }
+
+    setIsSubmitting(true);
+
+    const firstName = (fd.get("firstName") || "").toString().trim().slice(0, 60);
+    const lastName = (fd.get("lastName") || "").toString().trim().slice(0, 60);
     const newOrder = {
       id: "ORD-" + Date.now().toString().slice(-6),
       customerName: `${firstName} ${lastName}`.trim(),
-      phone: (fd.get("phone") || "").toString().trim(),
-      address: (fd.get("address") || "").toString().trim(),
-      city: (fd.get("city") || "").toString().trim(),
-      governorate: (fd.get("governorate") || "").toString().trim(),
-      notes: (fd.get("notes") || "").toString().trim(),
+      phone: phoneVal,
+      address: (fd.get("address") || "").toString().trim().slice(0, 250),
+      city: (fd.get("city") || "").toString().trim().slice(0, 80),
+      governorate: (fd.get("governorate") || "").toString().trim().slice(0, 80),
+      notes: (fd.get("notes") || "").toString().trim().slice(0, 300),
       items: cart.map((i) => ({
         id: i.product.id,
         name: i.product.name,
@@ -108,6 +129,7 @@ const Checkout = () => {
     };
 
     try {
+      localStorage.setItem("milecosmo_last_order_ts", String(Date.now()));
       const existingRaw = localStorage.getItem("milecosmo_orders");
       const existingOrders = existingRaw ? JSON.parse(existingRaw) : [];
       localStorage.setItem("milecosmo_orders", JSON.stringify([newOrder, ...existingOrders]));
@@ -343,6 +365,14 @@ const Checkout = () => {
           </h2>
 
           <form onSubmit={handleSubmit}>
+            <input
+              type="text"
+              name="website"
+              tabIndex={-1}
+              autoComplete="off"
+              aria-hidden="true"
+              style={{ position: "absolute", left: "-9999px", opacity: 0, height: 0, width: 0 }}
+            />
             <div className="grid grid-cols-2 gap-4">
               <div className="input-group">
                 <label>الاسم الأول</label>

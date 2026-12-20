@@ -1,6 +1,8 @@
 # Environment & Secrets
 .env
-.env*.local
+.env*
+*service-account*.json
+firebase-service-account.json
 
 # Local Working & Scratch Directories
 scratch/

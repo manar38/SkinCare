@@ -184,49 +184,6 @@
       ]
     },
     {
-      "id": "mc-prod-0010",
-      "name": "Eva Senses Gold Spell Body Mist",
-      "nameAr": "إيفا سينسز - Gold Spell Body Mist",
-      "brand": "Eva Senses",
-      "brandAr": "إيفا سينسز",
-      "company": "Eva Cosmetics",
-      "category": "Fragrances",
-      "categoryAr": "العطور ورذاذ الجسم",
-      "subcategory": "Body Splash & Mist",
-      "subcategoryAr": "معطر وبودي ميست للجسم",
-      "price": 274,
-      "originalPrice": 315,
-      "discount": 15,
-      "rating": 4.7,
-      "reviewsCount": 78,
-      "keyIngredients": [
-        "Natural Botanical Extracts",
-        "Pro-Vitamin B5 (Panthenol)",
-        "Vitamin E"
-      ],
-      "description": "Eva Senses Gold Spell Body Mist is an effective fragrances formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
-      "descriptionAr": "إيفا سينسز - Gold Spell Body Mist بتركيبة متطورة لـالعطور ورذاذ الجسم، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958837/mile-cosmo/products/fragrance-body-mist-10/angle_1.webp",
-      "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958837/mile-cosmo/products/fragrance-body-mist-10/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958838/mile-cosmo/products/fragrance-body-mist-10/angle_2.webp"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "fragrance-body-mist-10",
-      "createdAt": "2026-11-29T14:24:18.361Z",
-      "variantLabel": "اختر الرائحة",
-      "variants": [
-        "Gold Spell",
-        "Cozy Dream",
-        "Night Out",
-        "Moon Shimmer",
-        "In The Clouds",
-        "Summer Twist",
-        "Jasmine Bloom"
-      ]
-    },
-    {
       "id": "mc-prod-0011",
       "name": "Alejon Body Milk",
       "nameAr": "أليجون - Body Milk",
@@ -645,39 +602,6 @@
       "imageStandardized": true,
       "inStock": true,
       "slug": "anti-ageing-anti-wrinkle-cream-23",
-      "createdAt": "2026-11-29T14:24:18.361Z"
-    },
-    {
-      "id": "mc-prod-0024",
-      "name": "Eva Skin Clinic Anti-Ageing Vitamin C Day Cream",
-      "nameAr": "إيفا سكين كلينيك - Anti-Ageing Vitamin C Day Cream",
-      "brand": "Eva Skin Clinic",
-      "brandAr": "إيفا سكين كلينيك",
-      "company": "Eva Cosmetics",
-      "category": "Skin Care",
-      "categoryAr": "العناية بالبشرة",
-      "subcategory": "Beauty Care Treatment",
-      "subcategoryAr": "علاج العناية المتكاملة",
-      "price": 381,
-      "originalPrice": 438,
-      "discount": 15,
-      "rating": 4.9,
-      "reviewsCount": 81,
-      "keyIngredients": [
-        "Natural Botanical Extracts",
-        "Pro-Vitamin B5 (Panthenol)",
-        "Vitamin E"
-      ],
-      "description": "Eva Skin Clinic Anti-Ageing Vitamin C Day Cream is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
-      "descriptionAr": "إيفا سكين كلينيك - Anti-Ageing Vitamin C Day Cream بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796731646/skincare/no_bg/Eva%20Skin%20Clinic%20Anti-Ageing%20Vitamin%20C%20Day%20Cream/ANTI_AGEING_Day_Cream_1.png",
-      "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796731646/skincare/no_bg/Eva%20Skin%20Clinic%20Anti-Ageing%20Vitamin%20C%20Day%20Cream/ANTI_AGEING_Day_Cream_1.png",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796731648/skincare/no_bg/Eva%20Skin%20Clinic%20Anti-Ageing%20Vitamin%20C%20Day%20Cream/Screenshot%202026-12-08%20134434.png"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "anti-ageing-day-cream-24",
       "createdAt": "2026-11-29T14:24:18.361Z"
     },
     {
@@ -11984,38 +11908,6 @@
       "createdAt": "2026-11-29T14:24:18.366Z"
     },
     {
-      "id": "mc-prod-0433",
-      "name": "Luna Emollient Hand & Heel Cream",
-      "nameAr": "لونا - Emollient Hand & Heel Cream",
-      "brand": "Luna",
-      "brandAr": "لونا",
-      "company": "Luna PAC",
-      "category": "Skin Care",
-      "categoryAr": "العناية بالبشرة",
-      "subcategory": "Beauty Care Treatment",
-      "subcategoryAr": "علاج العناية المتكاملة",
-      "price": 434,
-      "originalPrice": 499,
-      "discount": 15,
-      "rating": 4.6,
-      "reviewsCount": 94,
-      "keyIngredients": [
-        "Natural Botanical Extracts",
-        "Pro-Vitamin B5 (Panthenol)",
-        "Vitamin E"
-      ],
-      "description": "Luna Emollient Hand & Heel Cream is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
-      "descriptionAr": "لونا - Emollient Hand & Heel Cream بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959185/mile-cosmo/products/specialist-care-formula-no-141-433/angle_1.webp",
-      "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959185/mile-cosmo/products/specialist-care-formula-no-141-433/angle_1.webp"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "specialist-care-formula-no-141-433",
-      "createdAt": "2026-11-29T14:24:18.366Z"
-    },
-    {
       "id": "mc-prod-0434",
       "name": "Bobai Sunscreen Fluid",
       "nameAr": "بوباي - Sunscreen Fluid",
@@ -12359,38 +12251,6 @@
       "inStock": true,
       "slug": "specialist-care-formula-no-476-451",
       "createdAt": "2026-11-29T14:24:18.366Z"
-    },
-    {
-      "id": "mc-prod-0455",
-      "name": "Dr. Rashel Vitamin C Cream",
-      "nameAr": "د. راشيل - Vitamin C Cream",
-      "brand": "Dr. Rashel",
-      "brandAr": "د. راشيل",
-      "company": "Dr. Rashel",
-      "category": "Skin Care",
-      "categoryAr": "العناية بالبشرة",
-      "subcategory": "Beauty Care Treatment",
-      "subcategoryAr": "علاج العناية المتكاملة",
-      "price": 348,
-      "originalPrice": 400,
-      "discount": 15,
-      "rating": 4.8,
-      "reviewsCount": 58,
-      "keyIngredients": [
-        "Natural Botanical Extracts",
-        "Pro-Vitamin B5 (Panthenol)",
-        "Vitamin E"
-      ],
-      "description": "Dr. Rashel Vitamin C Cream is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
-      "descriptionAr": "د. راشيل - Vitamin C Cream بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959191/mile-cosmo/products/specialist-care-formula-no-511-455/angle_1.webp",
-      "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959191/mile-cosmo/products/specialist-care-formula-no-511-455/angle_1.webp"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "specialist-care-formula-no-511-455",
-      "createdAt": "2026-11-29T14:24:18.367Z"
     },
     {
       "id": "mc-prod-0459",
@@ -13441,49 +13301,6 @@
       "inStock": true,
       "slug": "selengena-anti-dandruff-492",
       "createdAt": "2026-11-29T14:24:18.367Z"
-    },
-    {
-      "id": "mc-prod-0493",
-      "name": "Eva Senses Gold Spell Body Lotion",
-      "nameAr": "إيفا سينسز - Gold Spell Body Lotion",
-      "brand": "Eva Senses",
-      "brandAr": "إيفا سينسز",
-      "company": "Eva Cosmetics",
-      "category": "Skin Care",
-      "categoryAr": "العناية بالبشرة",
-      "subcategory": "Beauty Care Treatment",
-      "subcategoryAr": "علاج العناية المتكاملة",
-      "price": 304,
-      "originalPrice": 350,
-      "discount": 15,
-      "rating": 4.6,
-      "reviewsCount": 39,
-      "keyIngredients": [
-        "Natural Botanical Extracts",
-        "Pro-Vitamin B5 (Panthenol)",
-        "Vitamin E"
-      ],
-      "description": "Eva Senses Gold Spell Body Lotion is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
-      "descriptionAr": "إيفا سينسز - Gold Spell Body Lotion بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959209/mile-cosmo/products/senses-493/angle_1.webp",
-      "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959209/mile-cosmo/products/senses-493/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959209/mile-cosmo/products/senses-493/angle_2.webp"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "senses-493",
-      "createdAt": "2026-11-29T14:24:18.367Z",
-      "variantLabel": "اختر الرائحة",
-      "variants": [
-        "Gold Spell",
-        "Cozy Dream",
-        "Night Out",
-        "Moon Shimmer",
-        "In The Clouds",
-        "Summer Twist",
-        "Jasmine Bloom"
-      ]
     },
     {
       "id": "mc-prod-0494",
@@ -15330,39 +15147,6 @@
       ]
     },
     {
-      "id": "mc-prod-0553",
-      "name": "Vacation Aqua-Repair Milky Cleanser",
-      "nameAr": "فاكيشن - Aqua-Repair Milky Cleanser",
-      "brand": "Vacation",
-      "brandAr": "فاكيشن",
-      "company": "Vacation",
-      "category": "Sun Care",
-      "categoryAr": "الحماية من الشمس",
-      "subcategory": "Beauty Care Treatment",
-      "subcategoryAr": "علاج العناية المتكاملة",
-      "price": 428,
-      "originalPrice": 492,
-      "discount": 15,
-      "rating": 4.6,
-      "reviewsCount": 79,
-      "keyIngredients": [
-        "Natural Botanical Extracts",
-        "Pro-Vitamin B5 (Panthenol)",
-        "Vitamin E"
-      ],
-      "description": "Vacation Aqua-Repair Milky Cleanser is an effective sun care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
-      "descriptionAr": "فاكيشن - Aqua-Repair Milky Cleanser بتركيبة متطورة لـالحماية من الشمس، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959235/mile-cosmo/products/vacation-tritpilen-ivacation-553/angle_1.webp",
-      "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959235/mile-cosmo/products/vacation-tritpilen-ivacation-553/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959236/mile-cosmo/products/vacation-tritpilen-ivacation-553/angle_2.webp"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "vacation-tritpilen-ivacation-553",
-      "createdAt": "2026-11-29T14:24:18.368Z"
-    },
-    {
       "id": "mc-prod-0554",
       "name": "Hepta Carbamide Twenty Cream 20% Urea",
       "nameAr": "هيبتا - Carbamide Twenty Cream 20% Urea",
@@ -15820,39 +15604,6 @@
         "Whitening",
         "Fresh"
       ]
-    },
-    {
-      "id": "mc-prod-0569",
-      "name": "Granya Skin Emollient Cream",
-      "nameAr": "جرانيا - كريم مرطب ومهدئ للبشرة",
-      "brand": "Granya",
-      "brandAr": "جرانيا",
-      "company": "Granya",
-      "category": "Skin Care",
-      "categoryAr": "العناية بالبشرة",
-      "subcategory": "Moisturizer",
-      "subcategoryAr": "كريم مرطب",
-      "price": 492,
-      "originalPrice": 566,
-      "discount": 15,
-      "rating": 4.6,
-      "reviewsCount": 96,
-      "keyIngredients": [
-        "Natural Botanical Extracts",
-        "Pro-Vitamin B5 (Panthenol)",
-        "Vitamin E"
-      ],
-      "description": "Granya Skin Emollient Cream is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
-      "descriptionAr": "جرانيا - كريم مرطب ومهدئ للبشرة بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796667128/mile-cosmo/products/vacation-aqua-repair-569/angle_1.webp",
-      "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796667128/mile-cosmo/products/vacation-aqua-repair-569/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796667130/mile-cosmo/products/vacation-aqua-repair-569/angle_2.webp"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "vacation-aqua-repair-569",
-      "createdAt": "2026-11-29T14:24:18.368Z"
     },
     {
       "id": "mc-prod-0570",
@@ -19558,12 +19309,9 @@
       ],
       "description": "Eva Skin Clinic Anti Ageing Niacinamide Face Serum is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "إيفا سكين كلينيك - Anti Ageing Niacinamide Face Serum بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133593/mile-cosmo/products/eva-skin-clinic-anti-ageing-niacinamide-face-serum-692/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1797777890/skincare/no_bg/Eva%20Skin%20Clinic%20Anti%20Ageing%20Niacinamide%20Face%20Serum/Screenshot%202026-12-20%20163556.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133593/mile-cosmo/products/eva-skin-clinic-anti-ageing-niacinamide-face-serum-692/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133594/mile-cosmo/products/eva-skin-clinic-anti-ageing-niacinamide-face-serum-692/angle_2.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133595/mile-cosmo/products/eva-skin-clinic-anti-ageing-niacinamide-face-serum-692/angle_3.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133596/mile-cosmo/products/eva-skin-clinic-anti-ageing-niacinamide-face-serum-692/angle_4.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1797777890/skincare/no_bg/Eva%20Skin%20Clinic%20Anti%20Ageing%20Niacinamide%20Face%20Serum/Screenshot%202026-12-20%20163556.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -20390,12 +20138,9 @@
       ],
       "description": "Shaan Rejuvenation Cream is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "شان - Rejuvenation Cream بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133665/mile-cosmo/products/shaan-rejuvenation-cream-721/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1797777921/skincare/no_bg/Shaan%20Rejuvenation%20Cream/Screenshot%202026-12-20%20144312.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133665/mile-cosmo/products/shaan-rejuvenation-cream-721/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133666/mile-cosmo/products/shaan-rejuvenation-cream-721/angle_2.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133667/mile-cosmo/products/shaan-rejuvenation-cream-721/angle_3.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133668/mile-cosmo/products/shaan-rejuvenation-cream-721/angle_4.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1797777921/skincare/no_bg/Shaan%20Rejuvenation%20Cream/Screenshot%202026-12-20%20144312.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -20713,39 +20458,6 @@
       "inStock": true,
       "slug": "starville-whitening-gel-night-care-731",
       "createdAt": "2026-12-07T14:07:38.694Z"
-    },
-    {
-      "id": "mc-prod-0732",
-      "name": "StarVille Whitening Gel SPF 50+",
-      "nameAr": "ستارفيل - Whitening Gel SPF 50+",
-      "brand": "StarVille",
-      "brandAr": "ستارفيل",
-      "company": "Parkville",
-      "category": "Sun Care",
-      "categoryAr": "الحماية من الشمس",
-      "subcategory": "Sunscreen",
-      "subcategoryAr": "واقي شمس",
-      "price": 469,
-      "originalPrice": 539,
-      "discount": 15,
-      "rating": 4.9,
-      "reviewsCount": 97,
-      "keyIngredients": [
-        "Natural Botanical Extracts",
-        "Pro-Vitamin B5 (Panthenol)",
-        "Vitamin E"
-      ],
-      "description": "StarVille Whitening Gel SPF 50+ is an effective sun care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
-      "descriptionAr": "ستارفيل - Whitening Gel SPF 50+ بتركيبة متطورة لـالحماية من الشمس، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796732374/skincare/no_bg/StarVille%20Whitening%20Gel%20SPF%2050%2B/Litup_Whitening_Cleansing_15.png",
-      "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796732374/skincare/no_bg/StarVille%20Whitening%20Gel%20SPF%2050%2B/Litup_Whitening_Cleansing_15.png",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796732376/skincare/no_bg/StarVille%20Whitening%20Gel%20SPF%2050%2B/Litup_Whitening_Cleansing_16.png"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "starville-whitening-gel-spf-50-732",
-      "createdAt": "2026-12-01T14:01:56.172Z"
     },
     {
       "id": "mc-prod-0733",
@@ -21850,10 +21562,9 @@
       ],
       "description": "Bobana Conditioner Coconut Oil is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "بوبانا بلسم للعناية المكثفة والنضارة بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796652466/mile-cosmo/products/bobana-conditioner-coconut-oil-765/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1797777888/skincare/no_bg/bobana%20conditioner%20coconut%20oil/Screenshot%202026-12-20%20144116.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796652466/mile-cosmo/products/bobana-conditioner-coconut-oil-765/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796652467/mile-cosmo/products/bobana-conditioner-coconut-oil-765/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1797777888/skincare/no_bg/bobana%20conditioner%20coconut%20oil/Screenshot%202026-12-20%20144116.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -21916,10 +21627,9 @@
       ],
       "description": "Hayah Melatex Lightening Roll On Original is an effective body care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "حياة مزيل ومضاد للتعرق للعناية المكثفة والنضارة بتركيبة متطورة لـالعناية بالجسم، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796652471/mile-cosmo/products/hayah-melatex-lightening-roll-on-original-767/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1797777891/skincare/no_bg/hayah%20melatex%20%20lightening%20roll%20on%20original/Screenshot%202026-12-20%20143655.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796652471/mile-cosmo/products/hayah-melatex-lightening-roll-on-original-767/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796652473/mile-cosmo/products/hayah-melatex-lightening-roll-on-original-767/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1797777891/skincare/no_bg/hayah%20melatex%20%20lightening%20roll%20on%20original/Screenshot%202026-12-20%20143655.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -22016,10 +21726,9 @@
       ],
       "description": "Topi Gent Delicate Foaming Cleanser by Mile Cosmo is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "مايل كوزمو غسول للوجه للعناية المكثفة والنضارة بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796652479/mile-cosmo/products/topi-gent-delicate-foaming-cleanser-770/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1797777924/skincare/no_bg/topi%20gent%20delicate%20foaming%20cleanser/Delicate%20Topi-Gent%20Cleansing%20Foam%20Set.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796652479/mile-cosmo/products/topi-gent-delicate-foaming-cleanser-770/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796652481/mile-cosmo/products/topi-gent-delicate-foaming-cleanser-770/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1797777924/skincare/no_bg/topi%20gent%20delicate%20foaming%20cleanser/Delicate%20Topi-Gent%20Cleansing%20Foam%20Set.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -22114,10 +21823,9 @@
       ],
       "description": "Hepta Carbamide 10% Urea Cream is an effective skin care formula enriched with Natural Botanical Extracts, Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "هيبتا - كريم كارباميد 10% يوريا لترطيب البشرة بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796659908/mile-cosmo/products/hepta-carbamide-10-urea-cream-773/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1797777918/skincare/no_bg/hepta%20carbamide%2010pct%20urea%20cream/Screenshot%202026-12-20%20143039.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796659908/mile-cosmo/products/hepta-carbamide-10-urea-cream-773/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796659909/mile-cosmo/products/hepta-carbamide-10-urea-cream-773/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1797777918/skincare/no_bg/hepta%20carbamide%2010pct%20urea%20cream/Screenshot%202026-12-20%20143039.png"
       ],
       "imageStandardized": true,
       "inStock": true,
