@@ -3,6 +3,7 @@ import { useSearchParams } from "react-router-dom";
 import { ProductContext } from "../viewmodels/ProductContext";
 import { CartContext } from "../viewmodels/CartContext";
 import { WishlistContext } from "../viewmodels/WishlistContext";
+import { matchesBilingualSearch } from "../utils/bilingualSearch";
 import {
   Sparkles,
   ArrowUpDown,
@@ -129,11 +130,7 @@ const ProductList = () => {
 
   /* ── Filtering ─────────────────────────────────────── */
   const filtered = products.filter((p) => {
-    const matchSearch =
-      p.name.toLowerCase().includes(search.toLowerCase()) ||
-      p.description?.toLowerCase().includes(search.toLowerCase()) ||
-      (p.brand && p.brand.toLowerCase().includes(search.toLowerCase())) ||
-      (p.company && p.company.toLowerCase().includes(search.toLowerCase()));
+    const matchSearch = matchesBilingualSearch(p, search);
 
     const normalizedSelected = selectedCategory
       .toLowerCase()

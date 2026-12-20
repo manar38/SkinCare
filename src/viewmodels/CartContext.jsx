@@ -1,5 +1,8 @@
-import React, { createContext, useState, useEffect } from "react";
+import React, { createContext, useState, useEffect, useContext, useRef } from "react";
+import { doc, getDoc, setDoc, serverTimestamp } from "firebase/firestore";
+import { db } from "../config/firebase";
 import { CartModel } from "../models/CartModel";
+import { AuthContext } from "./AuthContext";
 
 export const CartContext = createContext();
 
@@ -43,16 +46,71 @@ export const AVAILABLE_COUPONS = [
 ];
 
 export const CartProvider = ({ children }) => {
+  const { currentUser } = useContext(AuthContext) || {};
   const [cart, setCart] = useState([]);
   const [appliedCoupon, setAppliedCoupon] = useState(null);
+  const isHydratingRef = useRef(false);
 
   useEffect(() => {
     setCart(CartModel.getCart());
   }, []);
 
+  // Load & merge cart from Firestore when user logs in
+  useEffect(() => {
+    const uid = currentUser?.uid;
+    if (!uid) return;
+    let cancelled = false;
+
+    const syncFromCloud = async () => {
+      try {
+        isHydratingRef.current = true;
+        const userRef = doc(db, "users", uid);
+        const snap = await getDoc(userRef);
+        if (cancelled) return;
+
+        const localCart = CartModel.getCart();
+        const remoteCart = snap.exists() && Array.isArray(snap.data().cart) ? snap.data().cart : [];
+
+        // Merge local + remote by product.id + variant
+        const merged = [...remoteCart];
+        for (const localItem of localCart) {
+          const idx = merged.findIndex(
+            (r) =>
+              r.product?.id === localItem.product?.id &&
+              (r.variant || null) === (localItem.variant || null)
+          );
+          if (idx >= 0) {
+            merged[idx] = { ...merged[idx], quantity: Math.max(merged[idx].quantity, localItem.quantity) };
+          } else {
+            merged.push(localItem);
+          }
+        }
+
+        setCart(merged);
+        CartModel.saveCart(merged);
+        await setDoc(userRef, { cart: merged, updatedAt: serverTimestamp() }, { merge: true });
+      } catch (err) {
+        console.warn("Cart Firestore sync failed:", err);
+      } finally {
+        isHydratingRef.current = false;
+      }
+    };
+
+    syncFromCloud();
+    return () => {
+      cancelled = true;
+    };
+  }, [currentUser?.uid]);
+
   useEffect(() => {
     CartModel.saveCart(cart);
-  }, [cart]);
+    const uid = currentUser?.uid;
+    if (uid && !isHydratingRef.current) {
+      setDoc(doc(db, "users", uid), { cart, updatedAt: serverTimestamp() }, { merge: true }).catch((err) =>
+        console.warn("Failed to save cart to Firestore:", err)
+      );
+    }
+  }, [cart, currentUser?.uid]);
 
   const addToCart = (product, quantity = 1, variant = null) => {
     setCart((prevCart) => {

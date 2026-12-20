@@ -119,6 +119,10 @@ const Checkout = () => {
 
     // Snapshot order details before clearing cart
     setOrderSummarySnapshot({
+      orderId: newOrder.id,
+      customerName: newOrder.customerName,
+      phone: newOrder.phone,
+      items: newOrder.items,
       itemCount: cart.reduce((c, i) => c + i.quantity, 0),
       subtotal: cartTotal,
       discount: discountAmount,
@@ -166,6 +170,24 @@ const Checkout = () => {
         <h1 style={{ marginBottom: "0.75rem", fontSize: "2.1rem" }}>
           تم تأكيد طلبك بنجاح!
         </h1>
+        {orderSummarySnapshot?.orderId && (
+          <div
+            style={{
+              display: "inline-block",
+              backgroundColor: "var(--beige-100)",
+              border: "1px solid var(--border-light)",
+              padding: "0.5rem 1.25rem",
+              borderRadius: "999px",
+              fontWeight: 700,
+              fontSize: "1.05rem",
+              color: "var(--burgundy-800)",
+              marginBottom: "1rem",
+              direction: "ltr",
+            }}
+          >
+            رقم الطلب: {orderSummarySnapshot.orderId}
+          </div>
+        )}
         <p
           style={{
             color: "var(--text-body)",
@@ -180,6 +202,33 @@ const Checkout = () => {
           <br />
           استلمنا طلبك وهنتواصل معاكي قريب لتأكيد موعد التوصيل.
         </p>
+
+        {orderSummarySnapshot && (
+          <div style={{ marginBottom: "1.5rem" }}>
+            <a
+              href={`https://wa.me/?text=${encodeURIComponent(
+                `مرحباً، أود تأكيد طلبي رقم ${orderSummarySnapshot.orderId}\nالاسم: ${orderSummarySnapshot.customerName}\nالهاتف: ${orderSummarySnapshot.phone}\nالإجمالي: ${orderSummarySnapshot.total} ج.م`
+              )}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-primary"
+              style={{
+                backgroundColor: "#25D366",
+                borderColor: "#25D366",
+                color: "#fff",
+                display: "inline-flex",
+                alignItems: "center",
+                gap: "0.5rem",
+                padding: "0.85rem 1.75rem",
+                borderRadius: "var(--radius-md)",
+                fontWeight: 700,
+                textDecoration: "none",
+              }}
+            >
+              إرسال تأكيد الطلب عبر واتساب
+            </a>
+          </div>
+        )}
 
         {orderSummarySnapshot && (
           <div

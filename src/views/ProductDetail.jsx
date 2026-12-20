@@ -1,5 +1,7 @@
 import React, { useContext, useState, useEffect } from "react";
 import { useParams, useNavigate } from "react-router-dom";
+import { collection, addDoc, getDocs, query, orderBy, serverTimestamp } from "firebase/firestore";
+import { db } from "../config/firebase";
 import { ProductContext } from "../viewmodels/ProductContext";
 import { CartContext } from "../viewmodels/CartContext";
 import { WishlistContext } from "../viewmodels/WishlistContext";
@@ -294,8 +296,38 @@ const ProductDetail = () => {
       } else {
         setSelectedVariant(null);
       }
-      // Pick product-specific reviews (men / kids-baby-diaper / varied names)
-      setProductReviews(getReviewsForProduct(found));
+      // Pick product-specific reviews (men / kids-baby-diaper / varied names) + real Firestore reviews
+      const defaultReviews = getReviewsForProduct(found);
+      setProductReviews(defaultReviews);
+
+      const loadFirestoreReviews = async () => {
+        try {
+          const q = query(
+            collection(db, "products", String(found.id), "reviews"),
+            orderBy("createdAt", "desc")
+          );
+          const snap = await getDocs(q);
+          if (!snap.empty) {
+            const realReviews = snap.docs.map((d) => {
+              const data = d.data();
+              return {
+                id: d.id,
+                author: data.author || "عميل",
+                rating: Number(data.rating) || 5,
+                date: data.dateLabel || "تقييم حقيقي",
+                text: data.text || "",
+                verified: true,
+                helpful: data.helpful || 1,
+                isReal: true,
+              };
+            });
+            setProductReviews([...realReviews, ...defaultReviews]);
+          }
+        } catch (err) {
+          console.warn("Could not load Firestore reviews:", err);
+        }
+      };
+      loadFirestoreReviews();
     }
   }, [id, getProductById]);
 
@@ -323,7 +355,7 @@ const ProductDetail = () => {
     setTimeout(() => setAdded(false), 2000);
   };
 
-  const handleAddReview = (e) => {
+  const handleAddReview = async (e) => {
     e.preventDefault();
     if (!newReviewAuthor.trim() || !newReviewText.trim()) return;
 
@@ -334,6 +366,7 @@ const ProductDetail = () => {
       text: newReviewText.trim(),
       verified: true,
       helpful: 1,
+      isReal: true,
     };
 
     setProductReviews([newRev, ...productReviews]);
@@ -343,6 +376,20 @@ const ProductDetail = () => {
     setShowReviewForm(false);
     setReviewSubmitted(true);
     setTimeout(() => setReviewSubmitted(false), 4000);
+
+    try {
+      await addDoc(collection(db, "products", String(product.id), "reviews"), {
+        author: newRev.author,
+        rating: newRev.rating,
+        text: newRev.text,
+        dateLabel: new Date().toLocaleDateString("ar-EG"),
+        helpful: 1,
+        verified: true,
+        createdAt: serverTimestamp(),
+      });
+    } catch (err) {
+      console.warn("Failed to save review to Firestore:", err);
+    }
   };
 
   const avgRating =
