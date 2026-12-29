@@ -55,8 +55,9 @@ const SEO = ({
     setMeta("og:type", type, true);
     setMeta("og:url", currentUrl, true);
     setMeta("og:image", fullImage, true);
+    setMeta("og:image:alt", fullTitle, true);
     setMeta("og:site_name", SITE_NAME, true);
-    setMeta("og:locale", "en_US", true);
+    setMeta("og:locale", "ar_EG", true);
 
     // Twitter
     setMeta("twitter:card", "summary_large_image");

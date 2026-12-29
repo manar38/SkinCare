@@ -1,27 +1,152 @@
 rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// Collection: products
+// Document ID: mc-prod-XXXX (string)
+// Fields: public catalog product fields (read: public, write: admin only)
+//
+// Subcollection: products/{productId}/reviews/{reviewId}
+// Fields:
+//   - author: string (required, 1..80 chars)
+//   - rating: number (required, 1..5)
+//   - text: string (required, 1..1000 chars)
+//   - dateLabel: string (optional, max 40 chars)
+//   - helpful: number (optional, >= 0)
+//   - verified: bool (optional)
+//   - createdAt: timestamp (required)
+//
+// Collection: categories
+// Document ID: category slug/id
+// Fields: public category metadata (read: public, write: admin only)
+//
+// Collection: users/{userId}
+// Document ID: Firebase Auth UID
+// Fields:
+//   - cart: list (optional, max 100 items)
+//   - wishlist: list (optional, max 200 items)
+//   - updatedAt: timestamp (optional)
+//
+// Collection: orders/{orderId}
+// Document ID: auto-generated
+// Fields:
+//   - id: string (required, ORD-XXXXXX)
+//   - customerName: string (required, 1..120 chars)
+//   - phone: string (required, Egyptian mobile regex 01[0125]XXXXXXXX)
+//   - address: string (required, 1..300 chars)
+//   - city: string (optional, max 80 chars)
+//   - governorate: string (optional, max 80 chars)
+//   - notes: string (optional, max 300 chars)
+//   - items: list (required, 1..100 items)
+//   - subtotal: number (required, >= 0)
+//   - discount: number (required, >= 0)
+//   - total: number (required, >= 0)
+//   - coupon: string or null (optional)
+//   - status: string (required, must be 'جديد' on create)
+//   - createdAt: string (required)
+//
+// ===============================================================
+
 service cloud.firestore {
   match /databases/{database}/documents {
-    // Products collection: public read, authenticated write
-    match /products/{productId} {
-      allow read: if true;
-      allow write: if request.auth != null;
-    }
-    
-    // Categories collection
-    match /categories/{categoryId} {
-      allow read: if true;
-      allow write: if request.auth != null;
-    }
-    
-    // Users collection
-    match /users/{userId} {
-      allow read: if request.auth != null;
-      allow write: if request.auth != null && request.auth.uid == userId;
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+    function isAuthenticated() {
+      return request.auth != null;
     }
 
-    // Orders collection
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // Full admin (custom claim role == 'admin'): everything, incl. orders & future profit dashboard
+    function isAdmin() {
+      return isAuthenticated() && request.auth.token.role == 'admin';
+    }
+
+    // Staff = admin or sub_admin: can manage the product catalog (prices, images, etc.)
+    function isStaff() {
+      return isAuthenticated() && request.auth.token.role in ['admin', 'sub_admin'];
+    }
+
+    function isValidReview(data) {
+      return data.keys().hasAll(['author', 'rating', 'text', 'createdAt']) &&
+        data.author is string && data.author.size() >= 1 && data.author.size() <= 80 &&
+        data.rating is number && data.rating >= 1 && data.rating <= 5 &&
+        data.text is string && data.text.size() >= 1 && data.text.size() <= 1000 &&
+        (!('dateLabel' in data) || (data.dateLabel is string && data.dateLabel.size() <= 40)) &&
+        (!('helpful' in data) || (data.helpful is number && data.helpful >= 0)) &&
+        (!('verified' in data) || data.verified is bool) &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidUserDoc(data) {
+      return (!('cart' in data) || (data.cart is list && data.cart.size() <= 100)) &&
+        (!('wishlist' in data) || (data.wishlist is list && data.wishlist.size() <= 200)) &&
+        (!('updatedAt' in data) || data.updatedAt is timestamp);
+    }
+
+    function isValidOrder(data) {
+      return data.keys().hasAll(['id', 'customerName', 'phone', 'address', 'items', 'subtotal', 'discount', 'total', 'status', 'createdAt']) &&
+        data.id is string && data.id.matches('^ORD-[0-9]{4,10}$') &&
+        data.customerName is string && data.customerName.size() >= 1 && data.customerName.size() <= 120 &&
+        data.phone is string && data.phone.matches('^01[0125][0-9]{8}$') &&
+        data.address is string && data.address.size() >= 1 && data.address.size() <= 300 &&
+        (!('city' in data) || (data.city is string && data.city.size() <= 80)) &&
+        (!('governorate' in data) || (data.governorate is string && data.governorate.size() <= 80)) &&
+        (!('notes' in data) || (data.notes is string && data.notes.size() <= 300)) &&
+        data.items is list && data.items.size() >= 1 && data.items.size() <= 100 &&
+        data.subtotal is number && data.subtotal >= 0 &&
+        data.discount is number && data.discount >= 0 &&
+        data.total is number && data.total >= 0 &&
+        (!('coupon' in data) || data.coupon == null || (data.coupon is string && data.coupon.size() <= 40)) &&
+        data.status == 'جديد' &&
+        data.createdAt is string && data.createdAt.size() <= 40;
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    // Products catalog: public read, staff (admin + sub_admin) write
+    match /products/{productId} {
+      allow read: if true;
+      allow write: if isStaff();
+
+      // Product reviews: public read, validated create, staff moderation
+      match /reviews/{reviewId} {
+        allow read: if true;
+        allow create: if isValidReview(request.resource.data);
+        allow update, delete: if isStaff();
+      }
+    }
+
+    // Categories: public read, staff write
+    match /categories/{categoryId} {
+      allow read: if true;
+      allow write: if isStaff();
+    }
+
+    // User data (synced cart & wishlist): owner or admin only
+    match /users/{userId} {
+      allow read: if isOwner(userId) || isAdmin();
+      allow create, update: if isOwner(userId) && isValidUserDoc(request.resource.data);
+      allow delete: if isOwner(userId) || isAdmin();
+    }
+
+    // Orders: validated create (guest or logged-in), admin read/update/delete only
     match /orders/{orderId} {
-      allow read, write: if request.auth != null;
+      allow create: if isValidOrder(request.resource.data);
+      allow read, update, delete: if isAdmin();
+    }
+
+    // Default deny for everything else
+    match /{document=**} {
+      allow read, write: if false;
     }
   }
 }

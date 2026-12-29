@@ -53,19 +53,72 @@ const BILINGUAL_SYNONYMS = [
   ["twist", "تويست"],
   ["hair code", "هير كود"],
   ["zero frizz", "زيرو فريز"],
+  ["aloekita", "الوكيتا", "الو كيتا"],
+  ["aloeeva", "الو ايفا", "الوايفا"],
+  ["capixy", "كابكسي", "كبكسي", "كابيكسي"],
+  ["anona", "انونا"],
+  ["argento", "ارجينتو"],
+  ["hepta", "هيبتا"],
+  ["hayah", "هايا", "حياة"],
+  ["topi", "توبي"],
+  ["granya", "جرانيا"],
+  ["seropipe", "سيروبايب"],
+  ["vacation", "فاكيشن"],
+  ["disaar", "ديسار"],
+  ["africana", "افريكانا"],
+  ["raw african", "رو افريكان"],
+  ["bless", "بليس"],
+  ["bobai", "بوباي"],
+  ["bonabella", "بونابيلا"],
+  ["bio soft", "بايو سوفت", "بيو سوفت"],
+  ["care and more", "كير اند مور"],
+  ["coco", "كوكو"],
+  ["dabur", "vatika", "دابر", "فاتيكا"],
+  ["daky", "داكي"],
+  ["derma ten", "ديرما تن"],
+  ["dermatique", "ديرماتيك"],
+  ["glysolid", "جليسوليد"],
+  ["go nuts", "جو ناتس"],
+  ["hairoots", "هيروتس"],
+  ["hydrensa", "هيدرينسا"],
+  ["kenta", "كينتا"],
+  ["kolagra", "كولاجرا"],
+  ["loreal", "l'oreal", "لوريال"],
+  ["labello", "لابيلو"],
+  ["leaves", "ليفز"],
+  ["luna", "لونا"],
+  ["malinda", "ماليندا"],
+  ["mancera", "مانسيرا"],
+  ["melatime", "ميلاتايم"],
+  ["nano treat", "نانو تريت"],
+  ["nawah", "نواه"],
+  ["ogx", "او جي اكس"],
+  ["old spice", "اولد سبايس"],
+  ["one bond", "ون بوند"],
+  ["o-pedal", "اوبيدال", "او بيدال"],
+  ["parkville", "باركفيل"],
+  ["penduline", "بندولين"],
+  ["pharma image", "فارما ايمدج"],
+  ["root to end", "روت تو اند"],
+  ["skinside", "سكين سايد"],
+  ["axe", "اكس"],
+  ["el oud el malaki", "العود الملكي"],
 
   // Product types & skincare terms
-  ["moisturizer", "moisturiser", "moisturizing", "hydrating", "مرطب", "ترطيب"],
+  ["moisturizer", "moisturiser", "moisturizing", "hydrating", "emollient", "مرطب", "مرطبات", "ترطيب"],
   ["cleanser", "wash", "facial wash", "foam", "غسول"],
   ["shampoo", "شامبو"],
-  ["conditioner", "بلسم"],
-  ["serum", "سيروم"],
+  ["conditioner", "بلسم", "كوندشنر", "كونديشنر"],
+  ["serum", "سيروم", "سيرم"],
   ["cream", "كريم"],
   ["lotion", "لوشن"],
   ["sunscreen", "sunblock", "spf", "صن بلوك", "واقي شمس", "شمس"],
   ["deodorant", "roll-on", "roll on", "مزيل عرق", "ديودرنت", "رول اون"],
   ["toner", "تونر"],
-  ["mask", "ماسك"],
+  ["hair mask", "deep treatment mask", "mask", "هير ماسك", "حمام كريم", "ماسك شعر", "ماسك"],
+  ["diaper rash", "nappy cream", "diaper", "nappy", "كريم حفاض", "كريم حفاضات", "حفاض", "حفاضات"],
+  ["hair oil", "زيت شعر", "زيت للشعر"],
+  ["anti-aging", "anti-ageing", "anti aging", "anti ageing", "anti-wrinkle", "wrinkle", "wrinkles", "rejuvenating", "تجاعيد", "للتجاعيد", "خطوط تعبيرية", "الخطوط التعبيرية", "علامات التقدم", "شيخوخة"],
   ["scrub", "exfoliator", "peeling", "سكراب", "مقشر", "تقشير"],
   ["whitening", "brightening", "lightening", "تفتيح", "مبيض"],
   ["hair", "شعر", "للشعر"],
@@ -107,6 +160,32 @@ function getExpandedTerms(token) {
   return Array.from(results);
 }
 
+function levenshtein(a, b) {
+  const m = a.length;
+  const n = b.length;
+  if (Math.abs(m - n) > 2) return 3;
+  const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
+  for (let i = 0; i <= m; i++) dp[i][0] = i;
+  for (let j = 0; j <= n; j++) dp[0][j] = j;
+  for (let i = 1; i <= m; i++) {
+    for (let j = 1; j <= n; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      dp[i][j] = Math.min(
+        dp[i - 1][j] + 1,
+        dp[i][j - 1] + 1,
+        dp[i - 1][j - 1] + cost
+      );
+    }
+  }
+  return dp[m][n];
+}
+
+function fuzzyIncludes(words, target) {
+  if (target.length < 4) return false;
+  const maxDist = target.length >= 7 ? 2 : 1;
+  return words.some((w) => w.length >= 4 && levenshtein(w, target) <= maxDist);
+}
+
 export function matchesBilingualSearch(product, rawQuery) {
   const normQuery = normalizeText(rawQuery);
   if (!normQuery) return true;
@@ -133,10 +212,14 @@ export function matchesBilingualSearch(product, rawQuery) {
   // Direct full-phrase match
   if (searchableText.includes(normQuery)) return true;
 
-  // Token-by-token bilingual match (every token must match at least one synonym)
+  const searchableWords = searchableText.split(/\s+/).filter(Boolean);
+
+  // Token-by-token bilingual + fuzzy match
   const tokens = normQuery.split(/\s+/).filter(Boolean);
   return tokens.every((token) => {
     const variants = getExpandedTerms(token);
-    return variants.some((v) => searchableText.includes(v));
+    return variants.some(
+      (v) => searchableText.includes(v) || fuzzyIncludes(searchableWords, v)
+    );
   });
 }

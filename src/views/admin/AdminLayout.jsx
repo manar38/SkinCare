@@ -16,13 +16,34 @@ import {
 } from "lucide-react";
 import { ProductModel } from "../../models/ProductModel";
 import SEO from "../components/SEO";
+import { onAuthStateChanged, signInWithEmailAndPassword, signOut } from "firebase/auth";
+import { auth } from "../../config/firebase";
 
 const AdminLayout = () => {
   const location = useLocation();
 
-  const [isLoggedIn, setIsLoggedIn] = React.useState(
-    sessionStorage.getItem("adminLoggedIn") === "true"
-  );
+  const [role, setRole] = React.useState(null); // 'admin' | 'sub_admin' | null
+  const [authChecking, setAuthChecking] = React.useState(true);
+  const [loginLoading, setLoginLoading] = React.useState(false);
+
+  React.useEffect(() => {
+    const unsub = onAuthStateChanged(auth, async (user) => {
+      if (!user) {
+        setRole(null);
+        setAuthChecking(false);
+        return;
+      }
+      try {
+        const tokenResult = await user.getIdTokenResult();
+        const r = tokenResult.claims.role;
+        setRole(r === "admin" || r === "sub_admin" ? r : null);
+      } catch {
+        setRole(null);
+      }
+      setAuthChecking(false);
+    });
+    return () => unsub();
+  }, []);
   const [email, setEmail] = React.useState("");
   const [password, setPassword] = React.useState("");
   const [showAdminPassword, setShowAdminPassword] = React.useState(false);
@@ -84,24 +105,44 @@ const AdminLayout = () => {
     }
   };
 
-  const handleLogin = (e) => {
+  const handleLogin = async (e) => {
     e.preventDefault();
-    if (
-      email === "admin@milecosmetics.com" &&
-      password === "admin123"
-    ) {
-      sessionStorage.setItem("adminLoggedIn", "true");
-      setIsLoggedIn(true);
-      setError("");
-    } else {
+    setError("");
+    setLoginLoading(true);
+    try {
+      const cred = await signInWithEmailAndPassword(auth, email.trim().toLowerCase(), password);
+      const tokenResult = await cred.user.getIdTokenResult(true);
+      const userRole = tokenResult.claims.role;
+      if (userRole !== "admin" && userRole !== "sub_admin") {
+        await signOut(auth);
+        setError("هذا الحساب ليس لديه صلاحية دخول لوحة التحكم");
+        return;
+      }
+      setRole(userRole);
+      setPassword("");
+    } catch (err) {
       setError("البريد الإلكتروني أو كلمة المرور غير صحيحة");
+    } finally {
+      setLoginLoading(false);
     }
   };
 
-  const handleLogout = () => {
-    sessionStorage.removeItem("adminLoggedIn");
-    setIsLoggedIn(false);
+  const handleLogout = async () => {
+    await signOut(auth);
+    setRole(null);
   };
+
+  if (authChecking) {
+    return (
+      <div className="container" style={{ padding: "6rem 1.5rem", textAlign: "center" }}>
+        <SEO title="لوحة التحكم" noindex={true} />
+        <Loader2 size={28} style={{ animation: "spin 1s linear infinite" }} />
+      </div>
+    );
+  }
+
+  const isLoggedIn = role === "admin" || role === "sub_admin";
+  const isFullAdmin = role === "admin";
 
   // ========== Login Screen ==========
   if (!isLoggedIn) {
@@ -189,7 +230,7 @@ const AdminLayout = () => {
                 className="input-field"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="admin@milecosmetics.com"
+                placeholder="name@milecosmo.com"
                 required
               />
             </div>
@@ -245,9 +286,10 @@ const AdminLayout = () => {
             <button
               type="submit"
               className="btn btn-primary"
+              disabled={loginLoading}
               style={{ width: "100%", padding: "0.95rem", marginTop: "0.5rem" }}
             >
-              تسجيل الدخول
+              {loginLoading ? "جاري التحقق..." : "تسجيل الدخول"}
             </button>
           </form>
         </div>
@@ -278,6 +320,20 @@ const AdminLayout = () => {
               <LayoutDashboard size={20} color="var(--primary-dark)" />
               <h2 style={{ fontSize: "1.15rem", margin: 0 }}>لوحة التحكم</h2>
             </div>
+            <span
+              style={{
+                display: "inline-block",
+                marginTop: "0.5rem",
+                fontSize: "0.72rem",
+                fontWeight: 700,
+                padding: "0.15rem 0.6rem",
+                borderRadius: "999px",
+                backgroundColor: isFullAdmin ? "var(--burgundy-700)" : "var(--beige-200)",
+                color: isFullAdmin ? "#fff" : "var(--burgundy-900)",
+              }}
+            >
+              {isFullAdmin ? "Admin — صلاحيات كاملة" : "Sub Admin — تعديل المنتجات"}
+            </span>
           </div>
 
           {/* Navigation */}
@@ -328,6 +384,7 @@ const AdminLayout = () => {
               إضافة منتج
             </Link>
 
+            {isFullAdmin && (
             <Link
               to="/admin/orders"
               className="flex items-center justify-between"
@@ -375,8 +432,10 @@ const AdminLayout = () => {
                 }
               })()}
             </Link>
+            )}
 
-            {/* Database Tools */}
+            {/* Database Tools (Admin only) */}
+            {isFullAdmin && (
             <div
               style={{
                 marginTop: "1.5rem",
@@ -523,6 +582,7 @@ const AdminLayout = () => {
                 </p>
               )}
             </div>
+            )}
 
             {/* Logout */}
             <button
@@ -550,7 +610,17 @@ const AdminLayout = () => {
 
         {/* ========== Main Content ========== */}
         <main className="md:col-span-3">
-          <Outlet />
+          {!isFullAdmin && location.pathname.startsWith("/admin/orders") ? (
+            <div className="card" style={{ padding: "2rem", textAlign: "center" }}>
+              <Shield size={28} color="var(--primary-dark)" />
+              <h3 style={{ marginTop: "0.75rem" }}>غير مصرح</h3>
+              <p style={{ color: "var(--text-body)" }}>
+                هذه الصفحة متاحة للأدمن الرئيسي فقط.
+              </p>
+            </div>
+          ) : (
+            <Outlet context={{ role, isFullAdmin }} />
+          )}
         </main>
       </div>
     </div>

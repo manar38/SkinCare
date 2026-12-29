@@ -6,6 +6,9 @@ import { WishlistContext } from "../viewmodels/WishlistContext";
 import { useAuth } from "../viewmodels/AuthContext";
 import AuthModal from "./components/AuthModal";
 
+// One sign-in button: customers stay on the store; admin/sub_admin go to /admin.
+const SHOW_CUSTOMER_LOGIN = true;
+
 /**
  * Ordered strictly from left to right as requested:
  * HOME → ALL PRODUCTS → HAIR CARE → SKIN CARE → BODY CARE → KIDS → MAKE UP → KOREAN → BUNDLES → ABOUT US → CONTACT
@@ -27,7 +30,7 @@ const NAV_LINKS = [
 const Navbar = () => {
   const { cartItemCount } = useContext(CartContext);
   const { wishlistCount } = useContext(WishlistContext);
-  const { currentUser, logout } = useAuth();
+  const { currentUser, logout, isStaff } = useAuth();
   const location = useLocation();
   const navigate = useNavigate();
 
@@ -124,7 +127,8 @@ const Navbar = () => {
               <span className="action-label hide-on-mobile">Bag</span>
             </Link>
 
-            {/* Sign In / Account */}
+            {/* Sign In / Account — disabled: customers shop as guests */}
+            {SHOW_CUSTOMER_LOGIN && (
             <div style={{ position: "relative" }}>
               {currentUser ? (
                 <button
@@ -162,6 +166,7 @@ const Navbar = () => {
                     </p>
                   </div>
 
+                  {isStaff && (
                   <Link
                     to="/admin"
                     onClick={() => setUserDropdownOpen(false)}
@@ -170,6 +175,7 @@ const Navbar = () => {
                     <Shield size={16} />
                     <span>Admin Portal</span>
                   </Link>
+                  )}
 
                   <button
                     onClick={() => {
@@ -185,6 +191,7 @@ const Navbar = () => {
                 </div>
               )}
             </div>
+            )}
 
             {/* Wishlist */}
             <Link to="/wishlist" className="nav-action-btn" title="Wishlist">
@@ -340,6 +347,7 @@ const Navbar = () => {
                 </Link>
               </li>
 
+              {SHOW_CUSTOMER_LOGIN && (
               <li
                 style={{
                   borderTop: "1px solid var(--border-light)",
@@ -352,6 +360,7 @@ const Navbar = () => {
                     <span style={{ fontSize: "0.85rem", color: "var(--text-muted)" }}>
                       Signed in as <strong>{currentUser.displayName || currentUser.email}</strong>
                     </span>
+                    {isStaff && (
                     <Link
                       to="/admin"
                       onClick={() => setMobileMenuOpen(false)}
@@ -359,6 +368,7 @@ const Navbar = () => {
                     >
                       Admin Portal
                     </Link>
+                    )}
                     <button
                       onClick={() => {
                         logout();
@@ -393,13 +403,16 @@ const Navbar = () => {
                   </button>
                 )}
               </li>
+              )}
             </ul>
           </div>
         </div>
       )}
 
-      {/* Global Auth Modal */}
-      <AuthModal isOpen={authModalOpen} onClose={() => setAuthModalOpen(false)} />
+      {/* Customer auth modal disabled (guest checkout only) */}
+      {SHOW_CUSTOMER_LOGIN && (
+        <AuthModal isOpen={authModalOpen} onClose={() => setAuthModalOpen(false)} />
+      )}
     </header>
   );
 };

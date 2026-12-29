@@ -20,33 +20,25 @@ export const useAuth = () => {
 };
 
 export const AuthProvider = ({ children }) => {
-  const [currentUser, setCurrentUser] = useState(() => {
-    try {
-      const saved = localStorage.getItem("mockUser");
-      return saved ? JSON.parse(saved) : null;
-    } catch {
-      return null;
-    }
-  });
+  const [currentUser, setCurrentUser] = useState(null);
+  const [userRole, setUserRole] = useState(null); // 'admin' | 'sub_admin' | 'customer' | null
   const [loading, setLoading] = useState(true);
   const [authError, setAuthError] = useState(null);
 
   useEffect(() => {
-    const unsubscribe = onAuthStateChanged(auth, (user) => {
+    const unsubscribe = onAuthStateChanged(auth, async (user) => {
       if (user) {
         setCurrentUser(user);
-        localStorage.removeItem("mockUser");
-      } else {
-        const saved = localStorage.getItem("mockUser");
-        if (saved) {
-          try {
-            setCurrentUser(JSON.parse(saved));
-          } catch {
-            setCurrentUser(null);
-          }
-        } else {
-          setCurrentUser(null);
+        try {
+          const tokenResult = await user.getIdTokenResult();
+          const r = tokenResult.claims.role;
+          setUserRole(r === "admin" || r === "sub_admin" ? r : "customer");
+        } catch {
+          setUserRole("customer");
         }
+      } else {
+        setCurrentUser(null);
+        setUserRole(null);
       }
       setLoading(false);
     });
@@ -58,41 +50,13 @@ export const AuthProvider = ({ children }) => {
   const loginWithEmail = async (email, password) => {
     setAuthError(null);
     const cleanEmail = email.trim().toLowerCase();
-
-    // Check built-in admin credentials support
-    if (
-      (cleanEmail === "admin@milecosmetics.com" || cleanEmail === "admin@milecosmo.com") &&
-      password === "admin123"
-    ) {
-      try {
-        const userCredential = await signInWithEmailAndPassword(auth, email, password);
-        return userCredential.user;
-      } catch {
-        // If account doesn't exist in Firebase yet, try creating it so it exists in Firebase Auth
-        try {
-          const userCredential = await createUserWithEmailAndPassword(auth, email, password);
-          await updateProfile(userCredential.user, { displayName: "Admin" });
-          return userCredential.user;
-        } catch {
-          // Fallback to active admin session
-          const adminUser = {
-            uid: "admin-master-uid",
-            email: cleanEmail,
-            displayName: "Store Admin",
-            emailVerified: true,
-          };
-          localStorage.setItem("adminAuth", "true");
-          sessionStorage.setItem("adminLoggedIn", "true");
-          localStorage.setItem("mockUser", JSON.stringify(adminUser));
-          setCurrentUser(adminUser);
-          return adminUser;
-        }
-      }
-    }
-
     try {
-      const userCredential = await signInWithEmailAndPassword(auth, email, password);
-      return userCredential.user;
+      const userCredential = await signInWithEmailAndPassword(auth, cleanEmail, password);
+      const tokenResult = await userCredential.user.getIdTokenResult(true);
+      const r = tokenResult.claims.role;
+      const resolvedRole = r === "admin" || r === "sub_admin" ? r : "customer";
+      setUserRole(resolvedRole);
+      return { user: userCredential.user, role: resolvedRole };
     } catch (err) {
       setAuthError(err.message);
       throw err;
@@ -141,13 +105,12 @@ export const AuthProvider = ({ children }) => {
     }
   };
 
-  const isAdmin = currentUser?.email === "admin@milecosmo.com" || 
-                  currentUser?.email === "admin@milecosmetics.com" ||
-                  currentUser?.email === "manaratia75@gmail.com" ||
-                  localStorage.getItem("adminAuth") === "true";
+  const isAdmin = userRole === "admin";
+  const isStaff = userRole === "admin" || userRole === "sub_admin";
 
   const value = {
     currentUser,
+    userRole,
     loading,
     authError,
     loginWithEmail,
@@ -155,6 +118,7 @@ export const AuthProvider = ({ children }) => {
     loginWithGoogle,
     logout,
     isAdmin,
+    isStaff,
   };
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;

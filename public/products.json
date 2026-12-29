@@ -238,10 +238,10 @@
       ],
       "description": "Alejon Eye Contour Serum is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "أليجون - Eye Contour Serum بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796731642/skincare/no_bg/Alejon%20Eye%20Contour%20Serum/Alejon_EYECONTOUR_1.png",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033858/skincare/no_bg/Alejon%20Eye%20Contour%20Serum/Screenshot%202026-12-23%20135601.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796731642/skincare/no_bg/Alejon%20Eye%20Contour%20Serum/Alejon_EYECONTOUR_1.png",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796731644/skincare/no_bg/Alejon%20Eye%20Contour%20Serum/Screenshot%202026-12-08%20133439.png"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033858/skincare/no_bg/Alejon%20Eye%20Contour%20Serum/Screenshot%202026-12-23%20135601.png",
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033859/skincare/no_bg/Alejon%20Eye%20Contour%20Serum/Screenshot%202026-12-23%20135638.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -344,36 +344,6 @@
       "imageStandardized": true,
       "inStock": true,
       "slug": "aloekita-rich-shar-15",
-      "createdAt": "2026-11-29T14:24:18.361Z"
-    },
-    {
-      "id": "mc-prod-0016",
-      "name": "Macro Aloe Vera Gel",
-      "nameAr": "ماكرو - Aloe Vera Gel",
-      "brand": "Macro",
-      "brandAr": "ماكرو",
-      "company": "Macro Group",
-      "category": "Skin Care",
-      "categoryAr": "العناية بالبشرة",
-      "subcategory": "Moisturizer",
-      "subcategoryAr": "كريم مرطب",
-      "price": 245,
-      "originalPrice": 282,
-      "discount": 15,
-      "rating": 4.9,
-      "reviewsCount": 25,
-      "keyIngredients": [
-        "Aloe Vera Extract"
-      ],
-      "description": "Macro Aloe Vera Gel is an effective skin care formula enriched with Aloe Vera Extract. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
-      "descriptionAr": "ماكرو - Aloe Vera Gel بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Aloe Vera Extract. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958840/mile-cosmo/products/aloevera-gel-16/angle_1.webp",
-      "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958840/mile-cosmo/products/aloevera-gel-16/angle_1.webp"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "aloevera-gel-16",
       "createdAt": "2026-11-29T14:24:18.361Z"
     },
     {
@@ -529,10 +499,9 @@
       ],
       "description": "Dear Hydroban Anti-Aging Retinol Serum is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "دير - Hydroban Anti-Aging Retinol Serum بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958843/mile-cosmo/products/anti-aging-21/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033861/skincare/no_bg/Dear%20Hydroban%20Anti-Aging%20Retinol%20Serum/Screenshot%202026-12-23%20141632.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958843/mile-cosmo/products/anti-aging-21/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958843/mile-cosmo/products/anti-aging-21/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033861/skincare/no_bg/Dear%20Hydroban%20Anti-Aging%20Retinol%20Serum/Screenshot%202026-12-23%20141632.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -560,12 +529,9 @@
       ],
       "description": "Eva Skin Clinic Anti-Ageing 15% Vitamin C Face Serum is an effective skin care formula enriched with Vitamin C. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "إيفا سكين كلينيك - Anti-Ageing 15% Vitamin C Face Serum بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Vitamin C. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958843/mile-cosmo/products/anti-ageing-15-vitaminc-22/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033865/skincare/no_bg/Eva%20Skin%20Clinic%20Anti-Ageing%2015pct%20Vitamin%20C%20Face%20Serum/Screenshot%202026-12-23%20142257.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958843/mile-cosmo/products/anti-ageing-15-vitaminc-22/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958843/mile-cosmo/products/anti-ageing-15-vitaminc-22/angle_2.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958844/mile-cosmo/products/anti-ageing-15-vitaminc-22/angle_3.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958847/mile-cosmo/products/anti-ageing-15-vitaminc-22/angle_4.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033865/skincare/no_bg/Eva%20Skin%20Clinic%20Anti-Ageing%2015pct%20Vitamin%20C%20Face%20Serum/Screenshot%202026-12-23%20142257.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -657,10 +623,9 @@
       ],
       "description": "Eva Skin Clinic Anti-Ageing Gold Collagen Facial Serum is an effective skin care formula enriched with Marine Collagen. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "إيفا سكين كلينيك - Anti-Ageing Gold Collagen Facial Serum بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Marine Collagen. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958846/mile-cosmo/products/eva-skin-clinic-anti-ageing-gold-collagen-27/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033867/skincare/no_bg/Eva%20Skin%20Clinic%20Anti-Ageing%20Gold%20Collagen%20Facial%20Serum/Screenshot%202026-12-23%20142528.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958846/mile-cosmo/products/eva-skin-clinic-anti-ageing-gold-collagen-27/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958846/mile-cosmo/products/eva-skin-clinic-anti-ageing-gold-collagen-27/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033867/skincare/no_bg/Eva%20Skin%20Clinic%20Anti-Ageing%20Gold%20Collagen%20Facial%20Serum/Screenshot%202026-12-23%20142528.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -720,10 +685,9 @@
       ],
       "description": "Raw African Argan Oil Conditioner is an effective hair care formula enriched with Pure Argan Oil. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "رو أفريكان - Argan Oil Conditioner بتركيبة متطورة لـالعناية بالشعر، غنية بـ Pure Argan Oil. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796295052/mile-cosmo/products/argan-oil-conditioner-31/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033875/skincare/no_bg/Raw%20African%20Argan%20Oil%20Conditioner/Screenshot%202026-12-23%20144110.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796295052/mile-cosmo/products/argan-oil-conditioner-31/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796295054/mile-cosmo/products/argan-oil-conditioner-31/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033875/skincare/no_bg/Raw%20African%20Argan%20Oil%20Conditioner/Screenshot%202026-12-23%20144110.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -997,8 +961,7 @@
       "descriptionAr": "هير كود - Beard Oil بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
       "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958866/mile-cosmo/products/beard-oil-39/angle_1.webp",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958866/mile-cosmo/products/beard-oil-39/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958862/mile-cosmo/products/beard-oil-39/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958866/mile-cosmo/products/beard-oil-39/angle_1.webp"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -1148,49 +1111,6 @@
       "imageStandardized": true,
       "inStock": true,
       "slug": "beesline-e-pacificislands-44",
-      "createdAt": "2026-11-29T14:24:18.361Z",
-      "variantLabel": "اختر الرائحة / النوع",
-      "variants": [
-        "Fragrance Free",
-        "Instant White",
-        "Pacific Islands",
-        "Jouri Rose",
-        "Cool Breeze"
-      ]
-    },
-    {
-      "id": "mc-prod-0045",
-      "name": "Beesline Skin Whitening Deodorant Spray",
-      "nameAr": "بيزلاين - Skin Whitening Deodorant Spray",
-      "brand": "Beesline",
-      "brandAr": "بيزلاين",
-      "company": "Beesline",
-      "category": "Skin Care",
-      "categoryAr": "العناية بالبشرة",
-      "subcategory": "Whitening Cream",
-      "subcategoryAr": "كريم تفتيح ونضارة",
-      "price": 278,
-      "originalPrice": 320,
-      "discount": 15,
-      "rating": 4.6,
-      "reviewsCount": 38,
-      "keyIngredients": [
-        "Natural Botanical Extracts",
-        "Pro-Vitamin B5 (Panthenol)",
-        "Vitamin E"
-      ],
-      "description": "Beesline Skin Whitening Deodorant Spray is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
-      "descriptionAr": "بيزلاين - Skin Whitening Deodorant Spray بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958863/mile-cosmo/products/beesline-e-skinwhitening-45/angle_1.webp",
-      "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958863/mile-cosmo/products/beesline-e-skinwhitening-45/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958864/mile-cosmo/products/beesline-e-skinwhitening-45/angle_2.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958874/mile-cosmo/products/beesline-e-skinwhitening-45/angle_3.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958864/mile-cosmo/products/beesline-e-skinwhitening-45/angle_4.webp"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "beesline-e-skinwhitening-45",
       "createdAt": "2026-11-29T14:24:18.361Z",
       "variantLabel": "اختر الرائحة / النوع",
       "variants": [
@@ -1458,9 +1378,9 @@
       ],
       "description": "Bobai Crystal Clear Gel Sunscreen SPF 50+ is an effective sun care formula enriched with Zinc Oxide, Titanium Dioxide. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "بوباي - Crystal Clear Gel Sunscreen SPF 50+ بتركيبة متطورة لـالحماية من الشمس، غنية بـ Zinc Oxide، Titanium Dioxide. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958871/mile-cosmo/products/bobai-sunscreer-59/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033860/skincare/no_bg/Bobai%20Crystal%20Clear%20Gel%20Sunscreen%20SPF%2050%2B/Screenshot%202026-12-23%20144736.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958871/mile-cosmo/products/bobai-sunscreer-59/angle_1.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033860/skincare/no_bg/Bobai%20Crystal%20Clear%20Gel%20Sunscreen%20SPF%2050%2B/Screenshot%202026-12-23%20144736.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -1490,9 +1410,9 @@
       ],
       "description": "Eva Body Lotion is an effective body care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "إيفا - Body Lotion بتركيبة متطورة لـالعناية بالجسم، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958873/mile-cosmo/products/body-lotion-61/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033862/skincare/no_bg/Eva%20Body%20Lotion/Screenshot%202026-12-23%20150028.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958873/mile-cosmo/products/body-lotion-61/angle_1.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033862/skincare/no_bg/Eva%20Body%20Lotion/Screenshot%202026-12-23%20150028.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -1522,10 +1442,9 @@
       ],
       "description": "Super Kids Body Lotion is an effective body care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "سوبر كيدز - Body Lotion بتركيبة متطورة لـالعناية بالجسم، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958872/mile-cosmo/products/body-lotion-formultedwith-62/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033877/skincare/no_bg/Super%20Kids%20Body%20Lotion/Screenshot%202026-12-23%20150903.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958872/mile-cosmo/products/body-lotion-formultedwith-62/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958876/mile-cosmo/products/body-lotion-formultedwith-62/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033877/skincare/no_bg/Super%20Kids%20Body%20Lotion/Screenshot%202026-12-23%20150903.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -1588,10 +1507,9 @@
       ],
       "description": "BonaBella Argan Oil Hair Cream is an effective hair care formula enriched with Pure Argan Oil. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "بونابيلا - Argan Oil Hair Cream بتركيبة متطورة لـالعناية بالشعر، غنية بـ Pure Argan Oil. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958874/mile-cosmo/products/bella-bonabella-argan-oil-64/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798476038/skincare/no_bg/BonaBella%20Argan%20Oil%20Hair%20Cream/Screenshot%202026-12-28%20181328.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958874/mile-cosmo/products/bella-bonabella-argan-oil-64/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958874/mile-cosmo/products/bella-bonabella-argan-oil-64/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798476038/skincare/no_bg/BonaBella%20Argan%20Oil%20Hair%20Cream/Screenshot%202026-12-28%20181328.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -1719,10 +1637,9 @@
       ],
       "description": "Infinity Brightening Illuminating Roll On is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "إنفينيتي - Brightening Illuminating Roll On بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958877/mile-cosmo/products/brightening-gilluminating-68/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796761746/skincare/no_bg/Infinity%20Brightening%20Illuminating%20Roll-On/Screenshot%202026-12-08%20220725.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958877/mile-cosmo/products/brightening-gilluminating-68/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958880/mile-cosmo/products/brightening-gilluminating-68/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796761746/skincare/no_bg/Infinity%20Brightening%20Illuminating%20Roll-On/Screenshot%202026-12-08%20220725.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -2160,10 +2077,9 @@
       ],
       "description": "CeraVe SA Smoothing Cleanser is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "سيرافي - SA Smoothing Cleanser بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958897/mile-cosmo/products/cerave-sa-smoothing-85/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798481644/skincare/no_bg/CeraVe%20SA%20Smoothing%20Cleanser/Screenshot%202026-12-28%20194812.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958897/mile-cosmo/products/cerave-sa-smoothing-85/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958897/mile-cosmo/products/cerave-sa-smoothing-85/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798481644/skincare/no_bg/CeraVe%20SA%20Smoothing%20Cleanser/Screenshot%202026-12-28%20194812.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -2458,47 +2374,13 @@
       ],
       "description": "XQ Whitening Cleanser Niacinamide Pump by XQ Derma is an effective skin care formula enriched with Niacinamide. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "إكس كيو ديرما - XQ Whitening Cleanser Niacinamide Pump بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Niacinamide. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958902/mile-cosmo/products/cleanser-niacinamide-95/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798476047/skincare/no_bg/XQ%20Whitening%20Cleanser%20Niacinamide%20Pump/Screenshot%202026-12-24%20133935.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958902/mile-cosmo/products/cleanser-niacinamide-95/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958902/mile-cosmo/products/cleanser-niacinamide-95/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798476047/skincare/no_bg/XQ%20Whitening%20Cleanser%20Niacinamide%20Pump/Screenshot%202026-12-24%20133935.png"
       ],
       "imageStandardized": true,
       "inStock": true,
       "slug": "cleanser-niacinamide-95",
-      "createdAt": "2026-11-29T14:24:18.362Z"
-    },
-    {
-      "id": "mc-prod-0096",
-      "name": "Nuvera Sebio-Control Cleanser",
-      "nameAr": "نوفيرا - Sebio-Control Cleanser",
-      "brand": "Nuvera",
-      "brandAr": "نوفيرا",
-      "company": "Nuvera Cosmetics",
-      "category": "Skin Care",
-      "categoryAr": "العناية بالبشرة",
-      "subcategory": "Facial Cleanser",
-      "subcategoryAr": "غسول للوجه",
-      "price": 225,
-      "originalPrice": 259,
-      "discount": 15,
-      "rating": 4.9,
-      "reviewsCount": 15,
-      "keyIngredients": [
-        "Natural Botanical Extracts",
-        "Pro-Vitamin B5 (Panthenol)",
-        "Vitamin E"
-      ],
-      "description": "Nuvera Sebio-Control Cleanser is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
-      "descriptionAr": "نوفيرا - Sebio-Control Cleanser بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958902/mile-cosmo/products/cleanser-sebio-control-96/angle_1.webp",
-      "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958902/mile-cosmo/products/cleanser-sebio-control-96/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958902/mile-cosmo/products/cleanser-sebio-control-96/angle_2.webp"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "cleanser-sebio-control-96",
       "createdAt": "2026-11-29T14:24:18.362Z"
     },
     {
@@ -2558,11 +2440,9 @@
       ],
       "description": "Clearsal Hydra Gel is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "كليرسال - Hydra Gel بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796295070/mile-cosmo/products/clearsal-nation-oily-skin-98/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798476039/skincare/no_bg/Clearsal%20Hydra%20Gel/Screenshot%202026-12-28%20181523.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796295070/mile-cosmo/products/clearsal-nation-oily-skin-98/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796295072/mile-cosmo/products/clearsal-nation-oily-skin-98/angle_2.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796295073/mile-cosmo/products/clearsal-nation-oily-skin-98/angle_3.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798476039/skincare/no_bg/Clearsal%20Hydra%20Gel/Screenshot%202026-12-28%20181523.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -2925,8 +2805,7 @@
       "descriptionAr": "شوارزكوف باليت - Intensive Color Creme 3-68 بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
       "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958912/mile-cosmo/products/colorcreme-palette-110/angle_1.webp",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958912/mile-cosmo/products/colorcreme-palette-110/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958919/mile-cosmo/products/colorcreme-palette-110/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958912/mile-cosmo/products/colorcreme-palette-110/angle_1.webp"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -2956,8 +2835,7 @@
       "descriptionAr": "ألو إيفا - Conditioner Moroccan Argan Oil بتركيبة متطورة لـالعناية بالشعر، غنية بـ Pure Argan Oil. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
       "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958912/mile-cosmo/products/conditioner-moroccan-argan-oil-111/angle_1.webp",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958912/mile-cosmo/products/conditioner-moroccan-argan-oil-111/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958913/mile-cosmo/products/conditioner-moroccan-argan-oil-111/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958912/mile-cosmo/products/conditioner-moroccan-argan-oil-111/angle_1.webp"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -2987,10 +2865,9 @@
       ],
       "description": "Super Kids Leave-In Conditioner is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "سوبر كيدز - Leave-In Conditioner بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958913/mile-cosmo/products/conditioner-safe-112/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798476043/skincare/no_bg/Super%20Kids%20Leave-In%20Conditioner/Screenshot%202026-12-28%20182129.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958913/mile-cosmo/products/conditioner-safe-112/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959294/mile-cosmo/products/conditioner-safe-112/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798476043/skincare/no_bg/Super%20Kids%20Leave-In%20Conditioner/Screenshot%202026-12-28%20182129.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -3020,9 +2897,9 @@
       ],
       "description": "Neutrogena Spot Controlling Face Scrub is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "نيتروجينا - Spot Controlling Face Scrub بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958913/mile-cosmo/products/neutrogena-controlling-neutrogena-113/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798481645/skincare/no_bg/Neutrogena%20Spot%20Controlling%20Face%20Scrub/Screenshot%202026-12-28%20195522.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958913/mile-cosmo/products/neutrogena-controlling-neutrogena-113/angle_1.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798481645/skincare/no_bg/Neutrogena%20Spot%20Controlling%20Face%20Scrub/Screenshot%202026-12-28%20195522.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -3052,9 +2929,9 @@
       ],
       "description": "Shaan Hand Cream is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "شان - Hand Cream بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958913/mile-cosmo/products/shaan-creadm-shaan-115/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798481646/skincare/no_bg/Shaan%20Hand%20Cream/Screenshot%202026-12-28%20195722.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958913/mile-cosmo/products/shaan-creadm-shaan-115/angle_1.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798481646/skincare/no_bg/Shaan%20Hand%20Cream/Screenshot%202026-12-28%20195722.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -3253,10 +3130,9 @@
       ],
       "description": "Daky Night Whitening Cream is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "داكي - Night Whitening Cream بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958918/mile-cosmo/products/daky-night-123/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547885/skincare/no_bg/Daky%20Night%20Whitening%20Cream/Screenshot%202026-12-29%20132806.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958918/mile-cosmo/products/daky-night-123/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958919/mile-cosmo/products/daky-night-123/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547885/skincare/no_bg/Daky%20Night%20Whitening%20Cream/Screenshot%202026-12-29%20132806.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -3286,12 +3162,9 @@
       ],
       "description": "Daky Skin Whitening Cream is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "داكي - Skin Whitening Cream بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958918/mile-cosmo/products/daky-skin-whitening-cream-124/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547886/skincare/no_bg/Daky%20Skin%20Whitening%20Cream/Screenshot%202026-12-29%20133406.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958918/mile-cosmo/products/daky-skin-whitening-cream-124/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958919/mile-cosmo/products/daky-skin-whitening-cream-124/angle_2.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958920/mile-cosmo/products/daky-skin-whitening-cream-124/angle_3.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958920/mile-cosmo/products/daky-skin-whitening-cream-124/angle_4.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547886/skincare/no_bg/Daky%20Skin%20Whitening%20Cream/Screenshot%202026-12-29%20133406.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -3321,10 +3194,9 @@
       ],
       "description": "Daky Whiteningcream by Mile Cosmo is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "مايل كوزمو كريم تفتيح ونضارة لتفتيح وتوحيد اللون بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958920/mile-cosmo/products/daky-whiteningcream-125/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798548102/skincare/no_bg/Daky%20Whitening%20Cream%20for%20sensetive%20areas/Screenshot%202026-12-29%20133603.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958920/mile-cosmo/products/daky-whiteningcream-125/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958920/mile-cosmo/products/daky-whiteningcream-125/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798548102/skincare/no_bg/Daky%20Whitening%20Cream%20for%20sensetive%20areas/Screenshot%202026-12-29%20133603.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -3591,10 +3463,9 @@
       ],
       "description": "Dermaelle 3-Step Niacinamide Skincare Routine is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "ديرمايل - 3-Step Niacinamide Skincare Routine بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958929/mile-cosmo/products/dermaelle-3-step-134/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547887/skincare/no_bg/Dermaelle%203-Step%20Niacinamide%20Skincare%20Routine/Screenshot%202026-12-29%20134020.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958929/mile-cosmo/products/dermaelle-3-step-134/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958929/mile-cosmo/products/dermaelle-3-step-134/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547887/skincare/no_bg/Dermaelle%203-Step%20Niacinamide%20Skincare%20Routine/Screenshot%202026-12-29%20134020.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -3656,12 +3527,9 @@
       ],
       "description": "Dermaelle W+ Whitening Cream is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "ديرمايل - W+ Whitening Cream بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958934/mile-cosmo/products/dermaelle-ening-136/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547891/skincare/no_bg/Dermaelle%20W%2B%20Whitening%20Cream/Screenshot%202026-12-29%20134252.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958934/mile-cosmo/products/dermaelle-ening-136/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958927/mile-cosmo/products/dermaelle-ening-136/angle_2.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958927/mile-cosmo/products/dermaelle-ening-136/angle_3.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958934/mile-cosmo/products/dermaelle-ening-136/angle_4.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547891/skincare/no_bg/Dermaelle%20W%2B%20Whitening%20Cream/Screenshot%202026-12-29%20134252.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -3691,10 +3559,9 @@
       ],
       "description": "Dermaelle Foaming Cleanser is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "ديرمايل - Foaming Cleanser بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958928/mile-cosmo/products/dermaelle-foamngceanser-137/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547889/skincare/no_bg/Dermaelle%20Foaming%20Cleanser/Screenshot%202026-12-29%20134918.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958928/mile-cosmo/products/dermaelle-foamngceanser-137/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958935/mile-cosmo/products/dermaelle-foamngceanser-137/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547889/skincare/no_bg/Dermaelle%20Foaming%20Cleanser/Screenshot%202026-12-29%20134918.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -4510,9 +4377,9 @@
       ],
       "description": "Dermaelle Dark Spot Corrector is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "ديرمايل - Dark Spot Corrector بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958958/mile-cosmo/products/eatpigmentation-and-hlyuseondelicate-and-167/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547889/skincare/no_bg/Dermaelle%20Dark%20Spot%20Corrector/Screenshot%202026-12-29%20135906.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958958/mile-cosmo/products/eatpigmentation-and-hlyuseondelicate-and-167/angle_1.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547889/skincare/no_bg/Dermaelle%20Dark%20Spot%20Corrector/Screenshot%202026-12-29%20135906.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -4575,9 +4442,9 @@
       ],
       "description": "Dermaelle W+ Whitening Roll-On Deodorant is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "ديرمايل - W+ Whitening Roll-On Deodorant بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958960/mile-cosmo/products/ermaelle-ening-171/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547891/skincare/no_bg/Dermaelle%20W%2B%20Whitening%20Roll-On%20Deodorant/Screenshot%202026-12-29%20140059.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958960/mile-cosmo/products/ermaelle-ening-171/angle_1.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547891/skincare/no_bg/Dermaelle%20W%2B%20Whitening%20Roll-On%20Deodorant/Screenshot%202026-12-29%20140059.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -4607,10 +4474,9 @@
       ],
       "description": "Dermatique Hypoallergenic Body Moisturizer is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "ديرماتيك - Hypoallergenic Body Moisturizer بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958960/mile-cosmo/products/ermatique-hypoallergenique-172/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547894/skincare/no_bg/Dermatique%20Hypoallergenic%20Body%20Moisturizer/Screenshot%202026-12-29%20140328.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958960/mile-cosmo/products/ermatique-hypoallergenique-172/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958961/mile-cosmo/products/ermatique-hypoallergenique-172/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547894/skincare/no_bg/Dermatique%20Hypoallergenic%20Body%20Moisturizer/Screenshot%202026-12-29%20140328.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -5205,8 +5071,8 @@
       "brand": "Clary",
       "brandAr": "كلاري",
       "company": "Clary",
-      "category": "Skin Care",
-      "categoryAr": "العناية بالبشرة",
+      "category": "Hair Care",
+      "categoryAr": "العناية بالشعر",
       "subcategory": "Beauty Care Treatment",
       "subcategoryAr": "علاج العناية المتكاملة",
       "price": 264,
@@ -5253,10 +5119,9 @@
       ],
       "description": "Richi Panthenol Cream Gel is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "ريتشي - Panthenol Cream Gel بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958974/mile-cosmo/products/freshness-protection-for-moisturizing-194/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798482793/skincare/no_bg/U-Richi%20Panthenol%20Cream%20Gel/Screenshot%202026-12-28%20200821.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958974/mile-cosmo/products/freshness-protection-for-moisturizing-194/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958974/mile-cosmo/products/freshness-protection-for-moisturizing-194/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798482793/skincare/no_bg/U-Richi%20Panthenol%20Cream%20Gel/Screenshot%202026-12-28%20200821.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -5286,10 +5151,9 @@
       ],
       "description": "Zero Frizz 10 Keratin Hair Treatment is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "زيرو فريز - 10 Keratin Hair Treatment بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958981/mile-cosmo/products/frizz-hair-treatment-195/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798476048/skincare/no_bg/Zero%20Frizz%2010%20Keratin%20Hair%20Treatment/Screenshot%202026-12-28%20182248.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958981/mile-cosmo/products/frizz-hair-treatment-195/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958974/mile-cosmo/products/frizz-hair-treatment-195/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798476048/skincare/no_bg/Zero%20Frizz%2010%20Keratin%20Hair%20Treatment/Screenshot%202026-12-28%20182248.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -5351,10 +5215,9 @@
       ],
       "description": "Garnier Color Naturals 7 is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "غارنييه - Color Naturals 7 بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958979/mile-cosmo/products/garnier-alolsa-199/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798482657/skincare/no_bg/Garnier%20Color%20Naturals%207/Screenshot%202026-12-28%20201213.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958979/mile-cosmo/products/garnier-alolsa-199/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958979/mile-cosmo/products/garnier-alolsa-199/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798482657/skincare/no_bg/Garnier%20Color%20Naturals%207/Screenshot%202026-12-28%20201213.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -5384,9 +5247,9 @@
       ],
       "description": "Garnier Fast Bright Face Wash is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "غارنييه - Fast Bright Face Wash بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958984/mile-cosmo/products/garnier-facewash-200/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798482659/skincare/no_bg/Garnier%20Fast%20Bright%20Face%20Wash/Screenshot%202026-12-28%20201459.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958984/mile-cosmo/products/garnier-facewash-200/angle_1.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798482659/skincare/no_bg/Garnier%20Fast%20Bright%20Face%20Wash/Screenshot%202026-12-28%20201459.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -5416,11 +5279,9 @@
       ],
       "description": "Garnier Fast Bright 3x Vitamin C Cream is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "غارنييه - Fast Bright 3x Vitamin C Cream بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796659903/mile-cosmo/products/garnier-fast-bright-201/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798482658/skincare/no_bg/Garnier%20Fast%20Bright%203x%20Vitamin%20C%20Cream/Screenshot%202026-12-28%20201624.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796659903/mile-cosmo/products/garnier-fast-bright-201/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796659905/mile-cosmo/products/garnier-fast-bright-201/angle_2.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796659907/mile-cosmo/products/garnier-fast-bright-201/angle_3.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798482658/skincare/no_bg/Garnier%20Fast%20Bright%203x%20Vitamin%20C%20Cream/Screenshot%202026-12-28%20201624.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -5518,10 +5379,9 @@
       ],
       "description": "Glamy Lab Whitening Sensitive Areas Gel is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "جلامي لاب - Whitening Sensitive Areas Gel بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796667343/mile-cosmo/products/glamy-lab-glamy-areasgel-207/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547904/skincare/no_bg/Glamy%20Lab%20Whitening%20Sensitive%20Areas%20Gel/Screenshot%202026-12-29%20141050.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796667343/mile-cosmo/products/glamy-lab-glamy-areasgel-207/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796667344/mile-cosmo/products/glamy-lab-glamy-areasgel-207/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547904/skincare/no_bg/Glamy%20Lab%20Whitening%20Sensitive%20Areas%20Gel/Screenshot%202026-12-29%20141050.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -5551,10 +5411,9 @@
       ],
       "description": "Glamy Lab Retinol B3 Booster Serum is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "جلامي لاب - Retinol B3 Booster Serum بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958983/mile-cosmo/products/glamy-lab-glamy-booster-serum-208/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547901/skincare/no_bg/Glamy%20Lab%20Retinol%20B3%20Booster%20Serum/Screenshot%202026-12-29%20142311.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958983/mile-cosmo/products/glamy-lab-glamy-booster-serum-208/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958982/mile-cosmo/products/glamy-lab-glamy-booster-serum-208/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547901/skincare/no_bg/Glamy%20Lab%20Retinol%20B3%20Booster%20Serum/Screenshot%202026-12-29%20142311.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -5620,12 +5479,9 @@
       ],
       "description": "Glamy Lab Eye Contour is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "جلامي لاب - Eye Contour بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958987/mile-cosmo/products/glamy-lab-glamy-syebags-212/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798482660/skincare/no_bg/Glamy%20Lab%20Eye%20Contour/Screenshot%202026-12-28%20201838.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958987/mile-cosmo/products/glamy-lab-glamy-syebags-212/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958990/mile-cosmo/products/glamy-lab-glamy-syebags-212/angle_2.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958993/mile-cosmo/products/glamy-lab-glamy-syebags-212/angle_3.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958990/mile-cosmo/products/glamy-lab-glamy-syebags-212/angle_4.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798482660/skincare/no_bg/Glamy%20Lab%20Eye%20Contour/Screenshot%202026-12-28%20201838.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -5721,12 +5577,9 @@
       ],
       "description": "Tetra Glow Sunscreen Lotion SPF 50+ is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "تيترا جلو - Sunscreen Lotion SPF 50+ بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958989/mile-cosmo/products/tetra-glow-brightening-cream-215/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798482662/skincare/no_bg/Tetra%20Glow%20Sunscreen%20Lotion%20SPF%2050%2B/Screenshot%202026-12-28%20202011.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958989/mile-cosmo/products/tetra-glow-brightening-cream-215/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958991/mile-cosmo/products/tetra-glow-brightening-cream-215/angle_2.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958990/mile-cosmo/products/tetra-glow-brightening-cream-215/angle_3.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958992/mile-cosmo/products/tetra-glow-brightening-cream-215/angle_4.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798482662/skincare/no_bg/Tetra%20Glow%20Sunscreen%20Lotion%20SPF%2050%2B/Screenshot%202026-12-28%20202011.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -5756,9 +5609,9 @@
       ],
       "description": "Luna Emollient Hand & Heel Glycerin Cream is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "لونا - Emollient Hand & Heel Glycerin Cream بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958993/mile-cosmo/products/glycerin-cream-216/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798482661/skincare/no_bg/Luna%20Emollient%20Hand%20and%20Heel%20Glycerin%20Cream/Screenshot%202026-12-28%20202738.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795958993/mile-cosmo/products/glycerin-cream-216/angle_1.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798482661/skincare/no_bg/Luna%20Emollient%20Hand%20and%20Heel%20Glycerin%20Cream/Screenshot%202026-12-28%20202738.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -6166,10 +6019,9 @@
       ],
       "description": "Trindiva Green Coffee Hair Care Kit is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "ترينديفا - Green Coffee Hair Care Kit بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959007/mile-cosmo/products/hair-care-228/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798476044/skincare/no_bg/Trindiva%20Green%20Coffee%20Hair%20Care%20Kit/Screenshot%202026-12-28%20182453.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959007/mile-cosmo/products/hair-care-228/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959028/mile-cosmo/products/hair-care-228/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798476044/skincare/no_bg/Trindiva%20Green%20Coffee%20Hair%20Care%20Kit/Screenshot%202026-12-28%20182453.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -6230,12 +6082,9 @@
       ],
       "description": "Aloe Eva Hair Mask With Aloe Vera is an effective skin care formula enriched with Aloe Vera Extract. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "ألو إيفا - Hair Mask With Aloe Vera بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Aloe Vera Extract. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959005/mile-cosmo/products/hair-mask-withaloevera-230/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547883/skincare/no_bg/Aloe%20Eva%20Hair%20Mask%20With%20Aloe%20Vera/Screenshot%202026-12-29%20142641.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959005/mile-cosmo/products/hair-mask-withaloevera-230/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959003/mile-cosmo/products/hair-mask-withaloevera-230/angle_2.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959005/mile-cosmo/products/hair-mask-withaloevera-230/angle_3.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959007/mile-cosmo/products/hair-mask-withaloevera-230/angle_4.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798547883/skincare/no_bg/Aloe%20Eva%20Hair%20Mask%20With%20Aloe%20Vera/Screenshot%202026-12-29%20142641.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -6345,10 +6194,9 @@
       ],
       "description": "Twist & Go Hair Volumizing Shampoo is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "تويست أند جو - Hair Volumizing Shampoo بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959009/mile-cosmo/products/hair-volumizing-paraben-free-233/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798476045/skincare/no_bg/Twist%20and%20Go%20Hair%20Volumizing%20Shampoo/Screenshot%202026-12-28%20182659.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959009/mile-cosmo/products/hair-volumizing-paraben-free-233/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959009/mile-cosmo/products/hair-volumizing-paraben-free-233/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798476045/skincare/no_bg/Twist%20and%20Go%20Hair%20Volumizing%20Shampoo/Screenshot%202026-12-28%20182659.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -6477,10 +6325,9 @@
       ],
       "description": "Hairoots Deep Treatment Shampoo is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "هيروتس - Deep Treatment Shampoo بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959011/mile-cosmo/products/hairoots-deeptreatmentfor-237/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798476041/skincare/no_bg/Hairoots%20Deep%20Treatment%20Shampoo/Screenshot%202026-12-28%20183022.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959011/mile-cosmo/products/hairoots-deeptreatmentfor-237/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959012/mile-cosmo/products/hairoots-deeptreatmentfor-237/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798476041/skincare/no_bg/Hairoots%20Deep%20Treatment%20Shampoo/Screenshot%202026-12-28%20183022.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -8628,10 +8475,9 @@
       ],
       "description": "Kolagra Oily & Combination Skin Cleanser is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "كولاجرا - Oily & Combination Skin Cleanser بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959084/mile-cosmo/products/kolagra-foroilyandcombination-skin-314/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798476041/skincare/no_bg/Kolagra%20Oily%20and%20Combination%20Skin%20Cleanser/Screenshot%202026-12-28%20183307.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959084/mile-cosmo/products/kolagra-foroilyandcombination-skin-314/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959079/mile-cosmo/products/kolagra-foroilyandcombination-skin-314/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798476041/skincare/no_bg/Kolagra%20Oily%20and%20Combination%20Skin%20Cleanser/Screenshot%202026-12-28%20183307.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -9424,8 +9270,7 @@
       "descriptionAr": "لوريال باريس - Prodigy Hair Color 7.1 بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
       "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959101/mile-cosmo/products/l-oreal-paris-loreal-paris-341/angle_1.webp",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959101/mile-cosmo/products/l-oreal-paris-loreal-paris-341/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959101/mile-cosmo/products/l-oreal-paris-loreal-paris-341/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959101/mile-cosmo/products/l-oreal-paris-loreal-paris-341/angle_1.webp"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -9521,10 +9366,9 @@
       ],
       "description": "Bobana Shampoo Black Garlic Oil Anti-Loss is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "بوبانا - Shampoo Black Garlic Oil Anti-Loss بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959103/mile-cosmo/products/bobana-lots-bobana-345/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479613/skincare/no_bg/Bobana%20Shampoo%20Black%20Garlic%20Oil%20Anti-Loss/Screenshot%202026-12-28%20184625.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959103/mile-cosmo/products/bobana-lots-bobana-345/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959104/mile-cosmo/products/bobana-lots-bobana-345/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479613/skincare/no_bg/Bobana%20Shampoo%20Black%20Garlic%20Oil%20Anti-Loss/Screenshot%202026-12-28%20184625.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -10850,11 +10694,9 @@
       ],
       "description": "Garnier Color Naturals 8 is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "غارنييه - Color Naturals 8 بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959153/mile-cosmo/products/naturals-color-392/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479614/skincare/no_bg/Garnier%20Color%20Naturals%208/Screenshot%202026-12-28%20190835.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959153/mile-cosmo/products/naturals-color-392/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959154/mile-cosmo/products/naturals-color-392/angle_2.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959165/mile-cosmo/products/naturals-color-392/angle_3.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479614/skincare/no_bg/Garnier%20Color%20Naturals%208/Screenshot%202026-12-28%20190835.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -11684,10 +11526,9 @@
       ],
       "description": "Eva Passion Body Lotion is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "إيفا - Passion Body Lotion بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959178/mile-cosmo/products/passion-body-424/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033864/skincare/no_bg/Eva%20Passion%20Body%20Lotion/Screenshot%202026-12-23%20144952.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959178/mile-cosmo/products/passion-body-424/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959178/mile-cosmo/products/passion-body-424/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033864/skincare/no_bg/Eva%20Passion%20Body%20Lotion/Screenshot%202026-12-23%20144952.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -12873,10 +12714,9 @@
       ],
       "description": "Infinity Brightening Illuminating Roll-On 80 ml is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "إنفينيتي - رول أون للتفتيح والإشراقة 80 مل بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959201/mile-cosmo/products/rollon-brightening-479/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033869/skincare/no_bg/Infinity%20Brightening%20Illuminating%20Roll%20On%2080%20ml/Screenshot%202026-12-23%20151143.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959201/mile-cosmo/products/rollon-brightening-479/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959201/mile-cosmo/products/rollon-brightening-479/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033869/skincare/no_bg/Infinity%20Brightening%20Illuminating%20Roll%20On%2080%20ml/Screenshot%202026-12-23%20151143.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -12982,10 +12822,9 @@
       ],
       "description": "Root To End Leave-In Conditioner is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "روت تو إند - Leave-In Conditioner بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959202/mile-cosmo/products/root-to-end-leave-in-conditioner-482/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479625/skincare/no_bg/Root%20To%20End%20Leave-In%20Conditioner/Screenshot%202026-12-28%20191057.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959202/mile-cosmo/products/root-to-end-leave-in-conditioner-482/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959202/mile-cosmo/products/root-to-end-leave-in-conditioner-482/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479625/skincare/no_bg/Root%20To%20End%20Leave-In%20Conditioner/Screenshot%202026-12-28%20191057.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -13751,10 +13590,9 @@
       ],
       "description": "Africana Rich Conditioning Shampoo is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "أفريكانا - Rich Conditioning Shampoo بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959213/mile-cosmo/products/shampoo-rich-conditioning-506/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479610/skincare/no_bg/Africana%20Rich%20Conditioning%20Shampoo/Screenshot%202026-12-28%20191812.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959213/mile-cosmo/products/shampoo-rich-conditioning-506/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959214/mile-cosmo/products/shampoo-rich-conditioning-506/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479610/skincare/no_bg/Africana%20Rich%20Conditioning%20Shampoo/Screenshot%202026-12-28%20191812.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -14421,12 +14259,9 @@
       ],
       "description": "StrongVille Shampoo is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "سترونج فيل - Shampoo بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959223/mile-cosmo/products/strongville-shampoo-528/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479629/skincare/no_bg/StrongVille%20Shampoo/Screenshot%202026-12-28%20191337.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959223/mile-cosmo/products/strongville-shampoo-528/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959223/mile-cosmo/products/strongville-shampoo-528/angle_2.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959223/mile-cosmo/products/strongville-shampoo-528/angle_3.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795959224/mile-cosmo/products/strongville-shampoo-528/angle_4.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479629/skincare/no_bg/StrongVille%20Shampoo/Screenshot%202026-12-28%20191337.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -16856,42 +16691,6 @@
       "createdAt": "2026-11-29T21:03:56.128Z"
     },
     {
-      "id": "mc-prod-0612",
-      "name": "Garnier Color Naturals 7 & 4.6",
-      "nameAr": "غارنييه - Color Naturals 7 & 4.6",
-      "brand": "Garnier",
-      "brandAr": "غارنييه",
-      "company": "L'Oreal",
-      "category": "Hair Care",
-      "categoryAr": "العناية بالشعر",
-      "subcategory": "Hair Color Naturals",
-      "subcategoryAr": "صبغة شعر دائمة",
-      "price": 257,
-      "originalPrice": 296,
-      "discount": 15,
-      "rating": 4.9,
-      "reviewsCount": 17,
-      "keyIngredients": [
-        "Natural Botanical Extracts",
-        "Pro-Vitamin B5 (Panthenol)",
-        "Vitamin E"
-      ],
-      "description": "Garnier Color Naturals 7 & 4.6 is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
-      "descriptionAr": "غارنييه - Color Naturals 7 & 4.6 بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795986237/mile-cosmo/products/garnier-color-natural-612/angle_1.webp",
-      "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795986237/mile-cosmo/products/garnier-color-natural-612/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795986238/mile-cosmo/products/garnier-color-natural-612/angle_2.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795986240/mile-cosmo/products/garnier-color-natural-612/angle_3.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795986241/mile-cosmo/products/garnier-color-natural-612/angle_4.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795986243/mile-cosmo/products/garnier-color-natural-612/angle_5.webp"
-      ],
-      "imageStandardized": true,
-      "inStock": true,
-      "slug": "garnier-color-natural-612",
-      "createdAt": "2026-11-29T21:04:04.240Z"
-    },
-    {
       "id": "mc-prod-0614",
       "name": "seropipe lash serum",
       "nameAr": "سيروبيب - lash serum",
@@ -17012,12 +16811,9 @@
       ],
       "description": "StrongVille Nourishing Cream is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "سترونج فيل - Nourishing Cream بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795986257/mile-cosmo/products/strongville-nourishing-cream-618/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479627/skincare/no_bg/StrongVille%20Nourishing%20Cream/Screenshot%202026-12-28%20192129.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795986257/mile-cosmo/products/strongville-nourishing-cream-618/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795986259/mile-cosmo/products/strongville-nourishing-cream-618/angle_2.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795986260/mile-cosmo/products/strongville-nourishing-cream-618/angle_3.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1795986262/mile-cosmo/products/strongville-nourishing-cream-618/angle_4.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479627/skincare/no_bg/StrongVille%20Nourishing%20Cream/Screenshot%202026-12-28%20192129.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -17978,10 +17774,9 @@
       ],
       "description": "Happiness Hair Oil is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "هابينيس - Hair Oil بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796128015/mile-cosmo/products/happiness-hair-oil-650/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479623/skincare/no_bg/Happiness%20Hair%20Oil/Screenshot%202026-12-28%20192446.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796128015/mile-cosmo/products/happiness-hair-oil-650/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796128017/mile-cosmo/products/happiness-hair-oil-650/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479623/skincare/no_bg/Happiness%20Hair%20Oil/Screenshot%202026-12-28%20192446.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -18342,10 +18137,9 @@
       ],
       "description": "Blankie 3 In 1 Shampoo Conditioner Body Wash is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "بلانكي - 3 In 1 Shampoo Conditioner Body Wash بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133516/mile-cosmo/products/blankie-3-in-1-shampoo-conditioner-body-wash-661/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479612/skincare/no_bg/Blankie%203%20In%201%20Shampoo%20Conditioner%20Body%20Wash/Screenshot%202026-12-28%20192628.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133516/mile-cosmo/products/blankie-3-in-1-shampoo-conditioner-body-wash-661/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133518/mile-cosmo/products/blankie-3-in-1-shampoo-conditioner-body-wash-661/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479612/skincare/no_bg/Blankie%203%20In%201%20Shampoo%20Conditioner%20Body%20Wash/Screenshot%202026-12-28%20192628.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -19376,10 +19170,9 @@
       ],
       "description": "Garnier Color Naturals Shade 1 is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "غارنييه - Color Naturals Shade 1 بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133603/mile-cosmo/products/garnier-color-naturals-shade-1-694/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479616/skincare/no_bg/Garnier%20Color%20Naturals%20Shade%201/Screenshot%202026-12-28%20193319.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133603/mile-cosmo/products/garnier-color-naturals-shade-1-694/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133604/mile-cosmo/products/garnier-color-naturals-shade-1-694/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479616/skincare/no_bg/Garnier%20Color%20Naturals%20Shade%201/Screenshot%202026-12-28%20193319.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -19409,10 +19202,9 @@
       ],
       "description": "Garnier Color Naturals Shade 3 is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "غارنييه - Color Naturals Shade 3 بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133604/mile-cosmo/products/garnier-color-naturals-shade-3-695/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479618/skincare/no_bg/Garnier%20Color%20Naturals%20Shade%203/Screenshot%202026-12-28%20193502.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133604/mile-cosmo/products/garnier-color-naturals-shade-3-695/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133605/mile-cosmo/products/garnier-color-naturals-shade-3-695/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479618/skincare/no_bg/Garnier%20Color%20Naturals%20Shade%203/Screenshot%202026-12-28%20193502.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -19442,10 +19234,9 @@
       ],
       "description": "Garnier Color Naturals Shade 4 Brown is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "غارنييه - Color Naturals Shade 4 Brown بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133606/mile-cosmo/products/garnier-color-naturals-shade-4-brown-696/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479621/skincare/no_bg/Garnier%20Color%20Naturals%20Shade%204%20Brown/Screenshot%202026-12-28%20193725.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133606/mile-cosmo/products/garnier-color-naturals-shade-4-brown-696/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133607/mile-cosmo/products/garnier-color-naturals-shade-4-brown-696/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479621/skincare/no_bg/Garnier%20Color%20Naturals%20Shade%204%20Brown/Screenshot%202026-12-28%20193725.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -19546,10 +19337,9 @@
       ],
       "description": "Happiness Baby Dreams Hair Cream is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "هابينيس - Baby Dreams Hair Cream بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133624/mile-cosmo/products/happiness-baby-dreams-hair-cream-703/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479622/skincare/no_bg/Happiness%20Baby%20Dreams%20Hair%20Cream/Screenshot%202026-12-28%20193128.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133624/mile-cosmo/products/happiness-baby-dreams-hair-cream-703/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133625/mile-cosmo/products/happiness-baby-dreams-hair-cream-703/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479622/skincare/no_bg/Happiness%20Baby%20Dreams%20Hair%20Cream/Screenshot%202026-12-28%20193128.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -20638,11 +20428,9 @@
       ],
       "description": "Super Kids Hair Cream is an effective hair care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "سوبر كيدز - Hair Cream بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133730/mile-cosmo/products/super-kids-hair-cream-737/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798481648/skincare/no_bg/Super%20Kids%20Hair%20Cream/Screenshot%202026-12-28%20194321.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133730/mile-cosmo/products/super-kids-hair-cream-737/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133731/mile-cosmo/products/super-kids-hair-cream-737/angle_2.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796133733/mile-cosmo/products/super-kids-hair-cream-737/angle_3.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798481648/skincare/no_bg/Super%20Kids%20Hair%20Cream/Screenshot%202026-12-28%20194321.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -21000,10 +20788,9 @@
       ],
       "description": "Aloe Eva Oil Replacement With Aloe Vera Extract is an effective hair care formula enriched with Aloe Vera Extract, Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "ألو إيفا - بديل الزيت بخلاصة الصبار الطبيعي بتركيبة متطورة لـالعناية بالشعر، غنية بـ Aloe Vera Extract، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796301925/mile-cosmo/products/aloe-eva-oil-replacement-aloe-vera-748/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479611/skincare/no_bg/Aloe%20Eva%20Oil%20Replacement%20with%20aloevera%20extract/Screenshot%202026-12-28%20192929.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796301925/mile-cosmo/products/aloe-eva-oil-replacement-aloe-vera-748/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796301927/mile-cosmo/products/aloe-eva-oil-replacement-aloe-vera-748/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798479611/skincare/no_bg/Aloe%20Eva%20Oil%20Replacement%20with%20aloevera%20extract/Screenshot%202026-12-28%20192929.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -21496,10 +21283,9 @@
       ],
       "description": "Happiness Baby Dream by Mile Cosmo is an effective baby & kids formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "مايل كوزمو عناية فائقة للأطفال للعناية المكثفة والنضارة بتركيبة متطورة لـالأطفال والرضع، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796559653/mile-cosmo/products/happiness-baby-dream-763/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033868/skincare/no_bg/happiness%20baby%20dream/Gemini_Generated_Image_7b062ecfda335aa8.jpg",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796559653/mile-cosmo/products/happiness-baby-dream-763/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796559659/mile-cosmo/products/happiness-baby-dream-763/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033868/skincare/no_bg/happiness%20baby%20dream/Gemini_Generated_Image_7b062ecfda335aa8.jpg"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -21529,10 +21315,9 @@
       ],
       "description": "Ivmilla Face And Body Scrub by Mile Cosmo is an effective body care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "مايل كوزمو سكراب مقشر للجسم للعناية المكثفة والنضارة بتركيبة متطورة لـالعناية بالجسم، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796574464/mile-cosmo/products/ivmilla-face-and-body-scrub-764/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033872/skincare/no_bg/ivmilla%20face%20and%20body%20scrub/Gemini_Generated_Image_128af8e45100e799.jpg",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796574464/mile-cosmo/products/ivmilla-face-and-body-scrub-764/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796574472/mile-cosmo/products/ivmilla-face-and-body-scrub-764/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798033872/skincare/no_bg/ivmilla%20face%20and%20body%20scrub/Gemini_Generated_Image_128af8e45100e799.jpg"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -21638,7 +21423,7 @@
     },
     {
       "id": "mc-prod-0768",
-      "name": "Nano Trat Oily Skin Cleanser",
+      "name": "Nano Treat Oily Skin Cleanser",
       "nameAr": "مايل كوزمو غسول للوجه للعناية المكثفة والنضارة",
       "brand": "Mile Cosmo",
       "brandAr": "مايل كوزمو",
@@ -21659,10 +21444,9 @@
       ],
       "description": "Nano Trat Oily Skin Cleanser by Mile Cosmo is an effective skin care formula enriched with Natural Botanical Extracts, Pro-Vitamin B5 (Panthenol), Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "مايل كوزمو غسول للوجه للعناية المكثفة والنضارة بتركيبة متطورة لـالعناية بالبشرة، غنية بـ Natural Botanical Extracts، Pro-Vitamin B5 (Panthenol)، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796652474/mile-cosmo/products/nano-trat-oily-skin-cleanser-768/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798034106/skincare/no_bg/nano%20treat%20oily%20skin%20cleanser/Screenshot%202026-12-23%20152505.png",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796652474/mile-cosmo/products/nano-trat-oily-skin-cleanser-768/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796652475/mile-cosmo/products/nano-trat-oily-skin-cleanser-768/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798034106/skincare/no_bg/nano%20treat%20oily%20skin%20cleanser/Screenshot%202026-12-23%20152505.png"
       ],
       "imageStandardized": true,
       "inStock": true,
@@ -21834,7 +21618,7 @@
     },
     {
       "id": "mc-prod-0774",
-      "name": "Coconut Oil Hair Treatment",
+      "name": "Raw African Coconut Oil",
       "nameAr": "زيت جوز الهند الطبيعي للعناية بالشعر",
       "brand": "Mile Cosmo",
       "brandAr": "مايل كوزمو",
@@ -21854,10 +21638,9 @@
       ],
       "description": "Coconut Oil Hair Treatment by Mile Cosmo is an effective hair care formula enriched with Natural Botanical Extracts, Vitamin E. It helps nourish, hydrate, and protect with a lightweight, fast-absorbing texture suitable for daily use.",
       "descriptionAr": "زيت جوز الهند الطبيعي للعناية بالشعر من مايل كوزمو بتركيبة متطورة لـالعناية بالشعر، غنية بـ Natural Botanical Extracts، Vitamin E. يمنح ترطيباً وحماية فعالة بقوام خفيف سريع الامتصاص ومناسب للاستخدام اليومي.",
-      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796659912/mile-cosmo/products/coconut-oil-hair-treatment-774/angle_1.webp",
+      "image": "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798034109/skincare/no_bg/raw%20african%20coconut%20oil/Gemini_Generated_Image_c281ffb406ed5f8a.jpg",
       "images": [
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796659912/mile-cosmo/products/coconut-oil-hair-treatment-774/angle_1.webp",
-        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1796659915/mile-cosmo/products/coconut-oil-hair-treatment-774/angle_2.webp"
+        "https://res.cloudinary.com/e0k3p0yr/image/upload/v1798034109/skincare/no_bg/raw%20african%20coconut%20oil/Gemini_Generated_Image_c281ffb406ed5f8a.jpg"
       ],
       "imageStandardized": true,
       "inStock": true,

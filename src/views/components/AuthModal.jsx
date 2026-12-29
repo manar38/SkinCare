@@ -1,9 +1,11 @@
 import React, { useState, useRef, useEffect } from "react";
+import { useNavigate } from "react-router-dom";
 import { useAuth } from "../../viewmodels/AuthContext";
 import { X, Mail, Lock, User, AlertCircle, CheckCircle, Eye, EyeOff } from "lucide-react";
 
 const AuthModal = ({ isOpen, onClose }) => {
   const { loginWithEmail, registerWithEmail, loginWithGoogle } = useAuth();
+  const navigate = useNavigate();
   const [isRegister, setIsRegister] = useState(false);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -64,13 +66,22 @@ const AuthModal = ({ isOpen, onClose }) => {
       if (isRegister) {
         await registerWithEmail(email, password, name);
         setSuccessMsg("Account created successfully!");
+        successTimerRef.current = setTimeout(() => {
+          handleClose();
+        }, 1000);
       } else {
-        await loginWithEmail(email, password);
-        setSuccessMsg("Logged in successfully!");
+        const res = await loginWithEmail(email, password);
+        const isStaffAccount = res?.role === "admin" || res?.role === "sub_admin";
+        setSuccessMsg(
+          isStaffAccount ? "Welcome! Redirecting to dashboard..." : "Logged in successfully!"
+        );
+        successTimerRef.current = setTimeout(() => {
+          handleClose();
+          if (isStaffAccount) {
+            navigate("/admin");
+          }
+        }, 800);
       }
-      successTimerRef.current = setTimeout(() => {
-        handleClose();
-      }, 1000);
     } catch (err) {
       console.error("Auth Error:", err);
       if (!isRegister) {

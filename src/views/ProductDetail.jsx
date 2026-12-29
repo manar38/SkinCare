@@ -242,9 +242,30 @@ function hashProductId(idStr) {
   return hash;
 }
 
+const hairDyeReviewsPool = [
+  { rating: 5, date: "منذ 3 أيام", text: "اللون طلع زي الصورة بالظبط وثابت جداً، وبعد أسبوعين من الغسيل لسه لامع وما بهتش خالص.", helpful: 21 },
+  { rating: 5, date: "منذ أسبوع", text: "غطّت الشعر الأبيض بالكامل واللون متساوي من الجذور للأطراف، وشعري فضل ناعم ولامع بعد الصبغة.", helpful: 17 },
+  { rating: 5, date: "منذ 5 أيام", text: "لون تحفة وثابت، والريحة مش قوية زي باقي الصبغات، وما سببتش أي حساسية في فروة راسي.", helpful: 13 },
+  { rating: 4, date: "منذ أسبوعين", text: "اللون جميل وثابت وطبيعي جداً، والتطبيق سهل في البيت وكل الأدوات موجودة في العلبة.", helpful: 9 },
+  { rating: 5, date: "منذ 10 أيام", text: "جربت أكتر من ماركة، بس دي أحسن واحدة من ناحية ثبات اللون وإنه مبيطلعش نحاسي أو يبهت بسرعة.", helpful: 15 },
+];
+
+function isHairDye(product) {
+  const haystack = `${product.name || ""} ${product.subcategory || ""}`;
+  return /hair\s*colou?r|color\s*cr[eè]me|coloring\s*kit|colou?ring|hair\s*dye|colou?r\s*naturals|صبغ/i.test(haystack);
+}
+
 function getReviewsForProduct(product) {
   const haystack = `${product.name || ""} ${product.category || ""} ${product.subcategory || ""}`;
   const seed = hashProductId(product.id);
+
+  if (isHairDye(product)) {
+    return [0, 1, 2].map((offset) => {
+      const rev = hairDyeReviewsPool[(seed + offset) % hairDyeReviewsPool.length];
+      const author = femaleNamesPool[(seed + offset * 3) % femaleNamesPool.length];
+      return { ...rev, author, verified: true };
+    });
+  }
 
   if (/\b(men|man|beard)\b|رجالي/i.test(haystack)) {
     return [0, 1, 2].map((offset) => {
