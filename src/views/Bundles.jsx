@@ -23,10 +23,11 @@ const Bundles = () => {
       cat === "routines";
 
     // 2. Or explicitly named bundle, offer, routine, kit, set, collection
-    // (excluding single products from brands like Aloekita)
+    // (excluding single products from brands like Aloekita and hair coloring kits)
     const hasBundleKeyword =
       /\b(bundle|offer|routine|kit)\b/i.test(name) &&
-      !/aloekita/i.test(name);
+      !/aloekita/i.test(name) &&
+      !/coloring\s*kit/i.test(name);
 
     const hasArabicBundleKeyword =
       /\b(باقة|مجموعة|عرض|بوكس|بكج|روتين)\b/i.test(nameAr);
